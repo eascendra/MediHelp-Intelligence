@@ -1,0 +1,38 @@
+# 1,000,000 encounters over 8 years (~342/day) - simulated multi-site scale (~2,250 beds).
+# Only bounded state (active inpatients + event heap + per-patient compact arrays) is kept in RAM.
+extends: base.yaml
+project:
+  name: medihelp_1m
+  output_dir: data_scale/1m
+  seed: 1000001
+scale:
+  n_patients: 600000
+  n_admissions: 1000000
+  batch_size: 250000
+  write_parquet: false
+period:
+  start_date: "2018-01-01"
+  end_date: "2025-12-31"
+hospital:
+  bed_capacity:
+    "Observación": 205
+    "Hospitalización general": 1120
+    "Cuidados intermedios": 255
+    "UCI adultos": 240
+    "Aislamiento": 118
+    "Pediatría": 192
+    "Obstetricia": 130
+  ventilators: 260
+  monitors: 800
+clinical:
+  vitals_interval_hours: {"UCI adultos": 6, "Cuidados intermedios": 8, "Observación": 6, "default": 12}
+  labs_interval_hours: {"UCI adultos": 24, "Cuidados intermedios": 48, "default": 72}
+  evolution_interval_hours: 24
+operations:
+  occupancy_snapshot_hours: 12
+temporal:
+  extraordinary_events:
+    - {name: "brote_dengue_simulado_2019", start: "2019-04-01", end: "2019-05-20", family: "infeccioso", multiplier: 1.8}
+    - {name: "brote_respiratorio_simulado_2020", start: "2020-04-01", end: "2020-07-31", family: "respiratorio", multiplier: 1.9}
+    - {name: "brote_dengue_simulado_2023", start: "2023-04-01", end: "2023-05-20", family: "infeccioso", multiplier: 1.7}
+    - {name: "evento_masivo_simulado_2025", start: "2025-11-10", end: "2025-11-12", family: "trauma", multiplier: 2.2}

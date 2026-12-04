@@ -1,0 +1,11 @@
+# Demo dataset: ~500 unique patients, 750-1000 encounters, 6 months, scaled-down bed capacity.
+extends: base.yaml
+project:
+  name: medihelp_demo
+  output_dir: data
+  seed: 20261204
+scale:
+  n_patients: 500
+  n_admissions: 875
+  batch_size: 5000
+  write_parquet: true

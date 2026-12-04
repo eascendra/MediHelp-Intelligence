@@ -1,0 +1,481 @@
+patient_id,sex,birth_date,age_at_first_admission,age_group_at_first_admission,is_pediatric_at_first_admission,insurance_regime,ethnicity_sim,blood_type_sim,chronic_comorbidities,n_chronic_comorbidities,first_seen_at,is_synthetic
+PAC-0000001,M,1990-10-19,34.21,Adulto joven,False,Subsidiado,Afrocolombiano,O-,,0,2025-01-02 07:59,True
+PAC-0000002,M,2024-11-01,0.17,Lactante menor,True,Subsidiado,Ninguna,A+,,0,2025-01-02 16:29,True
+PAC-0000003,F,1958-08-08,66.4,Adulto mayor,False,Subsidiado,Palenquero,B+,,0,2025-01-02 17:50,True
+PAC-0000004,F,1994-01-06,30.99,Adulto joven,False,Contributivo,Ninguna,O+,dm2,1,2025-01-02 17:57,True
+PAC-0000005,F,1998-05-17,26.63,Adulto joven,False,Contributivo,Ninguna,O+,,0,2025-01-03 07:18,True
+PAC-0000006,M,1973-07-12,51.48,Adulto,False,Contributivo,Ninguna,O+,,0,2025-01-04 00:49,True
+PAC-0000007,M,1999-10-31,25.18,Adulto joven,False,Subsidiado,Ninguna,O+,,0,2025-01-04 08:28,True
+PAC-0000008,F,1954-04-30,70.68,Adulto mayor,False,Contributivo,Ninguna,O+,erc,1,2025-01-04 12:45,True
+PAC-0000009,F,2008-04-03,16.76,Adolescente,True,Contributivo,Ninguna,B+,,0,2025-01-04 13:53,True
+PAC-0000010,F,1983-06-13,41.56,Adulto,False,Subsidiado,Ninguna,O+,,0,2025-01-04 16:06,True
+PAC-0000011,F,1970-01-19,54.96,Adulto,False,Subsidiado,Afrocolombiano,O+,hta|acv_previo,2,2025-01-04 17:30,True
+PAC-0000012,M,1968-07-09,56.49,Adulto,False,Contributivo,Ninguna,B+,hta,1,2025-01-05 10:05,True
+PAC-0000013,F,1972-07-18,52.47,Adulto,False,Subsidiado,Afrocolombiano,O+,acv_previo,1,2025-01-05 10:46,True
+PAC-0000014,M,1940-11-10,84.15,Anciano,False,Subsidiado,Ninguna,O+,hta|icc|cirrosis,3,2025-01-05 11:02,True
+PAC-0000015,M,2020-05-20,4.63,Preescolar,True,Subsidiado,Ninguna,A+,,0,2025-01-05 15:15,True
+PAC-0000016,M,2018-12-26,6.03,Escolar,True,Contributivo,Ninguna,B+,,0,2025-01-05 16:15,True
+PAC-0000017,M,1929-04-28,95.69,Anciano,False,Contributivo,Ninguna,A+,hta|dm2,2,2025-01-05 17:45,True
+PAC-0000018,F,1995-04-30,29.69,Adulto joven,False,Subsidiado,Ninguna,O+,,0,2025-01-05 20:06,True
+PAC-0000019,F,2003-06-21,21.55,Adulto joven,False,Contributivo,Afrocolombiano,O+,,0,2025-01-06 05:59,True
+PAC-0000020,F,1983-06-03,41.6,Adulto,False,Contributivo,Ninguna,A+,,0,2025-01-06 07:15,True
+PAC-0000021,F,2006-03-16,18.81,Adulto joven,False,Particular,Afrocolombiano,O+,,0,2025-01-06 11:14,True
+PAC-0000022,M,1995-01-27,29.94,Adulto joven,False,Subsidiado,Indígena,O+,asma,1,2025-01-06 13:23,True
+PAC-0000023,M,1950-01-13,74.98,Adulto mayor,False,Especial,Afrocolombiano,O+,hta,1,2025-01-06 17:05,True
+PAC-0000024,M,1948-07-14,76.48,Adulto mayor,False,Subsidiado,Ninguna,O+,hta,1,2025-01-07 06:09,True
+PAC-0000025,M,1965-04-04,59.76,Adulto,False,Subsidiado,Ninguna,B+,,0,2025-01-07 16:26,True
+PAC-0000026,F,1950-10-05,74.26,Adulto mayor,False,Especial,Afrocolombiano,O+,hta,1,2025-01-07 16:53,True
+PAC-0000027,F,2023-03-23,1.8,Preescolar,True,Especial,Afrocolombiano,A+,,0,2025-01-07 18:37,True
+PAC-0000028,M,1983-06-09,41.58,Adulto,False,Contributivo,Ninguna,O+,epoc,1,2025-01-07 21:02,True
+PAC-0000029,M,1979-04-08,45.75,Adulto,False,Especial,Ninguna,O+,,0,2025-01-08 08:50,True
+PAC-0000030,M,1949-04-20,75.72,Adulto mayor,False,Contributivo,Ninguna,O+,hta|dm2,2,2025-01-08 13:16,True
+PAC-0000031,M,1958-09-29,66.28,Adulto mayor,False,Contributivo,Ninguna,O+,,0,2025-01-08 13:40,True
+PAC-0000032,M,1994-02-20,30.88,Adulto joven,False,Contributivo,Palenquero,O+,asma,1,2025-01-08 15:57,True
+PAC-0000033,F,1946-06-29,78.53,Adulto mayor,False,Subsidiado,Ninguna,O+,dm2|cancer,2,2025-01-08 17:08,True
+PAC-0000034,F,1975-01-24,49.96,Adulto,False,Contributivo,Ninguna,A+,hta,1,2025-01-08 18:03,True
+PAC-0000035,F,1998-11-09,26.17,Adulto joven,False,Subsidiado,Afrocolombiano,A+,,0,2025-01-08 18:18,True
+PAC-0000036,F,1991-01-21,33.97,Adulto joven,False,Contributivo,Ninguna,O+,asma,1,2025-01-08 22:17,True
+PAC-0000037,M,2024-12-12,0.08,Lactante menor,True,Subsidiado,Indígena,O+,,0,2025-01-09 04:00,True
+PAC-0000038,M,1936-07-05,88.52,Anciano,False,Contributivo,Ninguna,A-,hta|dm2|epoc,3,2025-01-10 12:29,True
+PAC-0000039,F,1950-06-23,74.55,Adulto mayor,False,Contributivo,Ninguna,O-,dm2|cancer,2,2025-01-10 18:14,True
+PAC-0000040,M,1946-09-15,78.32,Adulto mayor,False,Contributivo,Ninguna,O+,,0,2025-01-10 21:56,True
+PAC-0000041,F,1953-05-17,71.66,Adulto mayor,False,Contributivo,Ninguna,O+,epoc|icc|acv_previo,3,2025-01-11 05:13,True
+PAC-0000042,F,1980-12-25,44.05,Adulto,False,Especial,Palenquero,O+,,0,2025-01-11 11:56,True
+PAC-0000043,F,2023-05-21,1.65,Preescolar,True,Subsidiado,Ninguna,O+,,0,2025-01-11 13:49,True
+PAC-0000044,M,2006-08-02,18.44,Adulto joven,False,Contributivo,Ninguna,O+,,0,2025-01-11 16:21,True
+PAC-0000045,M,1936-08-21,88.39,Anciano,False,Contributivo,Ninguna,B+,hta,1,2025-01-12 08:23,True
+PAC-0000046,M,2006-10-14,18.25,Adulto joven,False,Subsidiado,Ninguna,B+,,0,2025-01-12 09:00,True
+PAC-0000047,F,2007-09-29,17.29,Adolescente,True,Contributivo,Ninguna,AB+,,0,2025-01-12 09:50,True
+PAC-0000048,M,1986-10-30,38.2,Adulto joven,False,Subsidiado,Indígena,A+,dm2,1,2025-01-12 16:37,True
+PAC-0000049,F,2007-11-02,17.2,Adolescente,True,Subsidiado,Ninguna,B+,,0,2025-01-12 19:43,True
+PAC-0000050,M,1983-07-10,41.51,Adulto,False,Subsidiado,Afrocolombiano,A+,,0,2025-01-12 20:06,True
+PAC-0000051,M,1998-02-02,26.94,Adulto joven,False,Contributivo,Ninguna,O+,hta,1,2025-01-12 21:54,True
+PAC-0000052,F,1947-07-02,77.53,Adulto mayor,False,Subsidiado,Ninguna,A+,hta|acv_previo,2,2025-01-12 21:56,True
+PAC-0000053,F,1939-01-15,86,Anciano,False,Contributivo,Afrocolombiano,O+,hta|erc,2,2025-01-13 13:21,True
+PAC-0000054,M,1948-06-01,76.62,Adulto mayor,False,Contributivo,Ninguna,A+,hta,1,2025-01-13 13:22,True
+PAC-0000055,F,1953-09-19,71.32,Adulto mayor,False,Subsidiado,Ninguna,B+,,0,2025-01-13 18:42,True
+PAC-0000056,F,1936-04-23,88.73,Anciano,False,Subsidiado,Ninguna,O+,hta,1,2025-01-13 19:28,True
+PAC-0000057,F,2001-07-08,23.52,Adulto joven,False,Subsidiado,Afrocolombiano,O+,,0,2025-01-13 20:41,True
+PAC-0000058,F,1999-07-25,25.47,Adulto joven,False,Subsidiado,Afrocolombiano,O+,,0,2025-01-13 21:55,True
+PAC-0000059,M,1958-03-26,66.81,Adulto mayor,False,Subsidiado,Ninguna,O+,hta|epoc,2,2025-01-14 06:20,True
+PAC-0000060,M,2024-08-15,0.42,Lactante menor,True,Subsidiado,Ninguna,O-,,0,2025-01-14 08:34,True
+PAC-0000061,M,1989-04-06,35.78,Adulto joven,False,Subsidiado,Ninguna,A+,,0,2025-01-14 10:42,True
+PAC-0000062,F,1966-03-06,58.86,Adulto,False,Subsidiado,Afrocolombiano,O+,epoc,1,2025-01-14 10:59,True
+PAC-0000063,M,1982-10-16,42.25,Adulto,False,Especial,Ninguna,O+,cirrosis,1,2025-01-14 11:39,True
+PAC-0000064,F,1962-10-11,62.26,Adulto mayor,False,Contributivo,Ninguna,O+,hta|asma,2,2025-01-14 19:17,True
+PAC-0000065,M,1944-05-24,80.65,Anciano,False,Subsidiado,Ninguna,O+,hta|dm2,2,2025-01-15 00:12,True
+PAC-0000066,F,1939-01-25,85.97,Anciano,False,Subsidiado,Afrocolombiano,O+,hta|dm2,2,2025-01-15 07:19,True
+PAC-0000067,F,1945-05-22,79.65,Adulto mayor,False,Particular,Ninguna,O+,hta,1,2025-01-15 08:10,True
+PAC-0000068,F,2002-08-14,22.42,Adulto joven,False,Contributivo,Ninguna,O+,,0,2025-01-15 10:55,True
+PAC-0000069,M,1942-04-18,82.75,Anciano,False,Particular,Afrocolombiano,A+,hta|dm2,2,2025-01-16 08:28,True
+PAC-0000070,F,1959-01-10,66.02,Adulto mayor,False,Subsidiado,Ninguna,O+,,0,2025-01-16 08:31,True
+PAC-0000071,F,1961-08-22,63.4,Adulto mayor,False,Subsidiado,Ninguna,O+,hta,1,2025-01-16 09:44,True
+PAC-0000072,F,1968-01-22,56.99,Adulto,False,Subsidiado,Afrocolombiano,A+,,0,2025-01-16 09:48,True
+PAC-0000073,M,1984-01-21,40.99,Adulto,False,Subsidiado,Ninguna,O+,hta,1,2025-01-16 12:50,True
+PAC-0000074,M,1970-03-06,54.87,Adulto,False,Contributivo,Ninguna,O+,hta|asma,2,2025-01-16 15:44,True
+PAC-0000075,F,1992-11-05,32.2,Adulto joven,False,Subsidiado,Afrocolombiano,B+,,0,2025-01-16 19:53,True
+PAC-0000076,F,1961-01-07,64.02,Adulto mayor,False,Subsidiado,Afrocolombiano,O+,asma,1,2025-01-16 20:07,True
+PAC-0000077,F,1996-12-24,28.06,Adulto joven,False,Contributivo,Palenquero,A+,,0,2025-01-16 23:36,True
+PAC-0000078,F,1955-12-01,69.13,Adulto mayor,False,Subsidiado,Ninguna,O+,hta,1,2025-01-17 07:22,True
+PAC-0000079,F,1943-10-29,81.22,Anciano,False,Subsidiado,Ninguna,O+,hta|dm2,2,2025-01-17 14:19,True
+PAC-0000080,F,1972-02-26,52.89,Adulto,False,Contributivo,Ninguna,A+,,0,2025-01-17 18:58,True
+PAC-0000081,F,1942-04-10,82.77,Anciano,False,Contributivo,Ninguna,O+,hta,1,2025-01-17 19:41,True
+PAC-0000082,F,1996-08-29,28.39,Adulto joven,False,Contributivo,Ninguna,B+,,0,2025-01-18 07:20,True
+PAC-0000083,M,1962-01-29,62.97,Adulto mayor,False,Subsidiado,Afrocolombiano,O+,,0,2025-01-18 10:52,True
+PAC-0000084,M,1961-12-18,63.09,Adulto mayor,False,Contributivo,Raizal,O+,hta,1,2025-01-18 15:33,True
+PAC-0000085,F,2022-06-25,2.57,Preescolar,True,Subsidiado,Ninguna,O+,,0,2025-01-18 19:36,True
+PAC-0000086,M,1978-08-26,46.4,Adulto,False,Contributivo,Ninguna,O+,hta|icc,2,2025-01-18 22:01,True
+PAC-0000087,M,1952-01-19,73,Adulto mayor,False,Subsidiado,Afrocolombiano,O+,hta|dm2,2,2025-01-19 06:12,True
+PAC-0000088,M,1995-07-11,29.53,Adulto joven,False,Subsidiado,Ninguna,AB+,hta,1,2025-01-19 16:33,True
+PAC-0000089,M,1941-08-21,83.41,Anciano,False,Subsidiado,Ninguna,O-,hta|dm2|epoc,3,2025-01-19 18:10,True
+PAC-0000090,F,1996-04-26,28.73,Adulto joven,False,Subsidiado,Afrocolombiano,O+,,0,2025-01-19 19:38,True
+PAC-0000091,F,2021-05-07,3.7,Preescolar,True,Subsidiado,Ninguna,O+,,0,2025-01-19 20:49,True
+PAC-0000092,M,1956-06-26,68.57,Adulto mayor,False,Especial,Ninguna,O+,hta|dm2|erc,3,2025-01-19 21:00,True
+PAC-0000093,F,1935-09-30,89.31,Anciano,False,Contributivo,Ninguna,B+,hta|dm2|acv_previo,3,2025-01-20 09:31,True
+PAC-0000094,M,2000-05-13,24.69,Adulto joven,False,Subsidiado,Ninguna,A+,,0,2025-01-20 09:48,True
+PAC-0000095,F,1984-12-02,40.13,Adulto,False,Subsidiado,Ninguna,O-,,0,2025-01-20 13:12,True
+PAC-0000096,M,1939-02-11,85.94,Anciano,False,Contributivo,Ninguna,O+,hta|epoc|erc,3,2025-01-20 16:22,True
+PAC-0000097,M,2016-11-04,8.21,Escolar,True,Subsidiado,Palenquero,A-,,0,2025-01-20 22:17,True
+PAC-0000098,F,1979-04-25,45.74,Adulto,False,Particular,Ninguna,A+,dm2,1,2025-01-20 23:13,True
+PAC-0000099,F,1930-05-28,94.65,Anciano,False,Particular,Ninguna,O+,epoc|cancer,2,2025-01-21 09:03,True
+PAC-0000100,F,1990-05-27,34.66,Adulto joven,False,Contributivo,Ninguna,A+,,0,2025-01-21 10:08,True
+PAC-0000101,F,1953-10-30,71.23,Adulto mayor,False,Contributivo,Afrocolombiano,O+,,0,2025-01-21 11:15,True
+PAC-0000102,F,1938-07-04,86.55,Anciano,False,Subsidiado,Indígena,O+,hta|fa,2,2025-01-21 14:06,True
+PAC-0000103,M,1971-06-01,53.64,Adulto,False,Subsidiado,Ninguna,O+,hta,1,2025-01-21 16:08,True
+PAC-0000104,F,1978-07-25,46.49,Adulto,False,Contributivo,Ninguna,O+,hta,1,2025-01-21 21:55,True
+PAC-0000105,M,1983-03-09,41.88,Adulto,False,Subsidiado,Ninguna,B+,,0,2025-01-22 00:24,True
+PAC-0000106,M,1997-08-20,27.43,Adulto joven,False,Subsidiado,Afrocolombiano,A+,,0,2025-01-22 09:31,True
+PAC-0000107,M,1984-01-10,41.03,Adulto,False,Contributivo,Ninguna,A+,,0,2025-01-22 17:06,True
+PAC-0000108,F,1981-12-03,43.14,Adulto,False,Contributivo,Afrocolombiano,A+,,0,2025-01-22 18:21,True
+PAC-0000109,M,1964-04-02,60.81,Adulto mayor,False,Contributivo,Ninguna,O+,,0,2025-01-22 21:14,True
+PAC-0000110,F,2024-04-15,0.78,Lactante menor,True,Contributivo,Ninguna,O+,,0,2025-01-24 01:58,True
+PAC-0000111,F,1983-01-09,42.04,Adulto,False,Contributivo,Ninguna,O+,,0,2025-01-24 10:28,True
+PAC-0000112,F,1958-01-15,67.03,Adulto mayor,False,Contributivo,Ninguna,O+,,0,2025-01-24 13:37,True
+PAC-0000113,F,1938-03-18,86.86,Anciano,False,Contributivo,Ninguna,A+,hta,1,2025-01-24 16:37,True
+PAC-0000114,F,1959-09-11,65.37,Adulto mayor,False,Subsidiado,Ninguna,A+,erc,1,2025-01-25 02:39,True
+PAC-0000115,F,1965-04-17,59.78,Adulto,False,Subsidiado,Ninguna,O+,dm2,1,2025-01-25 10:51,True
+PAC-0000116,F,1970-02-06,54.97,Adulto,False,Subsidiado,Ninguna,O-,,0,2025-01-25 14:52,True
+PAC-0000117,F,2003-06-11,21.63,Adulto joven,False,Contributivo,Ninguna,O+,,0,2025-01-25 15:19,True
+PAC-0000118,M,1955-11-23,69.17,Adulto mayor,False,Contributivo,Ninguna,O+,,0,2025-01-25 22:08,True
+PAC-0000119,F,1943-05-03,81.73,Anciano,False,Contributivo,Ninguna,A+,hta|dm2,2,2025-01-25 22:21,True
+PAC-0000120,M,1991-12-17,33.11,Adulto joven,False,Contributivo,Ninguna,A+,,0,2025-01-25 22:34,True
+PAC-0000121,F,1959-07-18,65.53,Adulto mayor,False,Subsidiado,Afrocolombiano,A+,dm2,1,2025-01-26 09:23,True
+PAC-0000122,F,1998-06-14,26.62,Adulto joven,False,Subsidiado,Ninguna,O+,,0,2025-01-26 23:00,True
+PAC-0000123,M,1970-12-14,54.12,Adulto,False,Contributivo,Ninguna,O+,hta,1,2025-01-26 23:21,True
+PAC-0000124,F,1989-02-13,35.95,Adulto joven,False,Contributivo,Ninguna,A+,,0,2025-01-27 06:31,True
+PAC-0000125,M,1960-11-06,64.22,Adulto mayor,False,Contributivo,Ninguna,A+,hta,1,2025-01-27 08:27,True
+PAC-0000126,F,1980-01-30,44.99,Adulto,False,Subsidiado,Ninguna,A+,dm2,1,2025-01-27 09:41,True
+PAC-0000127,M,1926-07-15,98.54,Anciano,False,Subsidiado,Afrocolombiano,A+,,0,2025-01-27 09:44,True
+PAC-0000128,M,1950-12-19,74.11,Adulto mayor,False,Contributivo,Ninguna,O+,,0,2025-01-27 10:58,True
+PAC-0000129,F,2003-06-20,21.61,Adulto joven,False,Contributivo,Afrocolombiano,B+,,0,2025-01-27 19:53,True
+PAC-0000130,F,2024-02-20,0.94,Lactante menor,True,Subsidiado,Afrocolombiano,O-,,0,2025-01-27 20:05,True
+PAC-0000131,M,1969-01-13,56.04,Adulto,False,Particular,Ninguna,O+,,0,2025-01-28 07:37,True
+PAC-0000132,M,1941-09-23,83.35,Anciano,False,Particular,Ninguna,A+,hta|dm2|epoc,3,2025-01-28 17:51,True
+PAC-0000133,F,2004-01-02,21.08,Adulto joven,False,Contributivo,Afrocolombiano,O+,hta,1,2025-01-29 06:42,True
+PAC-0000134,F,1954-04-10,70.81,Adulto mayor,False,Subsidiado,Ninguna,O+,dm2,1,2025-01-29 10:34,True
+PAC-0000135,M,1960-11-23,64.19,Adulto mayor,False,Subsidiado,Ninguna,O+,hta,1,2025-01-30 09:06,True
+PAC-0000136,M,1964-07-01,60.58,Adulto mayor,False,Contributivo,Ninguna,O+,hta,1,2025-01-30 10:06,True
+PAC-0000137,F,1950-12-13,74.13,Adulto mayor,False,Subsidiado,Ninguna,O+,epoc|erc,2,2025-01-30 14:38,True
+PAC-0000138,M,1988-03-09,36.9,Adulto joven,False,Subsidiado,Ninguna,O+,,0,2025-01-30 15:04,True
+PAC-0000139,F,1995-07-15,29.55,Adulto joven,False,Particular,Ninguna,B+,,0,2025-01-31 12:52,True
+PAC-0000140,M,2023-09-12,1.39,Preescolar,True,Subsidiado,Afrocolombiano,A+,,0,2025-01-31 13:20,True
+PAC-0000141,M,1935-10-18,89.29,Anciano,False,Subsidiado,Ninguna,A+,hta|dm2|icc,3,2025-01-31 13:20,True
+PAC-0000142,F,1959-05-31,65.67,Adulto mayor,False,Particular,Ninguna,O+,hta|dm2,2,2025-01-31 18:38,True
+PAC-0000143,F,1988-02-24,36.94,Adulto joven,False,Contributivo,Ninguna,O+,,0,2025-01-31 23:13,True
+PAC-0000144,M,1945-04-02,79.84,Adulto mayor,False,Subsidiado,Ninguna,A+,hta|epoc|acv_previo,3,2025-02-01 17:52,True
+PAC-0000145,F,1944-06-13,80.64,Anciano,False,Contributivo,Ninguna,B+,hta|dm2|epoc|cancer,4,2025-02-01 19:49,True
+PAC-0000146,M,1947-04-08,77.82,Adulto mayor,False,Especial,Ninguna,B+,hta|dm2|erc,3,2025-02-02 01:38,True
+PAC-0000147,M,1954-09-08,70.4,Adulto mayor,False,Contributivo,Ninguna,A+,hta,1,2025-02-02 15:02,True
+PAC-0000148,F,2010-01-05,15.08,Adolescente,True,Especial,Ninguna,O+,,0,2025-02-03 00:36,True
+PAC-0000149,M,1955-02-02,70,Adulto mayor,False,Subsidiado,Ninguna,A+,hta|dm2,2,2025-02-03 07:21,True
+PAC-0000150,M,1977-01-22,48.03,Adulto,False,Subsidiado,Ninguna,A+,,0,2025-02-03 16:13,True
+PAC-0000151,M,1979-09-28,45.35,Adulto,False,Subsidiado,Ninguna,B+,,0,2025-02-03 17:58,True
+PAC-0000152,M,2014-04-15,10.81,Escolar,True,Subsidiado,Ninguna,O+,,0,2025-02-03 19:01,True
+PAC-0000153,M,1971-12-26,53.11,Adulto,False,Subsidiado,Ninguna,A+,hta,1,2025-02-04 13:56,True
+PAC-0000154,F,2002-03-01,22.93,Adulto joven,False,Contributivo,Ninguna,O+,,0,2025-02-04 14:18,True
+PAC-0000155,F,1942-11-06,82.25,Anciano,False,Contributivo,Ninguna,O+,hta,1,2025-02-05 01:17,True
+PAC-0000156,M,1942-04-17,82.81,Anciano,False,Contributivo,Ninguna,O+,hta|dm2,2,2025-02-05 01:49,True
+PAC-0000157,M,1976-04-04,48.84,Adulto,False,Subsidiado,Afrocolombiano,O+,,0,2025-02-05 07:19,True
+PAC-0000158,M,1958-10-13,66.32,Adulto mayor,False,Contributivo,Ninguna,O+,hta,1,2025-02-05 16:31,True
+PAC-0000159,M,1955-02-07,70,Adulto mayor,False,Subsidiado,Ninguna,A+,dm2|fa,2,2025-02-06 09:28,True
+PAC-0000160,F,1991-10-09,33.33,Adulto joven,False,Subsidiado,Palenquero,A+,,0,2025-02-06 10:45,True
+PAC-0000161,F,1970-03-21,54.89,Adulto,False,Contributivo,Ninguna,O+,hta,1,2025-02-07 07:34,True
+PAC-0000162,M,1996-12-04,28.18,Adulto joven,False,Subsidiado,Ninguna,O+,,0,2025-02-07 14:56,True
+PAC-0000163,F,1971-05-12,53.75,Adulto,False,Subsidiado,Ninguna,O+,fa,1,2025-02-08 09:37,True
+PAC-0000164,F,1937-12-05,87.18,Anciano,False,Subsidiado,Afrocolombiano,B+,hta|epoc,2,2025-02-08 10:19,True
+PAC-0000165,M,1958-02-10,67,Adulto mayor,False,Contributivo,Afrocolombiano,B+,asma,1,2025-02-09 21:39,True
+PAC-0000166,M,1988-01-07,37.1,Adulto joven,False,Contributivo,Ninguna,O+,,0,2025-02-10 02:02,True
+PAC-0000167,M,1942-11-05,82.27,Anciano,False,Subsidiado,Indígena,A+,hta|dm2|icc,3,2025-02-10 12:59,True
+PAC-0000168,F,1963-03-23,61.89,Adulto mayor,False,Subsidiado,Ninguna,O+,hta|dm2,2,2025-02-11 07:08,True
+PAC-0000169,F,2004-10-24,20.3,Adulto joven,False,Contributivo,Ninguna,O+,,0,2025-02-11 08:24,True
+PAC-0000170,M,1986-03-21,38.9,Adulto joven,False,Especial,Ninguna,A+,dm2,1,2025-02-11 09:39,True
+PAC-0000171,F,1950-11-29,74.2,Adulto mayor,False,Subsidiado,Ninguna,O+,hta,1,2025-02-11 11:14,True
+PAC-0000172,F,1959-04-29,65.79,Adulto mayor,False,Subsidiado,Ninguna,A+,hta,1,2025-02-11 17:57,True
+PAC-0000173,F,2001-01-31,24.03,Adulto joven,False,Subsidiado,Ninguna,O+,hta,1,2025-02-11 20:58,True
+PAC-0000174,M,1960-06-12,64.67,Adulto mayor,False,Subsidiado,Afrocolombiano,O+,hta|asma|fa,3,2025-02-13 01:37,True
+PAC-0000175,M,1991-02-15,34,Adulto joven,False,Contributivo,Ninguna,O+,hta,1,2025-02-13 09:16,True
+PAC-0000176,M,1979-12-22,45.15,Adulto,False,Subsidiado,Palenquero,O+,,0,2025-02-13 09:17,True
+PAC-0000177,M,1977-05-02,47.79,Adulto,False,Contributivo,Ninguna,O+,hta,1,2025-02-14 10:29,True
+PAC-0000178,F,1991-06-19,33.66,Adulto joven,False,Contributivo,Ninguna,O+,,0,2025-02-14 14:30,True
+PAC-0000179,M,1946-05-12,78.77,Adulto mayor,False,Contributivo,Ninguna,O+,hta|dm2,2,2025-02-15 12:12,True
+PAC-0000180,F,1937-07-14,87.59,Anciano,False,Subsidiado,Afrocolombiano,O+,hta|dm2|fa,3,2025-02-15 14:44,True
+PAC-0000181,F,1975-07-02,49.63,Adulto,False,Subsidiado,Ninguna,O+,,0,2025-02-16 06:19,True
+PAC-0000182,F,1969-07-10,55.61,Adulto,False,Subsidiado,Ninguna,O+,,0,2025-02-16 10:45,True
+PAC-0000183,F,1971-11-29,53.22,Adulto,False,Subsidiado,Ninguna,A+,,0,2025-02-16 18:20,True
+PAC-0000184,M,1993-12-26,31.14,Adulto joven,False,Subsidiado,Afrocolombiano,O+,,0,2025-02-16 21:39,True
+PAC-0000185,M,1937-06-28,87.65,Anciano,False,Subsidiado,Ninguna,O+,hta|dm2,2,2025-02-19 07:08,True
+PAC-0000186,M,1944-01-24,81.07,Anciano,False,Subsidiado,Afrocolombiano,A+,dm2,1,2025-02-19 14:22,True
+PAC-0000187,M,1964-06-09,60.7,Adulto mayor,False,Particular,Ninguna,B+,,0,2025-02-20 08:31,True
+PAC-0000188,F,1938-08-14,86.53,Anciano,False,Subsidiado,Ninguna,O+,erc|fa,2,2025-02-22 17:00,True
+PAC-0000189,M,2009-09-25,15.41,Adolescente,True,Subsidiado,Ninguna,A-,asma,1,2025-02-23 12:27,True
+PAC-0000190,M,1954-02-27,70.99,Adulto mayor,False,Contributivo,Ninguna,A+,hta|asma,2,2025-02-23 14:13,True
+PAC-0000191,F,1941-11-19,83.27,Anciano,False,Contributivo,Ninguna,O+,,0,2025-02-24 10:55,True
+PAC-0000192,M,1973-09-27,51.41,Adulto,False,Particular,Ninguna,B+,asma,1,2025-02-24 15:10,True
+PAC-0000193,M,1940-01-03,85.15,Anciano,False,Particular,Afrocolombiano,A+,,0,2025-02-25 18:07,True
+PAC-0000194,M,1968-07-08,56.64,Adulto,False,Contributivo,Ninguna,O+,hta,1,2025-02-26 07:01,True
+PAC-0000195,F,2005-08-30,19.49,Adulto joven,False,Contributivo,Ninguna,B+,,0,2025-02-26 09:53,True
+PAC-0000196,F,2005-09-10,19.46,Adulto joven,False,Contributivo,Afrocolombiano,O+,asma,1,2025-02-26 13:37,True
+PAC-0000197,F,1999-10-07,25.39,Adulto joven,False,Subsidiado,Raizal,O+,,0,2025-02-27 08:01,True
+PAC-0000198,M,1948-11-13,76.29,Adulto mayor,False,Subsidiado,Ninguna,O+,hta|acv_previo,2,2025-02-27 17:42,True
+PAC-0000199,F,1964-07-31,60.58,Adulto mayor,False,Contributivo,Afrocolombiano,O+,hta|acv_previo,2,2025-02-27 19:29,True
+PAC-0000200,F,2001-08-25,23.51,Adulto joven,False,Subsidiado,Afrocolombiano,O+,,0,2025-02-28 12:00,True
+PAC-0000201,M,1949-03-11,75.97,Adulto mayor,False,Especial,Afrocolombiano,O+,hta,1,2025-02-28 17:11,True
+PAC-0000202,M,1958-12-25,66.18,Adulto mayor,False,Contributivo,Ninguna,O+,hta,1,2025-02-28 19:26,True
+PAC-0000203,M,1931-12-31,93.17,Anciano,False,Subsidiado,Afrocolombiano,O+,hta|fa,2,2025-03-01 06:30,True
+PAC-0000204,F,1952-08-18,72.53,Adulto mayor,False,Especial,Indígena,O+,,0,2025-03-01 11:44,True
+PAC-0000205,M,1985-01-25,40.1,Adulto,False,Subsidiado,Ninguna,O+,asma,1,2025-03-01 19:55,True
+PAC-0000206,M,1977-08-18,47.54,Adulto,False,Contributivo,Ninguna,O+,,0,2025-03-02 02:31,True
+PAC-0000207,M,2024-12-06,0.24,Lactante menor,True,Contributivo,Ninguna,O+,,0,2025-03-02 15:20,True
+PAC-0000208,F,1963-01-23,62.11,Adulto mayor,False,Contributivo,Ninguna,A+,cirrosis,1,2025-03-02 18:44,True
+PAC-0000209,M,1948-05-05,76.82,Adulto mayor,False,Contributivo,Ninguna,O+,hta|cancer,2,2025-03-02 21:55,True
+PAC-0000210,M,1950-07-28,74.6,Adulto mayor,False,Contributivo,Afrocolombiano,B+,,0,2025-03-03 13:05,True
+PAC-0000211,M,1961-03-14,63.97,Adulto mayor,False,Contributivo,Ninguna,A+,hta|icc,2,2025-03-03 15:27,True
+PAC-0000212,F,1961-10-18,63.38,Adulto mayor,False,Contributivo,Ninguna,O+,dm2,1,2025-03-04 11:04,True
+PAC-0000213,F,1990-10-08,34.4,Adulto joven,False,Subsidiado,Ninguna,O+,,0,2025-03-04 18:04,True
+PAC-0000214,M,1935-08-11,89.57,Anciano,False,Subsidiado,Ninguna,O+,,0,2025-03-05 09:34,True
+PAC-0000215,F,1978-11-19,46.29,Adulto,False,Contributivo,Ninguna,A+,,0,2025-03-05 12:56,True
+PAC-0000216,M,1928-04-22,96.87,Anciano,False,Subsidiado,Afrocolombiano,O+,hta|dm2|acv_previo,3,2025-03-05 16:33,True
+PAC-0000217,M,1997-05-22,27.79,Adulto joven,False,Contributivo,Afrocolombiano,O+,,0,2025-03-05 18:26,True
+PAC-0000218,F,2013-01-12,12.15,Adolescente,True,Subsidiado,Ninguna,A+,,0,2025-03-06 11:03,True
+PAC-0000219,M,1957-05-01,67.85,Adulto mayor,False,Particular,Ninguna,O+,erc,1,2025-03-07 08:42,True
+PAC-0000220,M,1966-06-14,58.73,Adulto,False,Subsidiado,Ninguna,A+,hta|epoc,2,2025-03-08 00:54,True
+PAC-0000221,F,1948-12-23,76.21,Adulto mayor,False,Subsidiado,Afrocolombiano,A+,hta|cirrosis|asma,3,2025-03-08 11:12,True
+PAC-0000222,F,2007-03-09,18,Adolescente,True,Contributivo,Ninguna,O+,,0,2025-03-08 15:17,True
+PAC-0000223,M,2008-08-03,16.59,Adolescente,True,Subsidiado,Afrocolombiano,O+,,0,2025-03-08 16:20,True
+PAC-0000224,F,1950-10-06,74.42,Adulto mayor,False,Contributivo,Afrocolombiano,O+,hta,1,2025-03-09 09:49,True
+PAC-0000225,F,1985-09-09,39.5,Adulto joven,False,Subsidiado,Indígena,O+,,0,2025-03-09 19:42,True
+PAC-0000226,F,2006-02-19,19.06,Adulto joven,False,Subsidiado,Ninguna,O+,dm2,1,2025-03-11 07:34,True
+PAC-0000227,F,1967-06-12,57.75,Adulto,False,Particular,Ninguna,O+,,0,2025-03-11 13:59,True
+PAC-0000228,M,2024-03-11,1,Lactante menor,True,Contributivo,Ninguna,O+,,0,2025-03-11 17:46,True
+PAC-0000229,M,1970-08-24,54.55,Adulto,False,Especial,Afrocolombiano,B+,,0,2025-03-11 19:13,True
+PAC-0000230,M,2024-05-13,0.83,Lactante menor,True,Subsidiado,Ninguna,O+,,0,2025-03-12 01:06,True
+PAC-0000231,F,1964-04-04,60.94,Adulto mayor,False,Contributivo,Afrocolombiano,O+,dm2,1,2025-03-14 12:10,True
+PAC-0000232,F,1944-12-10,80.26,Anciano,False,Subsidiado,Ninguna,A+,hta|fa,2,2025-03-14 13:38,True
+PAC-0000233,M,1965-10-15,59.42,Adulto,False,Subsidiado,Afrocolombiano,O+,cancer,1,2025-03-16 00:29,True
+PAC-0000234,F,1985-03-06,40.03,Adulto,False,Contributivo,Afrocolombiano,O+,hta,1,2025-03-16 12:23,True
+PAC-0000235,F,1970-06-01,54.79,Adulto,False,Especial,Ninguna,A-,,0,2025-03-16 14:08,True
+PAC-0000236,F,1977-08-25,47.56,Adulto,False,Subsidiado,Ninguna,O+,icc,1,2025-03-16 17:50,True
+PAC-0000237,F,1963-11-09,61.35,Adulto mayor,False,Subsidiado,Ninguna,O+,hta,1,2025-03-16 18:07,True
+PAC-0000238,F,1975-05-20,49.82,Adulto,False,Contributivo,Ninguna,O+,,0,2025-03-16 22:20,True
+PAC-0000239,M,1960-08-18,64.57,Adulto mayor,False,Subsidiado,Ninguna,B+,hta,1,2025-03-16 23:17,True
+PAC-0000240,M,2021-10-20,3.41,Preescolar,True,Particular,Afrocolombiano,O+,,0,2025-03-17 19:04,True
+PAC-0000241,F,2021-07-31,3.63,Preescolar,True,Subsidiado,Ninguna,O+,,0,2025-03-18 00:19,True
+PAC-0000242,M,1936-03-18,89,Anciano,False,Subsidiado,Ninguna,A+,hta|dm2|icc|acv_previo,4,2025-03-18 11:02,True
+PAC-0000243,F,1988-04-25,36.9,Adulto joven,False,Contributivo,Ninguna,O+,,0,2025-03-18 13:05,True
+PAC-0000244,M,2000-05-24,24.82,Adulto joven,False,Subsidiado,Afrocolombiano,A+,cancer,1,2025-03-19 01:26,True
+PAC-0000245,M,1991-04-10,33.94,Adulto joven,False,Contributivo,Afrocolombiano,O+,,0,2025-03-19 08:53,True
+PAC-0000246,M,1995-11-26,29.31,Adulto joven,False,Contributivo,Ninguna,B+,,0,2025-03-19 12:14,True
+PAC-0000247,F,1967-06-06,57.79,Adulto,False,Subsidiado,Ninguna,O+,,0,2025-03-19 13:14,True
+PAC-0000248,M,1970-08-18,54.59,Adulto,False,Contributivo,Afrocolombiano,O+,hta,1,2025-03-20 00:54,True
+PAC-0000249,F,1978-02-23,47.07,Adulto,False,Subsidiado,Ninguna,O+,,0,2025-03-20 02:06,True
+PAC-0000250,F,1969-11-26,55.31,Adulto,False,Contributivo,Ninguna,B+,dm2|asma,2,2025-03-20 05:27,True
+PAC-0000251,F,1976-09-06,48.53,Adulto,False,Contributivo,Ninguna,O+,,0,2025-03-20 08:35,True
+PAC-0000252,M,1945-01-07,80.2,Anciano,False,Subsidiado,Ninguna,B+,hta|dm2,2,2025-03-20 10:30,True
+PAC-0000253,F,1984-01-13,41.18,Adulto,False,Subsidiado,Raizal,A+,asma,1,2025-03-20 16:48,True
+PAC-0000254,M,1996-03-27,28.98,Adulto joven,False,Contributivo,Ninguna,O+,,0,2025-03-21 10:29,True
+PAC-0000255,F,1953-06-28,71.73,Adulto mayor,False,Subsidiado,Ninguna,A+,dm2|fa,2,2025-03-21 20:24,True
+PAC-0000256,F,1937-04-11,87.95,Anciano,False,Contributivo,Ninguna,AB-,hta|dm2|epoc,3,2025-03-22 08:05,True
+PAC-0000257,M,1976-08-02,48.64,Adulto,False,Contributivo,Ninguna,A+,hta|icc|asma,3,2025-03-22 18:12,True
+PAC-0000258,M,1937-08-14,87.6,Anciano,False,Contributivo,Ninguna,A+,hta|epoc|acv_previo|fa,4,2025-03-22 20:26,True
+PAC-0000259,F,1981-02-04,44.13,Adulto,False,Contributivo,Ninguna,O+,,0,2025-03-23 13:12,True
+PAC-0000260,F,1959-07-29,65.65,Adulto mayor,False,Contributivo,Ninguna,O+,cancer,1,2025-03-23 19:43,True
+PAC-0000261,M,1983-07-08,41.71,Adulto,False,Contributivo,Indígena,A+,hta|dm2,2,2025-03-25 07:27,True
+PAC-0000262,M,1942-11-06,82.38,Anciano,False,Contributivo,Palenquero,A+,hta|fa,2,2025-03-25 07:55,True
+PAC-0000263,F,1991-04-22,33.92,Adulto joven,False,Contributivo,Indígena,O+,hta|dm2,2,2025-03-25 11:06,True
+PAC-0000264,F,1989-07-17,35.69,Adulto joven,False,Particular,Ninguna,O+,,0,2025-03-25 11:57,True
+PAC-0000265,F,2010-08-16,14.61,Adolescente,True,Contributivo,Raizal,O+,,0,2025-03-25 16:13,True
+PAC-0000266,F,2010-02-12,15.12,Adolescente,True,Subsidiado,Ninguna,O+,,0,2025-03-27 02:11,True
+PAC-0000267,F,2025-03-08,0.05,Lactante menor,True,Contributivo,Ninguna,A+,,0,2025-03-28 03:06,True
+PAC-0000268,F,1976-01-18,49.19,Adulto,False,Contributivo,Afrocolombiano,O+,,0,2025-03-28 10:26,True
+PAC-0000269,F,1969-12-06,55.31,Adulto,False,Subsidiado,Ninguna,A+,hta|icc,2,2025-03-29 07:54,True
+PAC-0000270,M,1962-05-08,62.89,Adulto mayor,False,Subsidiado,Ninguna,O+,hta|fa,2,2025-03-29 12:25,True
+PAC-0000271,F,2015-03-06,10.07,Escolar,True,Contributivo,Ninguna,A+,,0,2025-03-31 00:40,True
+PAC-0000272,M,1956-11-19,68.36,Adulto mayor,False,Subsidiado,Ninguna,A-,hta|dm2,2,2025-03-31 16:58,True
+PAC-0000273,F,1989-07-22,35.69,Adulto joven,False,Contributivo,Ninguna,A+,hta,1,2025-04-01 11:10,True
+PAC-0000274,F,2020-11-12,4.39,Preescolar,True,Subsidiado,Ninguna,B+,,0,2025-04-03 08:51,True
+PAC-0000275,F,1987-04-29,37.93,Adulto joven,False,Subsidiado,Ninguna,O+,hta,1,2025-04-03 09:59,True
+PAC-0000276,M,1963-10-26,61.44,Adulto mayor,False,Contributivo,Ninguna,O+,,0,2025-04-03 13:13,True
+PAC-0000277,M,1962-03-08,63.07,Adulto mayor,False,Contributivo,Ninguna,O+,hta,1,2025-04-04 06:30,True
+PAC-0000278,M,1966-01-20,59.2,Adulto,False,Contributivo,Ninguna,A+,hta,1,2025-04-04 19:37,True
+PAC-0000279,F,1976-08-20,48.62,Adulto,False,Subsidiado,Ninguna,O+,,0,2025-04-05 13:21,True
+PAC-0000280,M,1959-02-14,66.14,Adulto mayor,False,Contributivo,Afrocolombiano,O+,hta,1,2025-04-05 16:37,True
+PAC-0000281,M,2006-08-11,18.65,Adulto joven,False,Subsidiado,Ninguna,B+,,0,2025-04-06 11:05,True
+PAC-0000282,M,1998-06-18,26.8,Adulto joven,False,Contributivo,Ninguna,O+,,0,2025-04-07 09:05,True
+PAC-0000283,M,1936-12-25,88.28,Anciano,False,Contributivo,Ninguna,O+,hta|epoc|erc,3,2025-04-07 12:24,True
+PAC-0000284,M,2011-01-21,14.21,Adolescente,True,Especial,Ninguna,O+,,0,2025-04-08 22:02,True
+PAC-0000285,M,1997-01-27,28.2,Adulto joven,False,Contributivo,Ninguna,O+,erc,1,2025-04-09 06:36,True
+PAC-0000286,M,1964-05-27,60.87,Adulto mayor,False,Contributivo,Ninguna,O+,hta,1,2025-04-09 10:37,True
+PAC-0000287,F,1957-06-08,67.84,Adulto mayor,False,Contributivo,Afrocolombiano,O+,hta|erc,2,2025-04-09 19:11,True
+PAC-0000288,F,1998-08-29,26.61,Adulto joven,False,Subsidiado,Ninguna,O+,,0,2025-04-09 19:19,True
+PAC-0000289,M,1952-08-17,72.65,Adulto mayor,False,Contributivo,Ninguna,O+,,0,2025-04-10 15:37,True
+PAC-0000290,F,1937-01-02,88.27,Anciano,False,Subsidiado,Ninguna,O+,icc,1,2025-04-11 08:30,True
+PAC-0000291,M,1944-04-14,80.99,Anciano,False,Subsidiado,Ninguna,O+,hta,1,2025-04-11 12:56,True
+PAC-0000292,M,1940-01-19,85.23,Anciano,False,Contributivo,Ninguna,B+,hta|asma,2,2025-04-11 21:34,True
+PAC-0000293,M,1994-06-02,30.86,Adulto joven,False,Contributivo,Ninguna,O+,icc,1,2025-04-12 18:24,True
+PAC-0000294,M,1947-07-06,77.77,Adulto mayor,False,Subsidiado,Ninguna,O+,epoc,1,2025-04-12 19:20,True
+PAC-0000295,F,2002-09-27,22.54,Adulto joven,False,Contributivo,Ninguna,O+,dm2,1,2025-04-12 21:10,True
+PAC-0000296,F,2024-01-17,1.24,Preescolar,True,Contributivo,Ninguna,A+,,0,2025-04-13 06:13,True
+PAC-0000297,F,2008-03-31,17.04,Adolescente,True,Subsidiado,Ninguna,O+,,0,2025-04-14 10:53,True
+PAC-0000298,M,2021-07-31,3.7,Preescolar,True,Contributivo,Ninguna,O+,,0,2025-04-14 12:42,True
+PAC-0000299,F,2000-08-07,24.69,Adulto joven,False,Subsidiado,Ninguna,O-,,0,2025-04-15 00:32,True
+PAC-0000300,M,1945-07-20,79.74,Adulto mayor,False,Subsidiado,Ninguna,O+,hta|dm2|erc,3,2025-04-15 05:24,True
+PAC-0000301,F,2004-07-13,20.76,Adulto joven,False,Subsidiado,Indígena,O+,,0,2025-04-15 11:20,True
+PAC-0000302,M,1969-01-15,56.25,Adulto,False,Contributivo,Ninguna,B+,,0,2025-04-15 16:34,True
+PAC-0000303,F,1963-06-26,61.81,Adulto mayor,False,Contributivo,Ninguna,O+,dm2|erc,2,2025-04-16 06:03,True
+PAC-0000304,F,1989-03-09,36.1,Adulto joven,False,Contributivo,Palenquero,O+,,0,2025-04-16 09:20,True
+PAC-0000305,M,1958-09-24,66.56,Adulto mayor,False,Particular,Ninguna,O+,,0,2025-04-16 14:08,True
+PAC-0000306,F,2019-02-18,6.16,Escolar,True,Particular,Ninguna,O+,,0,2025-04-17 16:15,True
+PAC-0000307,M,1956-04-02,69.04,Adulto mayor,False,Contributivo,Ninguna,O+,hta,1,2025-04-18 18:34,True
+PAC-0000308,F,1974-06-01,50.88,Adulto,False,Contributivo,Ninguna,A+,hta,1,2025-04-19 11:29,True
+PAC-0000309,F,1991-04-02,34.05,Adulto joven,False,Contributivo,Ninguna,O+,hta,1,2025-04-19 23:22,True
+PAC-0000310,M,1954-01-06,71.29,Adulto mayor,False,Contributivo,Ninguna,O+,hta|dm2|icc,3,2025-04-20 05:56,True
+PAC-0000311,F,1995-02-20,30.16,Adulto joven,False,Subsidiado,Ninguna,O+,,0,2025-04-20 09:12,True
+PAC-0000312,F,2024-10-21,0.5,Lactante menor,True,Especial,Ninguna,A+,,0,2025-04-21 20:54,True
+PAC-0000313,F,1966-10-23,58.5,Adulto,False,Contributivo,Ninguna,O+,hta|epoc,2,2025-04-22 08:36,True
+PAC-0000314,M,1962-07-02,62.81,Adulto mayor,False,Contributivo,Ninguna,A+,dm2,1,2025-04-23 10:04,True
+PAC-0000315,F,1953-07-24,71.75,Adulto mayor,False,Contributivo,Ninguna,O+,hta,1,2025-04-24 10:22,True
+PAC-0000316,F,1951-05-28,73.91,Adulto mayor,False,Especial,Indígena,A+,epoc,1,2025-04-24 13:20,True
+PAC-0000317,M,1982-01-27,43.24,Adulto,False,Contributivo,Ninguna,O+,,0,2025-04-25 07:53,True
+PAC-0000318,F,2024-07-10,0.79,Lactante menor,True,Subsidiado,Ninguna,A+,,0,2025-04-25 08:43,True
+PAC-0000319,F,1955-03-18,70.11,Adulto mayor,False,Contributivo,Afrocolombiano,O+,hta,1,2025-04-25 13:26,True
+PAC-0000320,F,1952-04-27,72.99,Adulto mayor,False,Contributivo,Afrocolombiano,O+,,0,2025-04-25 14:09,True
+PAC-0000321,M,1991-10-17,33.52,Adulto joven,False,Subsidiado,Ninguna,O+,,0,2025-04-25 14:41,True
+PAC-0000322,M,1999-12-23,25.34,Adulto joven,False,Subsidiado,Afrocolombiano,O+,dm2|asma,2,2025-04-25 19:59,True
+PAC-0000323,M,1951-11-11,73.46,Adulto mayor,False,Subsidiado,Ninguna,O+,hta,1,2025-04-27 22:50,True
+PAC-0000324,F,2001-01-14,24.29,Adulto joven,False,Subsidiado,Afrocolombiano,A+,,0,2025-04-29 08:52,True
+PAC-0000325,M,1955-12-12,69.38,Adulto mayor,False,Contributivo,Ninguna,A+,acv_previo,1,2025-04-29 11:23,True
+PAC-0000326,M,1955-07-05,69.82,Adulto mayor,False,Contributivo,Ninguna,O+,,0,2025-04-29 19:12,True
+PAC-0000327,M,1976-03-27,49.09,Adulto,False,Particular,Ninguna,O+,hta,1,2025-04-30 00:29,True
+PAC-0000328,M,1962-01-02,63.32,Adulto mayor,False,Contributivo,Ninguna,O+,dm2|acv_previo,2,2025-04-30 11:29,True
+PAC-0000329,M,1947-02-19,78.19,Adulto mayor,False,Subsidiado,Afrocolombiano,A+,,0,2025-04-30 13:02,True
+PAC-0000330,M,1987-08-08,37.73,Adulto joven,False,Contributivo,Ninguna,A+,,0,2025-04-30 17:23,True
+PAC-0000331,M,2005-12-30,19.33,Adulto joven,False,Contributivo,Ninguna,O+,,0,2025-04-30 18:58,True
+PAC-0000332,F,1964-09-23,60.6,Adulto mayor,False,Particular,Ninguna,O+,,0,2025-04-30 20:54,True
+PAC-0000333,F,1999-01-28,26.26,Adulto joven,False,Subsidiado,Ninguna,O+,asma,1,2025-05-01 02:48,True
+PAC-0000334,M,1940-10-02,84.58,Anciano,False,Contributivo,Ninguna,O+,hta|epoc,2,2025-05-02 19:19,True
+PAC-0000335,M,1960-04-07,65.07,Adulto mayor,False,Contributivo,Afrocolombiano,O+,hta|dm2,2,2025-05-03 19:27,True
+PAC-0000336,M,2002-10-15,22.55,Adulto joven,False,Contributivo,Afrocolombiano,O+,,0,2025-05-03 19:49,True
+PAC-0000337,M,1988-10-25,36.53,Adulto joven,False,Contributivo,Ninguna,O+,asma,1,2025-05-05 22:40,True
+PAC-0000338,M,1942-06-11,82.9,Anciano,False,Contributivo,Ninguna,A+,hta,1,2025-05-06 00:06,True
+PAC-0000339,F,1983-01-20,42.29,Adulto,False,Subsidiado,Afrocolombiano,O-,erc,1,2025-05-06 09:40,True
+PAC-0000340,F,1965-11-23,59.45,Adulto,False,Contributivo,Ninguna,O+,erc,1,2025-05-06 15:47,True
+PAC-0000341,M,1959-10-06,65.58,Adulto mayor,False,Contributivo,Ninguna,O+,dm2|icc,2,2025-05-06 17:19,True
+PAC-0000342,M,2021-06-03,3.92,Preescolar,True,Contributivo,Ninguna,A+,,0,2025-05-06 17:22,True
+PAC-0000343,F,1999-01-02,26.34,Adulto joven,False,Contributivo,Afrocolombiano,O+,,0,2025-05-06 20:18,True
+PAC-0000344,M,2024-11-15,0.47,Lactante menor,True,Subsidiado,Ninguna,O+,,0,2025-05-06 20:35,True
+PAC-0000345,M,1992-06-27,32.86,Adulto joven,False,Contributivo,Ninguna,O+,,0,2025-05-07 06:18,True
+PAC-0000346,M,1960-07-21,64.79,Adulto mayor,False,Subsidiado,Ninguna,A+,dm2,1,2025-05-07 13:39,True
+PAC-0000347,F,1974-11-17,50.47,Adulto,False,Contributivo,Indígena,O+,,0,2025-05-07 18:00,True
+PAC-0000348,F,1957-03-26,68.11,Adulto mayor,False,Subsidiado,Ninguna,O+,hta|dm2,2,2025-05-07 20:40,True
+PAC-0000349,M,1966-12-24,58.37,Adulto,False,Contributivo,Ninguna,O+,dm2,1,2025-05-08 17:24,True
+PAC-0000350,F,1973-12-11,51.41,Adulto,False,Contributivo,Ninguna,O+,hta,1,2025-05-09 09:03,True
+PAC-0000351,M,1978-10-23,46.54,Adulto,False,Subsidiado,Ninguna,A+,hta,1,2025-05-09 10:09,True
+PAC-0000352,M,1937-05-10,88,Anciano,False,Subsidiado,Ninguna,O+,hta|dm2|epoc|vih,4,2025-05-09 10:45,True
+PAC-0000353,M,1995-03-05,30.18,Adulto joven,False,Subsidiado,Ninguna,O+,,0,2025-05-11 12:16,True
+PAC-0000354,F,1948-02-01,77.27,Adulto mayor,False,Subsidiado,Ninguna,O+,cancer,1,2025-05-11 18:34,True
+PAC-0000355,M,1940-03-02,85.19,Anciano,False,Contributivo,Afrocolombiano,O+,dm2,1,2025-05-11 21:40,True
+PAC-0000356,F,1966-07-19,58.81,Adulto,False,Contributivo,Ninguna,O+,dm2,1,2025-05-12 16:28,True
+PAC-0000357,F,1975-12-22,49.39,Adulto,False,Contributivo,Afrocolombiano,O+,hta|cancer,2,2025-05-13 07:03,True
+PAC-0000358,M,2020-12-24,4.38,Preescolar,True,Contributivo,Ninguna,A+,,0,2025-05-13 19:46,True
+PAC-0000359,M,1941-03-27,84.13,Anciano,False,Subsidiado,Ninguna,O+,hta|fa,2,2025-05-14 09:07,True
+PAC-0000360,F,1943-11-03,81.53,Anciano,False,Contributivo,Raizal,O+,,0,2025-05-14 11:55,True
+PAC-0000361,F,1980-10-22,44.56,Adulto,False,Especial,Ninguna,O+,,0,2025-05-14 13:56,True
+PAC-0000362,M,1944-03-08,81.18,Anciano,False,Contributivo,Afrocolombiano,O+,hta|dm2,2,2025-05-14 16:33,True
+PAC-0000363,M,2007-02-22,18.22,Adulto joven,False,Especial,Afrocolombiano,O+,,0,2025-05-14 17:06,True
+PAC-0000364,F,1977-10-04,47.61,Adulto,False,Contributivo,Ninguna,A+,,0,2025-05-15 06:16,True
+PAC-0000365,F,1957-06-14,67.92,Adulto mayor,False,Contributivo,Indígena,A+,hta,1,2025-05-15 09:55,True
+PAC-0000366,F,1947-10-28,77.55,Adulto mayor,False,Contributivo,Ninguna,A+,hta|erc,2,2025-05-15 17:53,True
+PAC-0000367,F,2024-11-05,0.53,Lactante menor,True,Subsidiado,Ninguna,O+,,0,2025-05-16 13:23,True
+PAC-0000368,M,1973-03-29,52.13,Adulto,False,Contributivo,Ninguna,O+,,0,2025-05-16 13:34,True
+PAC-0000369,F,1993-05-26,31.98,Adulto joven,False,Contributivo,Afrocolombiano,O+,,0,2025-05-17 06:25,True
+PAC-0000370,M,1970-12-27,54.39,Adulto,False,Contributivo,Ninguna,O+,acv_previo,1,2025-05-17 09:04,True
+PAC-0000371,M,1953-01-21,72.32,Adulto mayor,False,Subsidiado,Ninguna,O+,hta,1,2025-05-17 11:19,True
+PAC-0000372,M,1936-08-25,88.73,Anciano,False,Contributivo,Ninguna,A+,epoc|fa,2,2025-05-17 11:35,True
+PAC-0000373,M,1952-10-21,72.57,Adulto mayor,False,Subsidiado,Afrocolombiano,O+,dm2,1,2025-05-17 15:14,True
+PAC-0000374,M,1967-01-29,58.3,Adulto,False,Contributivo,Afrocolombiano,O+,dm2,1,2025-05-17 20:58,True
+PAC-0000375,M,1976-01-16,49.34,Adulto,False,Subsidiado,Ninguna,O+,dm2,1,2025-05-18 04:25,True
+PAC-0000376,F,1936-10-06,88.61,Anciano,False,Contributivo,Afrocolombiano,O+,hta|dm2|fa,3,2025-05-18 10:56,True
+PAC-0000377,F,1994-12-21,30.41,Adulto joven,False,Contributivo,Ninguna,A+,,0,2025-05-18 14:01,True
+PAC-0000378,M,1947-06-02,77.96,Adulto mayor,False,Subsidiado,Ninguna,A+,,0,2025-05-18 15:55,True
+PAC-0000379,M,1987-11-09,37.52,Adulto joven,False,Particular,Afrocolombiano,A+,,0,2025-05-18 17:39,True
+PAC-0000380,F,1929-03-16,96.18,Anciano,False,Subsidiado,Afrocolombiano,B+,fa,1,2025-05-19 18:29,True
+PAC-0000381,M,1949-06-07,75.95,Adulto mayor,False,Subsidiado,Ninguna,O+,dm2|erc,2,2025-05-20 08:19,True
+PAC-0000382,M,1980-07-03,44.88,Adulto,False,Contributivo,Ninguna,B+,dm2,1,2025-05-20 08:27,True
+PAC-0000383,M,1989-03-25,36.15,Adulto joven,False,Contributivo,Ninguna,A+,,0,2025-05-20 17:27,True
+PAC-0000384,F,1932-06-10,92.94,Anciano,False,Subsidiado,Ninguna,A+,hta|dm2|icc|acv_previo,4,2025-05-20 21:36,True
+PAC-0000385,M,1961-09-18,63.67,Adulto mayor,False,Contributivo,Ninguna,O+,hta,1,2025-05-20 23:34,True
+PAC-0000386,M,2018-10-15,6.6,Escolar,True,Contributivo,Ninguna,O+,,0,2025-05-21 15:09,True
+PAC-0000387,F,2000-09-05,24.71,Adulto joven,False,Contributivo,Ninguna,O+,,0,2025-05-21 15:59,True
+PAC-0000388,M,1979-11-08,45.53,Adulto,False,Particular,Afrocolombiano,A+,,0,2025-05-21 16:35,True
+PAC-0000389,F,1990-11-10,34.53,Adulto joven,False,Contributivo,Afrocolombiano,O+,,0,2025-05-21 19:01,True
+PAC-0000390,M,1969-11-16,55.51,Adulto,False,Subsidiado,Ninguna,O+,,0,2025-05-21 22:43,True
+PAC-0000391,F,1988-12-18,36.42,Adulto joven,False,Contributivo,Ninguna,O+,acv_previo,1,2025-05-22 14:38,True
+PAC-0000392,M,1926-10-18,98.59,Anciano,False,Subsidiado,Palenquero,O+,dm2|icc|cancer|fa,4,2025-05-22 15:48,True
+PAC-0000393,M,1966-02-21,59.25,Adulto,False,Contributivo,Ninguna,O+,,0,2025-05-22 20:27,True
+PAC-0000394,F,1954-03-02,71.23,Adulto mayor,False,Contributivo,Indígena,O+,,0,2025-05-24 13:42,True
+PAC-0000395,M,1939-04-28,86.08,Anciano,False,Contributivo,Ninguna,B+,dm2|vih|acv_previo,3,2025-05-25 11:20,True
+PAC-0000396,F,1951-01-19,74.35,Adulto mayor,False,Subsidiado,Afrocolombiano,A+,hta,1,2025-05-26 02:09,True
+PAC-0000397,M,2005-01-24,20.33,Adulto joven,False,Contributivo,Ninguna,A+,,0,2025-05-26 06:24,True
+PAC-0000398,M,1955-02-20,70.26,Adulto mayor,False,Subsidiado,Ninguna,A+,asma,1,2025-05-26 07:59,True
+PAC-0000399,F,1980-11-10,44.54,Adulto,False,Subsidiado,Afrocolombiano,O+,hta,1,2025-05-26 14:43,True
+PAC-0000400,F,1977-08-01,47.82,Adulto,False,Contributivo,Ninguna,O+,,0,2025-05-27 09:15,True
+PAC-0000401,M,1931-03-19,94.19,Anciano,False,Subsidiado,Ninguna,A+,hta|icc|acv_previo|fa,4,2025-05-27 12:19,True
+PAC-0000402,F,1984-06-22,40.93,Adulto,False,Subsidiado,Ninguna,A+,hta,1,2025-05-28 07:19,True
+PAC-0000403,F,1946-12-15,78.45,Adulto mayor,False,Contributivo,Ninguna,O-,epoc|asma,2,2025-05-28 16:21,True
+PAC-0000404,F,2020-06-16,4.95,Preescolar,True,Subsidiado,Afrocolombiano,A+,,0,2025-05-28 17:14,True
+PAC-0000405,M,1992-11-08,32.55,Adulto joven,False,Contributivo,Ninguna,O+,dm2,1,2025-05-28 22:32,True
+PAC-0000406,F,2002-08-11,22.8,Adulto joven,False,Subsidiado,Ninguna,A+,,0,2025-05-29 05:32,True
+PAC-0000407,F,1996-04-03,29.15,Adulto joven,False,Subsidiado,Ninguna,A+,,0,2025-05-29 08:07,True
+PAC-0000408,F,1992-09-14,32.7,Adulto joven,False,Subsidiado,Ninguna,A+,asma,1,2025-05-29 08:40,True
+PAC-0000409,M,1952-12-22,72.43,Adulto mayor,False,Subsidiado,Ninguna,O+,,0,2025-05-29 14:48,True
+PAC-0000410,M,1946-06-08,78.97,Adulto mayor,False,Contributivo,Ninguna,O+,hta,1,2025-05-29 15:58,True
+PAC-0000411,F,1940-10-07,84.64,Anciano,False,Particular,Afrocolombiano,O+,,0,2025-05-29 23:20,True
+PAC-0000412,F,1949-01-15,76.37,Adulto mayor,False,Subsidiado,Afrocolombiano,A+,hta,1,2025-05-30 09:16,True
+PAC-0000413,M,1949-08-09,75.81,Adulto mayor,False,Subsidiado,Ninguna,O+,hta|erc,2,2025-05-30 10:37,True
+PAC-0000414,F,1978-10-26,46.6,Adulto,False,Subsidiado,Ninguna,O+,erc,1,2025-05-31 03:52,True
+PAC-0000415,F,1945-08-06,79.82,Adulto mayor,False,Contributivo,Ninguna,A+,hta|asma,2,2025-05-31 06:18,True
+PAC-0000416,F,1987-06-11,37.97,Adulto joven,False,Subsidiado,Afrocolombiano,O+,,0,2025-05-31 08:19,True
+PAC-0000417,F,1979-12-04,45.49,Adulto,False,Subsidiado,Ninguna,O+,,0,2025-06-01 11:32,True
+PAC-0000418,F,1985-01-06,40.4,Adulto,False,Contributivo,Afrocolombiano,AB+,,0,2025-06-01 18:32,True
+PAC-0000419,F,1945-06-09,79.98,Adulto mayor,False,Especial,Ninguna,A+,,0,2025-06-01 23:43,True
+PAC-0000420,F,1952-05-03,73.08,Adulto mayor,False,Contributivo,Ninguna,O+,icc|fa,2,2025-06-02 13:46,True
+PAC-0000421,F,2003-12-18,21.46,Adulto joven,False,Contributivo,Ninguna,O+,,0,2025-06-03 08:09,True
+PAC-0000422,M,1951-01-05,74.41,Adulto mayor,False,Contributivo,Ninguna,A+,hta|dm2|fa,3,2025-06-03 13:18,True
+PAC-0000423,F,1946-03-27,79.19,Adulto mayor,False,Subsidiado,Ninguna,A+,icc,1,2025-06-03 13:27,True
+PAC-0000424,M,1953-12-14,71.47,Adulto mayor,False,Particular,Ninguna,O+,,0,2025-06-04 13:22,True
+PAC-0000425,F,2005-10-23,19.61,Adulto joven,False,Contributivo,Ninguna,O+,,0,2025-06-04 14:05,True
+PAC-0000426,F,1961-09-15,63.72,Adulto mayor,False,Subsidiado,Afrocolombiano,O+,,0,2025-06-04 21:10,True
+PAC-0000427,M,2002-04-17,23.13,Adulto joven,False,Subsidiado,Afrocolombiano,A+,,0,2025-06-05 09:36,True
+PAC-0000428,M,1956-10-19,68.63,Adulto mayor,False,Subsidiado,Ninguna,O+,hta|dm2,2,2025-06-05 11:14,True
+PAC-0000429,M,1951-05-29,74.02,Adulto mayor,False,Subsidiado,Ninguna,O+,hta,1,2025-06-06 07:07,True
+PAC-0000430,F,1980-06-28,44.94,Adulto,False,Subsidiado,Ninguna,A+,,0,2025-06-08 10:39,True
+PAC-0000431,M,2001-03-06,24.26,Adulto joven,False,Contributivo,Ninguna,O+,asma,1,2025-06-08 23:15,True
+PAC-0000432,M,1953-09-23,71.71,Adulto mayor,False,Contributivo,Ninguna,O+,dm2,1,2025-06-09 11:10,True
+PAC-0000433,F,1949-01-02,76.43,Adulto mayor,False,Contributivo,Ninguna,O+,hta|dm2|icc|fa,4,2025-06-09 16:42,True
+PAC-0000434,M,2022-12-18,2.48,Preescolar,True,Contributivo,Ninguna,O+,,0,2025-06-10 03:12,True
+PAC-0000435,F,2001-10-18,23.64,Adulto joven,False,Subsidiado,Ninguna,AB+,,0,2025-06-10 09:25,True
+PAC-0000436,M,2000-08-02,24.86,Adulto joven,False,Contributivo,Ninguna,A+,,0,2025-06-11 06:19,True
+PAC-0000437,M,1947-11-23,77.55,Adulto mayor,False,Contributivo,Afrocolombiano,O+,hta|icc,2,2025-06-11 06:32,True
+PAC-0000438,M,1965-01-16,60.4,Adulto mayor,False,Subsidiado,Afrocolombiano,B+,hta,1,2025-06-11 06:44,True
+PAC-0000439,F,1979-02-26,46.29,Adulto,False,Subsidiado,Afrocolombiano,O+,dm2,1,2025-06-11 06:45,True
+PAC-0000440,F,1977-05-18,48.07,Adulto,False,Subsidiado,Afrocolombiano,O+,hta,1,2025-06-12 09:46,True
+PAC-0000441,F,1992-02-20,33.31,Adulto joven,False,Contributivo,Ninguna,O+,hta,1,2025-06-13 13:29,True
+PAC-0000442,M,1966-11-25,58.55,Adulto,False,Subsidiado,Ninguna,O+,dm2,1,2025-06-13 19:19,True
+PAC-0000443,M,1940-09-09,84.76,Anciano,False,Contributivo,Afrocolombiano,O+,dm2,1,2025-06-13 19:45,True
+PAC-0000444,M,1948-05-06,77.1,Adulto mayor,False,Contributivo,Ninguna,O+,hta|erc,2,2025-06-13 20:49,True
+PAC-0000445,M,2025-05-20,0.07,Lactante menor,True,Subsidiado,Ninguna,O+,,0,2025-06-14 07:49,True
+PAC-0000446,M,1958-06-25,66.97,Adulto mayor,False,Subsidiado,Afrocolombiano,O+,,0,2025-06-14 10:58,True
+PAC-0000447,F,2002-01-18,23.41,Adulto joven,False,Subsidiado,Ninguna,O+,asma,1,2025-06-15 01:51,True
+PAC-0000448,M,1997-11-17,27.58,Adulto joven,False,Contributivo,Ninguna,O+,,0,2025-06-15 07:14,True
+PAC-0000449,M,1972-03-04,53.28,Adulto,False,Subsidiado,Ninguna,A+,hta|dm2,2,2025-06-15 09:23,True
+PAC-0000450,F,2021-05-24,4.06,Preescolar,True,Subsidiado,Ninguna,O+,,0,2025-06-15 10:46,True
+PAC-0000451,M,1963-03-25,62.23,Adulto mayor,False,Contributivo,Ninguna,O+,hta,1,2025-06-16 05:14,True
+PAC-0000452,F,1937-03-16,88.25,Anciano,False,Subsidiado,Ninguna,O+,dm2|epoc,2,2025-06-16 07:49,True
+PAC-0000453,F,2005-11-09,19.6,Adulto joven,False,Contributivo,Ninguna,O+,,0,2025-06-16 08:35,True
+PAC-0000454,F,1941-12-13,83.51,Anciano,False,Contributivo,Ninguna,A+,hta|dm2,2,2025-06-16 08:52,True
+PAC-0000455,M,1967-04-21,58.15,Adulto,False,Contributivo,Ninguna,O+,fa,1,2025-06-16 22:10,True
+PAC-0000456,F,1998-04-26,27.14,Adulto joven,False,Subsidiado,Ninguna,B+,hta,1,2025-06-17 08:16,True
+PAC-0000457,M,1944-10-17,80.67,Anciano,False,Subsidiado,Ninguna,O+,dm2|erc,2,2025-06-17 22:12,True
+PAC-0000458,M,1952-09-28,72.72,Adulto mayor,False,Contributivo,Afrocolombiano,O+,dm2|epoc|acv_previo,3,2025-06-18 17:31,True
+PAC-0000459,M,1951-03-16,74.26,Adulto mayor,False,Subsidiado,Afrocolombiano,O+,dm2,1,2025-06-19 11:33,True
+PAC-0000460,F,1963-02-23,62.32,Adulto mayor,False,Subsidiado,Ninguna,O+,,0,2025-06-19 19:41,True
+PAC-0000461,M,2001-07-10,23.94,Adulto joven,False,Subsidiado,Afrocolombiano,AB+,,0,2025-06-19 20:41,True
+PAC-0000462,M,2021-01-05,4.45,Preescolar,True,Contributivo,Ninguna,A+,,0,2025-06-20 17:13,True
+PAC-0000463,F,1928-07-11,96.95,Anciano,False,Contributivo,Ninguna,O+,hta|dm2|icc,3,2025-06-22 19:08,True
+PAC-0000464,M,2005-12-15,19.52,Adulto joven,False,Contributivo,Ninguna,O+,,0,2025-06-22 21:54,True
+PAC-0000465,M,1936-04-05,89.22,Anciano,False,Contributivo,Ninguna,A+,hta,1,2025-06-23 10:23,True
+PAC-0000466,F,1998-01-09,27.45,Adulto joven,False,Particular,Ninguna,O+,,0,2025-06-23 18:26,True
+PAC-0000467,F,2001-05-11,24.12,Adulto joven,False,Subsidiado,Ninguna,AB+,,0,2025-06-25 03:55,True
+PAC-0000468,F,1946-08-16,78.86,Adulto mayor,False,Subsidiado,Afrocolombiano,B+,asma,1,2025-06-25 10:04,True
+PAC-0000469,F,1944-12-18,80.52,Anciano,False,Subsidiado,Afrocolombiano,O+,hta|fa,2,2025-06-25 14:05,True
+PAC-0000470,F,1970-10-30,54.65,Adulto,False,Subsidiado,Ninguna,O+,,0,2025-06-25 15:52,True
+PAC-0000471,F,1944-06-28,80.99,Anciano,False,Especial,Ninguna,O+,hta|fa,2,2025-06-26 02:49,True
+PAC-0000472,M,1984-12-16,40.53,Adulto,False,Contributivo,Ninguna,A+,hta|asma,2,2025-06-26 08:23,True
+PAC-0000473,F,1939-07-20,85.94,Anciano,False,Subsidiado,Ninguna,A+,hta|epoc,2,2025-06-26 11:05,True
+PAC-0000474,F,1940-09-02,84.81,Anciano,False,Contributivo,Palenquero,O+,hta|dm2,2,2025-06-26 13:14,True
+PAC-0000475,M,2011-03-16,14.28,Adolescente,True,Contributivo,Ninguna,O+,,0,2025-06-27 14:49,True
+PAC-0000476,M,2017-02-20,8.35,Escolar,True,Contributivo,Ninguna,B+,,0,2025-06-27 16:44,True
+PAC-0000477,M,1935-08-26,89.84,Anciano,False,Contributivo,Ninguna,A+,,0,2025-06-28 05:58,True
+PAC-0000478,F,1961-02-27,64.33,Adulto mayor,False,Particular,Afrocolombiano,A+,hta,1,2025-06-29 07:08,True
+PAC-0000479,M,1945-10-08,79.72,Adulto mayor,False,Especial,Afrocolombiano,B+,hta|epoc,2,2025-06-29 10:25,True
+PAC-0000480,F,2008-08-25,16.84,Adolescente,True,Contributivo,Ninguna,O+,,0,2025-06-29 11:01,True

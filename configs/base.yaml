@@ -1,0 +1,155 @@
+# =====================================================================
+# Medihelp Synthetic Data Engine - BASE configuration
+# ALL DATA PRODUCED BY THIS ENGINE IS SYNTHETIC. It does not describe
+# real patients, nor real epidemiology of Colombia / Bolivar.
+# Other configs inherit from this file with `extends: base.yaml`.
+# =====================================================================
+project:
+  name: medihelp_base
+  output_dir: data            # relative to the project root (or absolute)
+  seed: 20261204
+  generator_version: "1.0.0"
+  disclaimer: "DATOS 100% SINTETICOS - no corresponden a pacientes reales. Geografia simulada con referencia a Bolivar, Colombia."
+
+scale:
+  n_patients: 500             # target number of unique patients
+  n_admissions: 875           # target number of encounters (admissions / ED visits)
+  batch_size: 5000            # rows buffered per table before appending to CSV
+  write_parquet: true         # convert CSVs to Parquet after generation (streamed by chunks)
+  parquet_chunk_rows: 500000
+
+period:
+  start_date: "2025-01-01"
+  end_date: "2025-06-30"      # data extraction cut-off (end of this day). Censoring is applied here.
+
+hospital:
+  name: "Clinica Medihelp (simulada)"
+  complexity: "muy_alta"
+  type: "general"
+  department: "Bolivar"
+  city: "Cartagena de Indias"
+  # Beds per unit (demo hospital, scaled to ~4.8 encounters/day). Sized from simulated bed-hour demand
+  # (scripts/calibrate_clinical.py) at ~80-85% mean occupancy; seasonal peaks create congestion.
+  bed_capacity:
+    "Observación": 4
+    "Hospitalización general": 17
+    "Cuidados intermedios": 4
+    "UCI adultos": 4
+    "Aislamiento": 2
+    "Pediatría": 3
+    "Obstetricia": 2
+  overflow_rules:              # unit -> ordered fallbacks when no bed is free
+    "Hospitalización general": ["Cuidados intermedios", "Aislamiento"]
+    "Cuidados intermedios": ["UCI adultos", "Hospitalización general"]
+    "UCI adultos": ["Cuidados intermedios"]
+    "Aislamiento": ["Hospitalización general"]
+    "Pediatría": ["Hospitalización general"]
+    "Obstetricia": ["Hospitalización general"]
+    "Observación": []
+  overflow_accept_prob: 0.55   # probability an overflow bed is accepted immediately
+  max_wait_hours_before_overflow: 6.0
+  ventilators: 4
+  monitors: 12
+  nurses_per_shift: {"Observación": 2, "Hospitalización general": 3, "Cuidados intermedios": 2, "UCI adultos": 3, "Aislamiento": 1, "Pediatría": 2, "Obstetricia": 2}
+  maintenance_block_prob_per_bed_day: 0.004
+  maintenance_hours_median: 18
+
+population:
+  age_bands: [[0, 1], [1, 5], [5, 12], [12, 18], [18, 30], [30, 45], [45, 60], [60, 75], [75, 90], [90, 101]]
+  # Global age-band weights (multiplied by each clinical family's own age profile)
+  age_weights: [0.05, 0.06, 0.05, 0.05, 0.12, 0.14, 0.16, 0.18, 0.15, 0.04]
+  female_prob: 0.52
+  frailty_sigma: 0.35          # lognormal individual heterogeneity (persistent across admissions)
+  comorbidity_multiplier: 1.0
+  # Repeat admissions: (1) 30-day readmissions are scheduled causally at discharge (clinical.readmission_30d_base_prob);
+  # (2) later returns emerge because n_admissions > n_patients (returning patients weighted by frailty/history).
+  same_family_on_return_prob: 0.55
+  insurance_regime: {"Contributivo": 0.46, "Subsidiado": 0.44, "Especial": 0.05, "Particular": 0.05}
+
+clinical:
+  family_proportions:
+    trauma: 0.12
+    infeccioso: 0.12
+    respiratorio: 0.11
+    cardiovascular: 0.11
+    digestivo: 0.10
+    metabolico: 0.06
+    renal: 0.06
+    neurologico: 0.07
+    obstetrico: 0.08
+    oncologico: 0.06
+    pediatrico: 0.07
+    otro: 0.04
+  admission_type_proportions: {"Urgencias": 0.78, "Programada": 0.14, "Remisión": 0.08}
+  severity_shift: 0.0                  # +/- shifts latent severity (very high complexity => slightly positive)
+  complication_prob_multiplier: 1.0
+  readmission_30d_base_prob: 0.065     # logistic baseline; realised rate is higher for chronic/frail patients
+  mortality_multiplier: 1.0
+  deterioration_multiplier: 1.0
+  los_scale: 0.72                      # global multiplier on family LOS medians
+  long_stay_mixture_prob: 0.10         # LOS mixture: long-stay component share
+  long_stay_factor: 2.4
+  social_admission_prob: 0.03          # admitted although not clinically required
+  vitals_interval_hours: {"UCI adultos": 2, "Cuidados intermedios": 4, "Observación": 3, "default": 8}
+  labs_interval_hours: {"UCI adultos": 24, "Cuidados intermedios": 24, "default": 48}
+  evolution_interval_hours: 12
+  max_vitals_per_admission: 400
+
+missingness:
+  enabled: true
+  mcar_rate: 0.03                      # random loss (equipment / transcription)
+  mar_strength: 1.0                    # dependence on observed covariates (night, weekend, low acuity)
+  mnar_strength: 1.0                   # dependence on the unobserved value itself
+  anthropometry_missing_base: 0.10
+  lab_rejection_rate: 0.02
+  lab_turnaround_hours: {"default": 1.5, "troponina": 1.0, "procalcitonina": 6.0, "hba1c": 24.0, "lactato": 0.5, "pcr": 3.0}
+
+temporal:
+  season_intensity: 1.0                # 0 = flat, 1 = default amplitude, >1 stronger seasonality
+  overdispersion_k: 12.0               # NegBin dispersion for daily counts (higher = closer to Poisson)
+  monthly_profile: [1.08, 0.95, 0.96, 1.02, 1.06, 1.04, 0.97, 0.96, 1.00, 1.05, 1.08, 1.12]
+  weekly_profile: [1.12, 1.04, 1.00, 0.99, 1.02, 0.93, 0.90]      # Mon..Sun
+  hourly_profile: [0.45, 0.38, 0.33, 0.30, 0.30, 0.36, 0.55, 0.85, 1.20, 1.45, 1.55, 1.50,
+                   1.35, 1.25, 1.25, 1.30, 1.35, 1.40, 1.50, 1.45, 1.25, 1.00, 0.80, 0.60]
+  # family-specific monthly multipliers (simulated rainy seasons / festivities; NOT real epidemiology)
+  family_monthly_multipliers:
+    respiratorio: [1.10, 0.95, 0.95, 1.10, 1.25, 1.15, 0.95, 0.90, 1.00, 1.15, 1.20, 1.05]
+    infeccioso:   [0.90, 0.85, 0.90, 1.05, 1.20, 1.25, 1.05, 0.95, 1.05, 1.20, 1.20, 1.00]
+    trauma:       [1.25, 0.95, 0.95, 1.05, 0.95, 1.00, 1.05, 1.00, 0.95, 1.00, 1.15, 1.35]
+    pediatrico:   [0.95, 0.90, 1.00, 1.10, 1.20, 1.10, 0.90, 0.90, 1.05, 1.15, 1.10, 0.95]
+  trauma_weekend_night_multiplier: 1.6
+  high_seasons:                        # simulated high-demand windows (month-day ranges, every year)
+    - {name: "temporada_fin_de_anio", start: "12-15", end: "01-10", multiplier: 1.12}
+    - {name: "temporada_lluvias_1", start: "04-15", end: "06-15", multiplier: 1.06}
+    - {name: "temporada_lluvias_2", start: "09-20", end: "11-30", multiplier: 1.07}
+  low_seasons:
+    - {name: "temporada_baja_mitad_anio", start: "07-01", end: "08-31", multiplier: 0.94}
+  extraordinary_events:                # absolute dates; family-specific outbreaks or mass events
+    - {name: "brote_dengue_simulado", start: "2025-03-10", end: "2025-04-20", family: "infeccioso", multiplier: 1.9}
+    - {name: "evento_masivo_simulado", start: "2025-06-14", end: "2025-06-16", family: "trauma", multiplier: 2.5}
+    - {name: "brote_respiratorio_simulado", start: "2025-05-05", end: "2025-05-31", family: "respiratorio", multiplier: 1.5}
+
+operations:
+  cleaning_minutes_median: {"default": 55, "UCI adultos": 90, "Aislamiento": 120}
+  cleaning_sigma: 0.35
+  discharge_admin_delay_hours_median: 2.8
+  discharge_admin_delay_sigma: 0.55
+  rounds_start_hour: 8
+  rounds_end_hour: 13
+  weekend_discharge_delay_prob: 0.35   # prob. that a weekend-ready discharge waits for Monday rounds
+  occupancy_snapshot_hours: 6          # bed_occupancy snapshot interval
+  transfer_minutes_median: 45
+
+consolidation:
+  observation_hours_after_arrival: 3.0 # admission-level feature cut (no information after this)
+  snapshot_hour: 8                     # daily in-stay snapshot hour
+  max_snapshots_per_admission: 30
+
+ai_simulation:
+  heuristic_model_version: "heuristic-triage-v0"
+  feedback_sample_rate: 0.15
+  alert_news_high: 7
+  alert_news_medium: 5
+  alert_occupancy_threshold: 0.90
+  alert_wait_hours: 6
+  alert_prolonged_stay_factor: 2.0

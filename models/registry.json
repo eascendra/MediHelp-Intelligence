@@ -1,0 +1,372 @@
+{
+  "models": {
+    "hospitalization_required": {
+      "versions": [
+        {
+          "version": "hospitalization_required-v001",
+          "algorithm": "random_forest",
+          "created_at": "2026-12-04 13:00:58",
+          "stage": "production",
+          "metrics": {
+            "n": 129,
+            "prevalence": 0.75194,
+            "brier": 0.11328,
+            "brier_baseline_prevalence": 0.18653,
+            "log_loss": 0.37833,
+            "threshold": 0.475,
+            "roc_auc": 0.86082,
+            "pr_auc": 0.94082,
+            "f1": 0.90909,
+            "accuracy": 0.86047,
+            "sensitivity": 0.92784,
+            "specificity": 0.65625
+          },
+          "primary_metric": "roc_auc",
+          "train_rows": 602,
+          "artifact": "hospitalization_required\\hospitalization_required-v001.joblib",
+          "notes": "entrenamiento inicial (split temporal 70/15/15)",
+          "mlflow_run_id": null
+        }
+      ],
+      "production": "hospitalization_required-v001"
+    },
+    "length_of_stay_hours_survival": {
+      "versions": [
+        {
+          "version": "length_of_stay_hours_survival-v001",
+          "algorithm": "weibull_aft",
+          "created_at": "2026-12-04 13:01:27",
+          "stage": "production",
+          "metrics": {
+            "n": 95,
+            "events": 74,
+            "c_index": 0.64893,
+            "mae_h_observed": 99.13583,
+            "interval_coverage_80_observed": 0.67568,
+            "sigma": 0.46757,
+            "converged": true
+          },
+          "primary_metric": "c_index",
+          "train_rows": 532,
+          "artifact": "length_of_stay_hours_survival\\length_of_stay_hours_survival-v001.joblib",
+          "notes": "modelo de supervivencia con censura al corte",
+          "mlflow_run_id": null
+        }
+      ],
+      "production": "length_of_stay_hours_survival-v001"
+    },
+    "length_of_stay_hours": {
+      "versions": [
+        {
+          "version": "length_of_stay_hours-v001",
+          "algorithm": "random_forest + router",
+          "created_at": "2026-12-04 13:01:47",
+          "stage": "production",
+          "metrics": {
+            "n": 83,
+            "mae_h": 57.46965,
+            "median_ae_h": 42.31217,
+            "rmse_h": 76.43207,
+            "r2": 0.19584,
+            "mae_baseline_median_h": 63.9412,
+            "interval_coverage_80": 0.87952,
+            "interval_mean_width_h": 314.81714
+          },
+          "primary_metric": "mae_h",
+          "train_rows": 384,
+          "artifact": "length_of_stay_hours\\length_of_stay_hours-v001.joblib",
+          "notes": "entrenamiento inicial (split temporal 70/15/15)",
+          "mlflow_run_id": null
+        }
+      ],
+      "production": "length_of_stay_hours-v001"
+    },
+    "clinically_required_unit": {
+      "versions": [
+        {
+          "version": "clinically_required_unit-v001",
+          "algorithm": "stacking_top3",
+          "created_at": "2026-12-04 13:03:24",
+          "stage": "production",
+          "metrics": {
+            "n": 129,
+            "accuracy": 0.60465,
+            "balanced_accuracy": 0.44583,
+            "macro_f1": 0.44979,
+            "weighted_f1": 0.55059,
+            "log_loss": 1.01969
+          },
+          "primary_metric": "macro_f1",
+          "train_rows": 602,
+          "artifact": "clinically_required_unit\\clinically_required_unit-v001.joblib",
+          "notes": "entrenamiento inicial (split temporal 70/15/15)",
+          "mlflow_run_id": null
+        }
+      ],
+      "production": "clinically_required_unit-v001"
+    },
+    "discharge_within_24h": {
+      "versions": [
+        {
+          "version": "discharge_within_24h-v001",
+          "algorithm": "lightgbm",
+          "created_at": "2026-12-04 13:04:15",
+          "stage": "production",
+          "metrics": {
+            "n": 521,
+            "prevalence": 0.14971,
+            "brier": 0.11721,
+            "brier_baseline_prevalence": 0.1273,
+            "log_loss": 0.37639,
+            "threshold": 0.25,
+            "roc_auc": 0.74324,
+            "pr_auc": 0.30922,
+            "f1": 0.32258,
+            "accuracy": 0.79846,
+            "sensitivity": 0.32051,
+            "specificity": 0.88262
+          },
+          "primary_metric": "roc_auc",
+          "train_rows": 2773,
+          "artifact": "discharge_within_24h\\discharge_within_24h-v001.joblib",
+          "notes": "entrenamiento inicial (split temporal 70/15/15)",
+          "mlflow_run_id": null
+        }
+      ],
+      "production": "discharge_within_24h-v001"
+    },
+    "deterioration_within_24h": {
+      "versions": [
+        {
+          "version": "deterioration_within_24h-v001",
+          "algorithm": "soft_voting_top3",
+          "created_at": "2026-12-04 13:05:34",
+          "stage": "production",
+          "metrics": {
+            "n": 508,
+            "prevalence": 0.02953,
+            "brier": 0.03045,
+            "brier_baseline_prevalence": 0.02866,
+            "log_loss": 0.13409,
+            "threshold": 0.125,
+            "roc_auc": 0.70913,
+            "pr_auc": 0.07174,
+            "f1": 0.12766,
+            "accuracy": 0.91929,
+            "sensitivity": 0.2,
+            "specificity": 0.94118
+          },
+          "primary_metric": "roc_auc",
+          "train_rows": 2782,
+          "artifact": "deterioration_within_24h\\deterioration_within_24h-v001.joblib",
+          "notes": "entrenamiento inicial (split temporal 70/15/15)",
+          "mlflow_run_id": null
+        }
+      ],
+      "production": "deterioration_within_24h-v001"
+    },
+    "icu_transfer_within_24h": {
+      "versions": [
+        {
+          "version": "icu_transfer_within_24h-v001",
+          "algorithm": "soft_voting_top3",
+          "created_at": "2026-12-04 13:05:55",
+          "stage": "production",
+          "metrics": {
+            "n": 465,
+            "prevalence": 0.0172,
+            "brier": 0.01686,
+            "brier_baseline_prevalence": 0.01691,
+            "log_loss": 0.08162,
+            "threshold": 0.075,
+            "roc_auc": 0.79431,
+            "pr_auc": 0.16767,
+            "f1": 0.09302,
+            "accuracy": 0.91613,
+            "sensitivity": 0.25,
+            "specificity": 0.92779
+          },
+          "primary_metric": "roc_auc",
+          "train_rows": 2440,
+          "artifact": "icu_transfer_within_24h\\icu_transfer_within_24h-v001.joblib",
+          "notes": "entrenamiento inicial (split temporal 70/15/15)",
+          "mlflow_run_id": null
+        }
+      ],
+      "production": "icu_transfer_within_24h-v001"
+    },
+    "readmission_within_30d": {
+      "versions": [
+        {
+          "version": "readmission_within_30d-v001",
+          "algorithm": "catboost",
+          "created_at": "2026-12-04 13:06:14",
+          "stage": "production",
+          "metrics": {
+            "n": 98,
+            "prevalence": 0.11224,
+            "brier": 0.10023,
+            "brier_baseline_prevalence": 0.09965,
+            "log_loss": 0.35404,
+            "threshold": 0.175,
+            "roc_auc": 0.65308,
+            "pr_auc": 0.18292,
+            "f1": 0.0,
+            "accuracy": 0.88776,
+            "sensitivity": 0.0,
+            "specificity": 1.0
+          },
+          "primary_metric": "roc_auc",
+          "train_rows": 455,
+          "artifact": "readmission_within_30d\\readmission_within_30d-v001.joblib",
+          "notes": "entrenamiento inicial (split temporal 70/15/15)",
+          "mlflow_run_id": null
+        }
+      ],
+      "production": "readmission_within_30d-v001"
+    },
+    "remaining_stay_hours_survival": {
+      "versions": [
+        {
+          "version": "remaining_stay_hours_survival-v001",
+          "algorithm": "weibull_aft",
+          "created_at": "2026-12-04 13:07:28",
+          "stage": "production",
+          "metrics": {
+            "n": 522,
+            "events": 377,
+            "c_index": 0.64916,
+            "mae_h_observed": 125.34435,
+            "interval_coverage_80_observed": 0.62334,
+            "sigma": 0.70971,
+            "converged": true
+          },
+          "primary_metric": "c_index",
+          "train_rows": 3436,
+          "artifact": "remaining_stay_hours_survival\\remaining_stay_hours_survival-v001.joblib",
+          "notes": "modelo de supervivencia con censura al corte",
+          "mlflow_run_id": null
+        }
+      ],
+      "production": "remaining_stay_hours_survival-v001"
+    },
+    "remaining_stay_hours": {
+      "versions": [
+        {
+          "version": "remaining_stay_hours-v001",
+          "algorithm": "stacking_top3",
+          "created_at": "2026-12-04 13:07:29",
+          "stage": "production",
+          "metrics": {
+            "n": 388,
+            "mae_h": 52.1873,
+            "median_ae_h": 39.64518,
+            "rmse_h": 70.97227,
+            "r2": 0.23091,
+            "mae_baseline_median_h": 59.74064,
+            "interval_coverage_80": 0.86082,
+            "interval_mean_width_h": 403.51184
+          },
+          "primary_metric": "mae_h",
+          "train_rows": 2395,
+          "artifact": "remaining_stay_hours\\remaining_stay_hours-v001.joblib",
+          "notes": "entrenamiento inicial (split temporal 70/15/15)",
+          "mlflow_run_id": null
+        }
+      ],
+      "production": "remaining_stay_hours-v001"
+    },
+    "daily_admissions": {
+      "versions": [
+        {
+          "version": "daily_admissions-v001",
+          "algorithm": "lightgbm",
+          "created_at": "2026-12-04 13:07:29",
+          "stage": "production",
+          "metrics": {
+            "valid_mae": 2.6154,
+            "n_days": 41,
+            "mae": 2.19994,
+            "rmse": 2.77826,
+            "smape_pct": 48.66306
+          },
+          "primary_metric": "mae",
+          "train_rows": 181,
+          "artifact": "daily_admissions\\daily_admissions-v001.joblib",
+          "notes": "",
+          "mlflow_run_id": null
+        }
+      ],
+      "production": "daily_admissions-v001"
+    },
+    "future_bed_occupancy_h1": {
+      "versions": [
+        {
+          "version": "future_bed_occupancy_h1-v001",
+          "algorithm": "persistence_lag1",
+          "created_at": "2026-12-04 13:07:29",
+          "stage": "production",
+          "metrics": {
+            "valid_mae": 1.56,
+            "n_days": 41,
+            "mae": 1.68293,
+            "rmse": 2.2031,
+            "smape_pct": 6.92403
+          },
+          "primary_metric": "mae",
+          "train_rows": 181,
+          "artifact": "future_bed_occupancy_h1\\future_bed_occupancy_h1-v001.joblib",
+          "notes": "",
+          "mlflow_run_id": null
+        }
+      ],
+      "production": "future_bed_occupancy_h1-v001"
+    },
+    "future_bed_occupancy_h2": {
+      "versions": [
+        {
+          "version": "future_bed_occupancy_h2-v001",
+          "algorithm": "persistence_lag1",
+          "created_at": "2026-12-04 13:07:30",
+          "stage": "production",
+          "metrics": {
+            "valid_mae": 2.0,
+            "n_days": 41,
+            "mae": 2.60976,
+            "rmse": 3.23472,
+            "smape_pct": 10.79502
+          },
+          "primary_metric": "mae",
+          "train_rows": 181,
+          "artifact": "future_bed_occupancy_h2\\future_bed_occupancy_h2-v001.joblib",
+          "notes": "",
+          "mlflow_run_id": null
+        }
+      ],
+      "production": "future_bed_occupancy_h2-v001"
+    },
+    "future_bed_occupancy_h3": {
+      "versions": [
+        {
+          "version": "future_bed_occupancy_h3-v001",
+          "algorithm": "persistence_lag1",
+          "created_at": "2026-12-04 13:07:30",
+          "stage": "production",
+          "metrics": {
+            "valid_mae": 2.5,
+            "n_days": 41,
+            "mae": 3.26829,
+            "rmse": 4.24264,
+            "smape_pct": 13.48887
+          },
+          "primary_metric": "mae",
+          "train_rows": 181,
+          "artifact": "future_bed_occupancy_h3\\future_bed_occupancy_h3-v001.joblib",
+          "notes": "",
+          "mlflow_run_id": null
+        }
+      ],
+      "production": "future_bed_occupancy_h3-v001"
+    }
+  }
+}

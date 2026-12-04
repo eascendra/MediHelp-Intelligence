@@ -1,0 +1,22 @@
+key,value
+dataset_name,medihelp_demo
+generator_version,1.0.0
+seed,20261204
+config_hash,8d8db892e2736133
+config_path,configs\demo.yaml
+generated_at,2026-12-04 12:59:23
+period_start,2025-01-01
+period_end_cutoff,2025-06-30 23:59:59
+n_patients,480
+n_admissions,862
+target_patients,500
+target_admissions,875
+hospital,Clinica Medihelp (simulada)
+geography,"Bolívar, Colombia (simulada, solo referencia)"
+complexity,muy_alta
+disclaimer,"DATOS 100% SINTETICOS - no corresponden a pacientes reales. Geografia simulada con referencia a Bolivar, Colombia."
+elapsed_seconds,15.3
+simulation_events,7168
+stats,"{""arrivals"": 862, ""hospitalized"": 628, ""deaths"": 34, ""readmissions_scheduled"": 65, ""overflow"": 125, ""boarding"": 169}"
+bed_capacity,"{""Observación"": 4, ""Hospitalización general"": 17, ""Cuidados intermedios"": 4, ""UCI adultos"": 4, ""Aislamiento"": 2, ""Pediatría"": 3, ""Obstetricia"": 2}"
+observation_hours_after_arrival,3.0

@@ -1,0 +1,803 @@
+{
+  "passed": 97,
+  "total": 97,
+  "results": [
+    {
+      "category": "Unicidad",
+      "name": "patients.patient_id único",
+      "passed": true,
+      "detail": "0 duplicados",
+      "metrics": {
+        "rows": 480,
+        "duplicates": 0
+      }
+    },
+    {
+      "category": "Unicidad",
+      "name": "admissions.admission_id único",
+      "passed": true,
+      "detail": "0 duplicados",
+      "metrics": {
+        "rows": 862,
+        "duplicates": 0
+      }
+    },
+    {
+      "category": "Unicidad",
+      "name": "diagnoses.diagnosis_id único",
+      "passed": true,
+      "detail": "0 duplicados",
+      "metrics": {
+        "rows": 1931,
+        "duplicates": 0
+      }
+    },
+    {
+      "category": "Unicidad",
+      "name": "procedures.procedure_id único",
+      "passed": true,
+      "detail": "0 duplicados",
+      "metrics": {
+        "rows": 2344,
+        "duplicates": 0
+      }
+    },
+    {
+      "category": "Unicidad",
+      "name": "clinical_evolution.evolution_id único",
+      "passed": true,
+      "detail": "0 duplicados",
+      "metrics": {
+        "rows": 8210,
+        "duplicates": 0
+      }
+    },
+    {
+      "category": "Unicidad",
+      "name": "hospital_stays.stay_id único",
+      "passed": true,
+      "detail": "0 duplicados",
+      "metrics": {
+        "rows": 1299,
+        "duplicates": 0
+      }
+    },
+    {
+      "category": "Unicidad",
+      "name": "operational_events.event_id único",
+      "passed": true,
+      "detail": "0 duplicados",
+      "metrics": {
+        "rows": 8387,
+        "duplicates": 0
+      }
+    },
+    {
+      "category": "Unicidad",
+      "name": "alerts.alert_id único",
+      "passed": true,
+      "detail": "0 duplicados",
+      "metrics": {
+        "rows": 1815,
+        "duplicates": 0
+      }
+    },
+    {
+      "category": "Unicidad",
+      "name": "prediction_snapshots.prediction_id único",
+      "passed": true,
+      "detail": "0 duplicados",
+      "metrics": {
+        "rows": 2583,
+        "duplicates": 0
+      }
+    },
+    {
+      "category": "Unicidad",
+      "name": "feedback.feedback_id único",
+      "passed": true,
+      "detail": "0 duplicados",
+      "metrics": {
+        "rows": 363,
+        "duplicates": 0
+      }
+    },
+    {
+      "category": "Unicidad",
+      "name": "admissions_consolidated.admission_id único",
+      "passed": true,
+      "detail": "0 duplicados",
+      "metrics": {
+        "rows": 861,
+        "duplicates": 0
+      }
+    },
+    {
+      "category": "Unicidad",
+      "name": "stay_snapshots.snapshot_id único",
+      "passed": true,
+      "detail": "0 duplicados",
+      "metrics": {
+        "rows": 3958,
+        "duplicates": 0
+      }
+    },
+    {
+      "category": "Unicidad",
+      "name": "admission_outcomes.admission_id único",
+      "passed": true,
+      "detail": "0 duplicados",
+      "metrics": {
+        "rows": 862,
+        "duplicates": 0
+      }
+    },
+    {
+      "category": "Unicidad",
+      "name": "labels_admission.admission_id único",
+      "passed": true,
+      "detail": "0 duplicados",
+      "metrics": {
+        "rows": 861,
+        "duplicates": 0
+      }
+    },
+    {
+      "category": "Unicidad",
+      "name": "vitals.measurement_id único",
+      "passed": true,
+      "detail": "0 duplicados",
+      "metrics": {
+        "rows": 155240
+      }
+    },
+    {
+      "category": "Unicidad",
+      "name": "lab_results.measurement_id único",
+      "passed": true,
+      "detail": "0 duplicados",
+      "metrics": {
+        "rows": 32259
+      }
+    },
+    {
+      "category": "Integridad referencial",
+      "name": "patient_residence 1:1 patients",
+      "passed": true,
+      "detail": "480 residencias / 480 pacientes",
+      "metrics": {}
+    },
+    {
+      "category": "Integridad referencial",
+      "name": "admissions.patient_id ⊆ patients",
+      "passed": true,
+      "detail": "0 huérfanos",
+      "metrics": {}
+    },
+    {
+      "category": "Integridad referencial",
+      "name": "todo paciente tiene ≥1 atención",
+      "passed": true,
+      "detail": "0 sin atención",
+      "metrics": {}
+    },
+    {
+      "category": "Integridad referencial",
+      "name": "diagnoses.admission_id ⊆ admissions",
+      "passed": true,
+      "detail": "0 huérfanos",
+      "metrics": {}
+    },
+    {
+      "category": "Integridad referencial",
+      "name": "procedures.admission_id ⊆ admissions",
+      "passed": true,
+      "detail": "0 huérfanos",
+      "metrics": {}
+    },
+    {
+      "category": "Integridad referencial",
+      "name": "clinical_evolution.admission_id ⊆ admissions",
+      "passed": true,
+      "detail": "0 huérfanos",
+      "metrics": {}
+    },
+    {
+      "category": "Integridad referencial",
+      "name": "hospital_stays.admission_id ⊆ admissions",
+      "passed": true,
+      "detail": "0 huérfanos",
+      "metrics": {}
+    },
+    {
+      "category": "Integridad referencial",
+      "name": "anthropometry.admission_id ⊆ admissions",
+      "passed": true,
+      "detail": "0 huérfanos",
+      "metrics": {}
+    },
+    {
+      "category": "Integridad referencial",
+      "name": "admission_outcomes.admission_id ⊆ admissions",
+      "passed": true,
+      "detail": "0 huérfanos",
+      "metrics": {}
+    },
+    {
+      "category": "Integridad referencial",
+      "name": "admissions_consolidated.admission_id ⊆ admissions",
+      "passed": true,
+      "detail": "0 huérfanos",
+      "metrics": {}
+    },
+    {
+      "category": "Integridad referencial",
+      "name": "stay_snapshots.admission_id ⊆ admissions",
+      "passed": true,
+      "detail": "0 huérfanos",
+      "metrics": {}
+    },
+    {
+      "category": "Integridad referencial",
+      "name": "prediction_snapshots.admission_id ⊆ admissions",
+      "passed": true,
+      "detail": "0 huérfanos",
+      "metrics": {}
+    },
+    {
+      "category": "Integridad referencial",
+      "name": "vitals.admission_id ⊆ admissions",
+      "passed": true,
+      "detail": "0 huérfanos",
+      "metrics": {}
+    },
+    {
+      "category": "Integridad referencial",
+      "name": "lab_results.admission_id ⊆ admissions",
+      "passed": true,
+      "detail": "0 huérfanos",
+      "metrics": {}
+    },
+    {
+      "category": "Integridad referencial",
+      "name": "labels_admission.admission_id ⊆ admissions",
+      "passed": true,
+      "detail": "0 huérfanos",
+      "metrics": {}
+    },
+    {
+      "category": "Integridad referencial",
+      "name": "operational_events.admission_id ⊆ admissions",
+      "passed": true,
+      "detail": "0 huérfanos",
+      "metrics": {}
+    },
+    {
+      "category": "Integridad referencial",
+      "name": "feedback.prediction_id ⊆ prediction_snapshots",
+      "passed": true,
+      "detail": "0 huérfanos",
+      "metrics": {}
+    },
+    {
+      "category": "Integridad referencial",
+      "name": "labels_stay_snapshots ↔ stay_snapshots",
+      "passed": true,
+      "detail": "0 diferencias",
+      "metrics": {}
+    },
+    {
+      "category": "Consistencia temporal",
+      "name": "triage >= llegada",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Consistencia temporal",
+      "name": "solicitud_cama >= llegada",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Consistencia temporal",
+      "name": "primera_cama >= solicitud",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Consistencia temporal",
+      "name": "orden_egreso <= salida",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Consistencia temporal",
+      "name": "salida > llegada",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Consistencia temporal",
+      "name": "nacimiento <= llegada",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Consistencia temporal",
+      "name": "llegada <= corte",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Consistencia temporal",
+      "name": "salida <= corte",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Consistencia temporal",
+      "name": "los_hours = salida - llegada",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Consistencia temporal",
+      "name": "censurados marcados hospitalizado_al_corte",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Consistencia temporal",
+      "name": "estancias dentro de la atención",
+      "passed": true,
+      "detail": "0/0/0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Consistencia temporal",
+      "name": "segmentos de estancia contiguos",
+      "passed": true,
+      "detail": "0 discontinuidades",
+      "metrics": {}
+    },
+    {
+      "category": "Consistencia temporal",
+      "name": "signos vitales dentro de la atención y disponibles después de medirse",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Consistencia temporal",
+      "name": "laboratorio: resultado disponible >= toma",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Rangos fisiológicos",
+      "name": "signos vitales en límites fisiológicos absolutos",
+      "passed": true,
+      "detail": "0 fuera de rango de 137856",
+      "metrics": {
+        "fc": 0,
+        "pas": 0,
+        "pad": 0,
+        "fr": 0,
+        "temp": 0,
+        "spo2": 0,
+        "glasgow": 0,
+        "dolor": 0
+      }
+    },
+    {
+      "category": "Rangos fisiológicos",
+      "name": "PAD < PAS en todas las mediciones",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {
+        "n": 20299
+      }
+    },
+    {
+      "category": "Rangos fisiológicos",
+      "name": "laboratorios en límites plausibles",
+      "passed": true,
+      "detail": "0 fuera de rango",
+      "metrics": {}
+    },
+    {
+      "category": "Rangos fisiológicos",
+      "name": "antropometría plausible (IMC 8-80)",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {
+        "bmi_mean_adult": 25.79849187935035
+      }
+    },
+    {
+      "category": "Coherencia diagnóstico-variables",
+      "name": "obstétrico ⇒ mujer 14-48 años",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {
+        "n": 71
+      }
+    },
+    {
+      "category": "Coherencia diagnóstico-variables",
+      "name": "familia pediátrica ⇒ edad < 18",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {
+        "n": 38
+      }
+    },
+    {
+      "category": "Coherencia diagnóstico-variables",
+      "name": "dengue (A90/A91) ⇒ plaquetas más bajas",
+      "passed": true,
+      "detail": "mediana grupo=110.50 vs resto=246.00",
+      "metrics": {
+        "group_median": 110.5,
+        "rest_median": 246.0
+      }
+    },
+    {
+      "category": "Coherencia diagnóstico-variables",
+      "name": "sepsis (A41.9) ⇒ lactato más alto",
+      "passed": true,
+      "detail": "mediana grupo=3.50 vs resto=1.50",
+      "metrics": {
+        "group_median": 3.5,
+        "rest_median": 1.5
+      }
+    },
+    {
+      "category": "Coherencia diagnóstico-variables",
+      "name": "IAM (I21.9) ⇒ troponina más alta",
+      "passed": true,
+      "detail": "mediana grupo=257.60 vs resto=9.00",
+      "metrics": {
+        "group_median": 257.6,
+        "rest_median": 9.0
+      }
+    },
+    {
+      "category": "Coherencia diagnóstico-variables",
+      "name": "ERC estadio 5 (N18.5) ⇒ creatinina más alta",
+      "passed": true,
+      "detail": "mediana grupo=6.00 vs resto=0.83",
+      "metrics": {
+        "group_median": 6.0,
+        "rest_median": 0.83
+      }
+    },
+    {
+      "category": "Coherencia diagnóstico-variables",
+      "name": "cetoacidosis (E10.1) ⇒ glucosa más alta",
+      "passed": true,
+      "detail": "mediana grupo=356.00 vs resto=102.00",
+      "metrics": {
+        "group_median": 356.0,
+        "rest_median": 102.0
+      }
+    },
+    {
+      "category": "Coherencia diagnóstico-variables",
+      "name": "hemorragia GI (K92.2) ⇒ hemoglobina más baja",
+      "passed": true,
+      "detail": "mediana grupo=11.10 vs resto=12.60",
+      "metrics": {
+        "group_median": 11.1,
+        "rest_median": 12.6
+      }
+    },
+    {
+      "category": "Coherencia diagnóstico-variables",
+      "name": "respiratorio ⇒ SpO2 de ingreso más baja",
+      "passed": true,
+      "detail": "89.3 vs 96.2",
+      "metrics": {}
+    },
+    {
+      "category": "Pediatría",
+      "name": "grupo etario coherente con la edad",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Pediatría",
+      "name": "is_pediatric ⇔ edad < 18",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Pediatría",
+      "name": "grupos pediátricos ⇔ edad < 18",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Pediatría",
+      "name": "adultos nunca ubicados en Pediatría",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Pediatría",
+      "name": "menores de 14 años nunca en UCI adultos",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Pediatría",
+      "name": "Obstetricia solo pacientes de sexo femenino",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Asignación de camas",
+      "name": "ninguna cama ocupada por dos pacientes a la vez",
+      "passed": true,
+      "detail": "0 solapamientos",
+      "metrics": {
+        "stays": 1217
+      }
+    },
+    {
+      "category": "Asignación de camas",
+      "name": "cama pertenece a la unidad registrada",
+      "passed": true,
+      "detail": "0 inconsistencias",
+      "metrics": {}
+    },
+    {
+      "category": "Asignación de camas",
+      "name": "ocupadas <= capacidad",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Asignación de camas",
+      "name": "estados de cama suman la capacidad",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Asignación de camas",
+      "name": "sobrecupo registrado con unidad requerida distinta",
+      "passed": true,
+      "detail": "123 segmentos en sobrecupo",
+      "metrics": {
+        "overflow_share": 0.09468822170900693
+      }
+    },
+    {
+      "category": "Desenlaces",
+      "name": "sin atenciones posteriores al fallecimiento",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Desenlaces",
+      "name": "disposición Fallecido ⇔ died",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Desenlaces",
+      "name": "mortalidad intrahospitalaria plausible (1%-15%)",
+      "passed": true,
+      "detail": "5.4%",
+      "metrics": {
+        "mortality": 0.054140127388535034
+      }
+    },
+    {
+      "category": "Desenlaces",
+      "name": "tasa de hospitalización plausible (50%-90%)",
+      "passed": true,
+      "detail": "72.9%",
+      "metrics": {
+        "rate": 0.728538283062645
+      }
+    },
+    {
+      "category": "Desenlaces",
+      "name": "estancia hospitalizados plausible (mediana 48-240 h)",
+      "passed": true,
+      "detail": "mediana 105.0 h, media 153.9 h",
+      "metrics": {
+        "median": 104.98,
+        "mean": 153.89230132450334
+      }
+    },
+    {
+      "category": "Desenlaces",
+      "name": "pacientes con atenciones repetidas",
+      "passed": true,
+      "detail": "51.2% de pacientes con >1 atención; máx 6",
+      "metrics": {
+        "repeat_share": 0.5125,
+        "max_admissions": 6
+      }
+    },
+    {
+      "category": "Reingresos",
+      "name": "etiqueta readmission_within_30d = brecha observada <= 30 días",
+      "passed": true,
+      "detail": "0 discrepancias de 650",
+      "metrics": {
+        "rate": 0.08307692307692308
+      }
+    },
+    {
+      "category": "Reingresos",
+      "name": "etiquetas conocidas solo si son observables al corte",
+      "passed": true,
+      "detail": "0 etiquetas futuras",
+      "metrics": {}
+    },
+    {
+      "category": "Reingresos",
+      "name": "sin etiqueta de reingreso para fallecidos",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Sin fuga de información",
+      "name": "consolidado sin columnas de desenlace",
+      "passed": true,
+      "detail": "ok",
+      "metrics": {}
+    },
+    {
+      "category": "Sin fuga de información",
+      "name": "consolidado contiene exactamente las variables declaradas",
+      "passed": true,
+      "detail": "0 faltantes",
+      "metrics": {}
+    },
+    {
+      "category": "Sin fuga de información",
+      "name": "hora de observación <= corte",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Sin fuga de información",
+      "name": "vitales consolidados = último valor observado y disponible antes de la observación",
+      "passed": true,
+      "detail": "0 discrepancias en 2400 comparaciones",
+      "metrics": {
+        "sample": 300
+      }
+    },
+    {
+      "category": "Sin fuga de información",
+      "name": "laboratorios con resultado posterior a la observación no se filtran",
+      "passed": true,
+      "detail": "0 filtraciones en 5783 resultados tardíos",
+      "metrics": {}
+    },
+    {
+      "category": "Sin fuga de información",
+      "name": "etiquetas de fotografías posteriores a la fotografía",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Sin fuga de información",
+      "name": "hours_since_arrival coherente",
+      "passed": true,
+      "detail": "0 violaciones",
+      "metrics": {}
+    },
+    {
+      "category": "Faltantes",
+      "name": "is_missing ⇔ valor vacío (vitales)",
+      "passed": true,
+      "detail": "0 inconsistencias",
+      "metrics": {}
+    },
+    {
+      "category": "Faltantes",
+      "name": "todo faltante tiene mecanismo",
+      "passed": true,
+      "detail": "0 sin motivo",
+      "metrics": {}
+    },
+    {
+      "category": "Faltantes",
+      "name": "presentes los tres mecanismos MCAR, MAR y MNAR",
+      "passed": true,
+      "detail": "{\"MCAR\": 4937, \"MAR\": 16508, \"MNAR\": 4911}",
+      "metrics": {
+        "missing_rate_vitals": 0.11198144808039165,
+        "MCAR": 4937,
+        "MAR": 16508,
+        "MNAR": 4911
+      }
+    },
+    {
+      "category": "Faltantes",
+      "name": "MNAR: temperatura normal se registra menos que la anormal",
+      "passed": true,
+      "detail": "faltante normal=17.6% vs anormal=6.9%",
+      "metrics": {}
+    },
+    {
+      "category": "Faltantes",
+      "name": "MNAR: lactato se ordena más cuando está realmente elevado",
+      "passed": true,
+      "detail": "ordenado alto=95.0% vs normal=68.2%",
+      "metrics": {}
+    },
+    {
+      "category": "Estacionalidad",
+      "name": "llegadas semanales realizadas siguen la intensidad esperada",
+      "passed": true,
+      "detail": "r semanal = 0.56 (r diario = 0.21; ruido Poisson/NegBin)",
+      "metrics": {
+        "corr_weekly": 0.5603650471413733,
+        "corr_daily": 0.21148925832644994
+      }
+    },
+    {
+      "category": "Estacionalidad",
+      "name": "patrón horario: mayoría de llegadas entre 08-20 h",
+      "passed": true,
+      "detail": "67.9% entre 08-20 h",
+      "metrics": {}
+    },
+    {
+      "category": "Estacionalidad",
+      "name": "brote simulado eleva la proporción de su familia",
+      "passed": true,
+      "detail": "infeccioso en brote=13.8% vs fuera=9.2%",
+      "metrics": {}
+    },
+    {
+      "category": "Objetivos ML",
+      "name": "etiquetas disponibles para los 10 objetivos",
+      "passed": true,
+      "detail": "{\"hospitalization_required\": 860, \"length_of_stay_hours\": 604, \"clinically_required_unit\": 860, \"readmission_within_30d\": 650, \"discharge_within_24h\": 3939, \"deterioration_within_24h\": 3936, \"icu_transfer_within_24h\": 3467, \"remaining_stay_hours\": 3783, \"daily_admissions (días)\": 181, \"future_bed_occupancy (días)\": 181}",
+      "metrics": {
+        "hospitalization_required": 860,
+        "length_of_stay_hours": 604,
+        "clinically_required_unit": 860,
+        "readmission_within_30d": 650,
+        "discharge_within_24h": 3939,
+        "deterioration_within_24h": 3936,
+        "icu_transfer_within_24h": 3467,
+        "remaining_stay_hours": 3783,
+        "daily_admissions (días)": 181,
+        "future_bed_occupancy (días)": 181
+      }
+    }
+  ]
+}

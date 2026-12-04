@@ -1,0 +1,129 @@
+{
+  "models": {
+    "hospitalization_required": {
+      "versions": [
+        {
+          "version": "hospitalization_required-v001",
+          "algorithm": "logistic_regression",
+          "created_at": "2026-12-04 13:07:35",
+          "stage": "archived",
+          "metrics": {
+            "n": 26,
+            "prevalence": 0.73077,
+            "brier": 0.17042,
+            "brier_baseline_prevalence": 0.19675,
+            "log_loss": 0.56035,
+            "threshold": 0.625,
+            "roc_auc": 0.86466,
+            "pr_auc": 0.9578,
+            "f1": 0.84211,
+            "accuracy": 0.76923,
+            "sensitivity": 0.84211,
+            "specificity": 0.57143
+          },
+          "primary_metric": "roc_auc",
+          "train_rows": 104,
+          "artifact": "hospitalization_required\\hospitalization_required-v001.joblib",
+          "notes": "reentrenamiento champion/challenger; holdout reciente n=26"
+        },
+        {
+          "version": "hospitalization_required-v002",
+          "algorithm": "lightgbm",
+          "created_at": "2026-12-04 13:07:36",
+          "stage": "archived",
+          "metrics": {
+            "n": 51,
+            "prevalence": 0.58824,
+            "brier": 0.17765,
+            "brier_baseline_prevalence": 0.24221,
+            "log_loss": 0.52808,
+            "threshold": 0.3,
+            "roc_auc": 0.89524,
+            "pr_auc": 0.93242,
+            "f1": 0.77333,
+            "accuracy": 0.66667,
+            "sensitivity": 0.96667,
+            "specificity": 0.2381
+          },
+          "primary_metric": "roc_auc",
+          "train_rows": 200,
+          "artifact": "hospitalization_required\\hospitalization_required-v002.joblib",
+          "notes": "reentrenamiento champion/challenger; holdout reciente n=51"
+        },
+        {
+          "version": "hospitalization_required-v003",
+          "algorithm": "logistic_regression",
+          "created_at": "2026-12-04 13:07:38",
+          "stage": "staging",
+          "metrics": {
+            "n": 77,
+            "prevalence": 0.66234,
+            "brier": 0.18304,
+            "brier_baseline_prevalence": 0.22365,
+            "log_loss": 0.55317,
+            "threshold": 0.3,
+            "roc_auc": 0.74887,
+            "pr_auc": 0.82849,
+            "f1": 0.80315,
+            "accuracy": 0.67532,
+            "sensitivity": 1.0,
+            "specificity": 0.03846
+          },
+          "primary_metric": "roc_auc",
+          "train_rows": 305,
+          "artifact": "hospitalization_required\\hospitalization_required-v003.joblib",
+          "notes": "reentrenamiento champion/challenger; holdout reciente n=77"
+        },
+        {
+          "version": "hospitalization_required-v004",
+          "algorithm": "lightgbm",
+          "created_at": "2026-12-04 13:07:39",
+          "stage": "archived",
+          "metrics": {
+            "n": 106,
+            "prevalence": 0.74528,
+            "brier": 0.14342,
+            "brier_baseline_prevalence": 0.18984,
+            "log_loss": 0.4399,
+            "threshold": 0.45,
+            "roc_auc": 0.83075,
+            "pr_auc": 0.9284,
+            "f1": 0.87342,
+            "accuracy": 0.81132,
+            "sensitivity": 0.87342,
+            "specificity": 0.62963
+          },
+          "primary_metric": "roc_auc",
+          "train_rows": 423,
+          "artifact": "hospitalization_required\\hospitalization_required-v004.joblib",
+          "notes": "reentrenamiento champion/challenger; holdout reciente n=106"
+        },
+        {
+          "version": "hospitalization_required-v005",
+          "algorithm": "lightgbm",
+          "created_at": "2026-12-04 13:07:41",
+          "stage": "production",
+          "metrics": {
+            "n": 168,
+            "prevalence": 0.72619,
+            "brier": 0.12799,
+            "brier_baseline_prevalence": 0.19884,
+            "log_loss": 0.41231,
+            "threshold": 0.525,
+            "roc_auc": 0.85299,
+            "pr_auc": 0.92018,
+            "f1": 0.87805,
+            "accuracy": 0.82143,
+            "sensitivity": 0.88525,
+            "specificity": 0.65217
+          },
+          "primary_metric": "roc_auc",
+          "train_rows": 669,
+          "artifact": "hospitalization_required\\hospitalization_required-v005.joblib",
+          "notes": "reentrenamiento champion/challenger; holdout reciente n=168"
+        }
+      ],
+      "production": "hospitalization_required-v005"
+    }
+  }
+}

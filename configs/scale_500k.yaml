@@ -1,0 +1,37 @@
+# 500,000 encounters over 5 years (~274/day) - simulated hospital network scale (~1,800 beds).
+# Streams to CSV in batches; Parquet conversion disabled by default to save time/disk.
+extends: base.yaml
+project:
+  name: medihelp_500k
+  output_dir: data_scale/500k
+  seed: 500500
+scale:
+  n_patients: 300000
+  n_admissions: 500000
+  batch_size: 200000
+  write_parquet: false
+period:
+  start_date: "2021-01-01"
+  end_date: "2025-12-31"
+hospital:
+  bed_capacity:
+    "Observación": 165
+    "Hospitalización general": 900
+    "Cuidados intermedios": 205
+    "UCI adultos": 192
+    "Aislamiento": 95
+    "Pediatría": 155
+    "Obstetricia": 105
+  ventilators: 210
+  monitors: 650
+clinical:
+  vitals_interval_hours: {"UCI adultos": 6, "Cuidados intermedios": 8, "Observación": 6, "default": 12}
+  labs_interval_hours: {"UCI adultos": 24, "Cuidados intermedios": 48, "default": 72}
+  evolution_interval_hours: 24
+operations:
+  occupancy_snapshot_hours: 12
+temporal:
+  extraordinary_events:
+    - {name: "brote_dengue_simulado_2022", start: "2022-04-01", end: "2022-05-20", family: "infeccioso", multiplier: 1.8}
+    - {name: "brote_respiratorio_simulado_2023", start: "2023-05-01", end: "2023-06-10", family: "respiratorio", multiplier: 1.5}
+    - {name: "evento_masivo_simulado_2025", start: "2025-11-10", end: "2025-11-12", family: "trauma", multiplier: 2.2}

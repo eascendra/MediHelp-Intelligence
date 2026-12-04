@@ -1,0 +1,16 @@
+model_version,model_name,algorithm,created_at,stage,train_rows,metric_name,metric_value,artifact_path,notes
+heuristic-triage-v0,triage_heuristic,reglas (triage + familia clínica),2025-01-01 00:00:00,baseline,0,,,,Heurística histórica simulada usada como línea base.
+hospitalization_required-v001,hospitalization_required,random_forest,2026-12-04 13:00:58,production,602,roc_auc,0.86082,models/hospitalization_required\hospitalization_required-v001.joblib,entrenamiento inicial (split temporal 70/15/15)
+length_of_stay_hours_survival-v001,length_of_stay_hours_survival,weibull_aft,2026-12-04 13:01:27,production,532,c_index,0.64893,models/length_of_stay_hours_survival\length_of_stay_hours_survival-v001.joblib,modelo de supervivencia con censura al corte
+length_of_stay_hours-v001,length_of_stay_hours,random_forest + router,2026-12-04 13:01:47,production,384,mae_h,57.46965,models/length_of_stay_hours\length_of_stay_hours-v001.joblib,entrenamiento inicial (split temporal 70/15/15)
+clinically_required_unit-v001,clinically_required_unit,stacking_top3,2026-12-04 13:03:24,production,602,macro_f1,0.44979,models/clinically_required_unit\clinically_required_unit-v001.joblib,entrenamiento inicial (split temporal 70/15/15)
+discharge_within_24h-v001,discharge_within_24h,lightgbm,2026-12-04 13:04:15,production,2773,roc_auc,0.74324,models/discharge_within_24h\discharge_within_24h-v001.joblib,entrenamiento inicial (split temporal 70/15/15)
+deterioration_within_24h-v001,deterioration_within_24h,soft_voting_top3,2026-12-04 13:05:34,production,2782,roc_auc,0.70913,models/deterioration_within_24h\deterioration_within_24h-v001.joblib,entrenamiento inicial (split temporal 70/15/15)
+icu_transfer_within_24h-v001,icu_transfer_within_24h,soft_voting_top3,2026-12-04 13:05:55,production,2440,roc_auc,0.79431,models/icu_transfer_within_24h\icu_transfer_within_24h-v001.joblib,entrenamiento inicial (split temporal 70/15/15)
+readmission_within_30d-v001,readmission_within_30d,catboost,2026-12-04 13:06:14,production,455,roc_auc,0.65308,models/readmission_within_30d\readmission_within_30d-v001.joblib,entrenamiento inicial (split temporal 70/15/15)
+remaining_stay_hours_survival-v001,remaining_stay_hours_survival,weibull_aft,2026-12-04 13:07:28,production,3436,c_index,0.64916,models/remaining_stay_hours_survival\remaining_stay_hours_survival-v001.joblib,modelo de supervivencia con censura al corte
+remaining_stay_hours-v001,remaining_stay_hours,stacking_top3,2026-12-04 13:07:29,production,2395,mae_h,52.1873,models/remaining_stay_hours\remaining_stay_hours-v001.joblib,entrenamiento inicial (split temporal 70/15/15)
+daily_admissions-v001,daily_admissions,lightgbm,2026-12-04 13:07:29,production,181,mae,2.19994,models/daily_admissions\daily_admissions-v001.joblib,
+future_bed_occupancy_h1-v001,future_bed_occupancy_h1,persistence_lag1,2026-12-04 13:07:29,production,181,mae,1.68293,models/future_bed_occupancy_h1\future_bed_occupancy_h1-v001.joblib,
+future_bed_occupancy_h2-v001,future_bed_occupancy_h2,persistence_lag1,2026-12-04 13:07:30,production,181,mae,2.60976,models/future_bed_occupancy_h2\future_bed_occupancy_h2-v001.joblib,
+future_bed_occupancy_h3-v001,future_bed_occupancy_h3,persistence_lag1,2026-12-04 13:07:30,production,181,mae,3.26829,models/future_bed_occupancy_h3\future_bed_occupancy_h3-v001.joblib,

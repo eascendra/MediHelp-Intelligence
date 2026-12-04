@@ -1,0 +1,43 @@
+check,level,status,detail,n
+feature_target_overlap,admission,PASS,sin solapamiento features/targets,0
+forbidden_feature_names,admission,PASS,sin nombres prohibidos,0
+proxy_watchlist,admission,WARN,"proxies_clínicos_legítimos=['demand_multiplier', 'ews_score', 'n_labs_available', 'n_vitals_obs', 'occupancy_at_arrival', 'triage_level']",6
+feature_target_overlap,snapshot,PASS,sin solapamiento features/targets,0
+forbidden_feature_names,snapshot,PASS,sin nombres prohibidos,0
+proxy_watchlist,snapshot,WARN,"proxies_clínicos_legítimos=['complication_recorded', 'demand_multiplier', 'evolution_status_code', 'ews_score', 'in_icu_now', 'max_ews_24h', 'n_labs_available', 'n_vitals_obs', 'occupancy_at_arrival', 'oxygen_support_code', 'triage_level', 'waiting_for_bed_now']",12
+observation_after_arrival,admission,PASS,0 filas con observation_time < arrival_time,0
+snapshot_after_arrival,snapshot,PASS,0 snapshots anteriores a arrival,0
+patient_overlap_train_test,hospitalization_required,WARN,"pacientes en train∩test=59, valid∩test=9. Split actual es temporal por llegada, no por paciente.",59
+duplicate_ids,hospitalization_required,PASS,duplicados en admission_id=0,0
+class_balance,hospitalization_required,INFO,prevalence=0.7291 n=860 pos=627 neg=233,860
+feature_missing_rate_mean,hospitalization_required,INFO,missing_rate_mean_numeric=0.1674,860
+high_feature_target_corr,hospitalization_required,PASS,"top_abs_corr={'triage_level': 0.461, 'n_labs_available': 0.43, 'age_years': 0.276}",0
+patient_overlap_train_test,length_of_stay_hours,WARN,"pacientes en train∩test=35, valid∩test=7. Split actual es temporal por llegada, no por paciente.",35
+duplicate_ids,length_of_stay_hours,PASS,duplicados en admission_id=0,0
+feature_missing_rate_mean,length_of_stay_hours,INFO,missing_rate_mean_numeric=0.1642,549
+patient_overlap_train_test,clinically_required_unit,WARN,"pacientes en train∩test=59, valid∩test=9. Split actual es temporal por llegada, no por paciente.",59
+duplicate_ids,clinically_required_unit,PASS,duplicados en admission_id=0,0
+feature_missing_rate_mean,clinically_required_unit,INFO,missing_rate_mean_numeric=0.1674,860
+patient_overlap_train_test,discharge_within_24h,WARN,"pacientes en train∩test=36, valid∩test=9. Split actual es temporal por llegada, no por paciente.",36
+duplicate_ids,discharge_within_24h,PASS,duplicados en snapshot_id=0,0
+class_balance,discharge_within_24h,INFO,prevalence=0.1513 n=3939 pos=596 neg=3343,3939
+feature_missing_rate_mean,discharge_within_24h,INFO,missing_rate_mean_numeric=0.0817,3939
+high_feature_target_corr,discharge_within_24h,PASS,"top_abs_corr={'triage_level': 0.134, 'max_ews_24h': 0.125, 'ews_score': 0.112}",0
+patient_overlap_train_test,deterioration_within_24h,WARN,"pacientes en train∩test=35, valid∩test=9. Split actual es temporal por llegada, no por paciente.",35
+duplicate_ids,deterioration_within_24h,PASS,duplicados en snapshot_id=0,0
+class_balance,deterioration_within_24h,INFO,prevalence=0.0208 n=3936 pos=82 neg=3854,3936
+feature_missing_rate_mean,deterioration_within_24h,INFO,missing_rate_mean_numeric=0.0818,3936
+high_feature_target_corr,deterioration_within_24h,PASS,"top_abs_corr={'v_spo2': 0.096, 'lab_troponina': 0.087, 'hours_since_arrival': 0.084}",0
+patient_overlap_train_test,icu_transfer_within_24h,WARN,"pacientes en train∩test=34, valid∩test=9. Split actual es temporal por llegada, no por paciente.",34
+duplicate_ids,icu_transfer_within_24h,PASS,duplicados en snapshot_id=0,0
+class_balance,icu_transfer_within_24h,INFO,prevalence=0.0124 n=3467 pos=43 neg=3424,3467
+feature_missing_rate_mean,icu_transfer_within_24h,INFO,missing_rate_mean_numeric=0.0812,3467
+high_feature_target_corr,icu_transfer_within_24h,PASS,"top_abs_corr={'waiting_for_bed_now': 0.185, 'lab_procalcitonina': 0.095, 'v_spo2': 0.088}",0
+patient_overlap_train_test,readmission_within_30d,WARN,"pacientes en train∩test=48, valid∩test=5. Split actual es temporal por llegada, no por paciente.",48
+duplicate_ids,readmission_within_30d,PASS,duplicados en admission_id=0,0
+class_balance,readmission_within_30d,INFO,prevalence=0.0831 n=650 pos=54 neg=596,650
+feature_missing_rate_mean,readmission_within_30d,INFO,missing_rate_mean_numeric=0.1696,650
+high_feature_target_corr,readmission_within_30d,PASS,"top_abs_corr={'lab_procalcitonina': 0.805, 'lab_creatinina': 0.197, 'v_pas': 0.181}",0
+patient_overlap_train_test,remaining_stay_hours,WARN,"pacientes en train∩test=35, valid∩test=7. Split actual es temporal por llegada, no por paciente.",35
+duplicate_ids,remaining_stay_hours,PASS,duplicados en snapshot_id=0,0
+feature_missing_rate_mean,remaining_stay_hours,INFO,missing_rate_mean_numeric=0.0829,3438

@@ -1,0 +1,73 @@
+{
+  "task": "clinically_required_unit",
+  "best": "xgboost__all",
+  "best_test_metrics": {
+    "n": 129,
+    "accuracy": 0.58915,
+    "balanced_accuracy": 0.49587,
+    "macro_f1": 0.49226,
+    "weighted_f1": 0.55015
+  },
+  "algorithms": {
+    "logistic_regression__all": {
+      "algo": "logistic_regression",
+      "feature_set": "all",
+      "n_features": 75,
+      "best_params": {
+        "model__class_weight": null,
+        "model__C": 0.1
+      },
+      "cv_best_score": -1.83391,
+      "seconds": 1.92,
+      "test_metrics": {
+        "n": 129,
+        "accuracy": 0.57364,
+        "balanced_accuracy": 0.43454,
+        "macro_f1": 0.44913,
+        "weighted_f1": 0.55048
+      }
+    },
+    "random_forest__all": {
+      "algo": "random_forest",
+      "feature_set": "all",
+      "n_features": 75,
+      "best_params": {
+        "model__n_estimators": 200,
+        "model__min_samples_leaf": 3,
+        "model__max_depth": 10,
+        "model__class_weight": "balanced_subsample"
+      },
+      "cv_best_score": -1.22593,
+      "seconds": 9.83,
+      "test_metrics": {
+        "n": 129,
+        "accuracy": 0.52713,
+        "balanced_accuracy": 0.54226,
+        "macro_f1": 0.46178,
+        "weighted_f1": 0.51495
+      }
+    },
+    "xgboost__all": {
+      "algo": "xgboost",
+      "feature_set": "all",
+      "n_features": 75,
+      "best_params": {
+        "model__scale_pos_weight": 3.0,
+        "model__n_estimators": 100,
+        "model__max_depth": 5,
+        "model__learning_rate": 0.05
+      },
+      "cv_best_score": -1.1054,
+      "seconds": 14.44,
+      "test_metrics": {
+        "n": 129,
+        "accuracy": 0.58915,
+        "balanced_accuracy": 0.49587,
+        "macro_f1": 0.49226,
+        "weighted_f1": 0.55015
+      }
+    }
+  },
+  "promoted": false,
+  "note": "experimento independiente; no promovido"
+}

@@ -1,0 +1,364 @@
+feedback_id,prediction_id,admission_id,created_at,user_role,feedback_type,target,predicted_value,actual_value,rating,comment,validated,source
+FBK-0000001,PRD-00000003,ADM-0000002,2025-01-03 16:39:23,Gestor de camas,incorrecta,length_of_stay_hours,36,8.1,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000002,PRD-00000011,ADM-0000005,2025-01-07 01:19:41,Médico hospitalista,correcta,clinically_required_unit,Obstetricia,Obstetricia,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000003,PRD-00000013,ADM-0000006,2025-01-05 13:02:03,Gestor de camas,incorrecta,hospitalization_required,0,1,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000004,PRD-00000018,ADM-0000012,2025-01-06 11:04:48,Enfermería jefe,incorrecta,length_of_stay_hours,30,9.6,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000005,PRD-00000021,ADM-0000018,2025-01-06 15:42:26,Gestor de camas,incorrecta,length_of_stay_hours,25,10,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000006,PRD-00000028,ADM-0000010,2025-01-07 17:21:51,Médico hospitalista,incorrecta,hospitalization_required,0,1,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000007,PRD-00000036,ADM-0000016,2025-01-07 23:16:54,Médico hospitalista,correcta,length_of_stay_hours,36,42.3,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000008,PRD-00000042,ADM-0000022,2025-01-09 21:50:35,Gestor de camas,incorrecta,length_of_stay_hours,60,32.5,2,La estimación no coincidió con el desenlace real.,False,simulacion_historica
+FBK-0000009,PRD-00000065,ADM-0000032,2025-01-10 12:41:25,Médico hospitalista,incorrecta,clinically_required_unit,Observación,Hospitalización general,2,La estimación no coincidió con el desenlace real.,False,simulacion_historica
+FBK-0000010,PRD-00000066,ADM-0000032,2025-01-11 05:11:10,Gestor de camas,incorrecta,length_of_stay_hours,66.5,31.3,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000011,PRD-00000067,ADM-0000008,2025-01-10 22:11:48,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000012,PRD-00000068,ADM-0000008,2025-01-11 04:36:29,Enfermería jefe,correcta,clinically_required_unit,UCI adultos,UCI adultos,4,Coincide con la evolución observada.,False,simulacion_historica
+FBK-0000013,PRD-00000069,ADM-0000008,2025-01-11 01:39:10,Enfermería jefe,correcta,length_of_stay_hours,160,143.2,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000014,PRD-00000075,ADM-0000009,2025-01-12 03:30:44,Médico hospitalista,correcta,length_of_stay_hours,110,143.2,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000015,PRD-00000078,ADM-0000003,2025-01-11 10:08:19,Coordinación de urgencias,parcialmente_correcta,length_of_stay_hours,130,192.4,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000016,PRD-00000079,ADM-0000038,2025-01-11 16:48:42,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000017,PRD-00000081,ADM-0000038,2025-01-11 16:22:48,Médico hospitalista,correcta,length_of_stay_hours,72,56.2,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000018,PRD-00000089,ADM-0000033,2025-01-13 08:02:36,Enfermería jefe,incorrecta,clinically_required_unit,UCI adultos,Cuidados intermedios,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000019,PRD-00000091,ADM-0000013,2025-01-13 04:34:28,Coordinación de urgencias,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000020,PRD-00000095,ADM-0000046,2025-01-14 05:11:15,Gestor de camas,incorrecta,clinically_required_unit,Hospitalización general,Observación,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000021,PRD-00000102,ADM-0000050,2025-01-13 11:47:55,Gestor de camas,incorrecta,length_of_stay_hours,66.5,8,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000022,PRD-00000106,ADM-0000023,2025-01-13 19:56:42,Médico hospitalista,incorrecta,hospitalization_required,0,1,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000023,PRD-00000109,ADM-0000045,2025-01-15 01:05:22,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000024,PRD-00000115,ADM-0000058,2025-01-15 01:03:24,Enfermería jefe,correcta,hospitalization_required,0,0,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000025,PRD-00000121,ADM-0000044,2025-01-16 04:34:47,Enfermería jefe,incorrecta,hospitalization_required,0,1,2,La estimación no coincidió con el desenlace real.,False,simulacion_historica
+FBK-0000026,PRD-00000125,ADM-0000061,2025-01-14 22:16:06,Médico hospitalista,incorrecta,clinically_required_unit,Pediatría,Observación,2,La estimación no coincidió con el desenlace real.,False,simulacion_historica
+FBK-0000027,PRD-00000126,ADM-0000061,2025-01-14 19:12:33,Coordinación de urgencias,incorrecta,length_of_stay_hours,36,8.6,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000028,PRD-00000128,ADM-0000064,2025-01-16 02:50:54,Enfermería jefe,incorrecta,clinically_required_unit,Hospitalización general,Observación,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000029,PRD-00000136,ADM-0000059,2025-01-17 13:36:38,Gestor de camas,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000030,PRD-00000143,ADM-0000049,2025-01-18 05:34:16,Médico hospitalista,incorrecta,clinically_required_unit,Observación,Hospitalización general,1,La estimación no coincidió con el desenlace real.,False,simulacion_historica
+FBK-0000031,PRD-00000150,ADM-0000077,2025-01-18 18:32:42,Enfermería jefe,incorrecta,length_of_stay_hours,60,8,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000032,PRD-00000153,ADM-0000075,2025-01-18 08:26:20,Gestor de camas,incorrecta,length_of_stay_hours,105,12.6,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000033,PRD-00000159,ADM-0000069,2025-01-19 01:20:46,Enfermería jefe,correcta,length_of_stay_hours,42.5,50.9,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000034,PRD-00000174,ADM-0000079,2025-01-19 19:54:50,Coordinación de urgencias,incorrecta,length_of_stay_hours,80,13,2,La estimación no coincidió con el desenlace real.,False,simulacion_historica
+FBK-0000035,PRD-00000177,ADM-0000065,2025-01-19 09:44:09,Gestor de camas,incorrecta,length_of_stay_hours,156,89.2,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000036,PRD-00000178,ADM-0000042,2025-01-19 23:23:28,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000037,PRD-00000179,ADM-0000042,2025-01-20 00:15:56,Gestor de camas,correcta,clinically_required_unit,UCI adultos,UCI adultos,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000038,PRD-00000183,ADM-0000051,2025-01-19 04:54:53,Gestor de camas,parcialmente_correcta,length_of_stay_hours,80,138.6,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000039,PRD-00000192,ADM-0000084,2025-01-19 23:49:16,Médico hospitalista,incorrecta,length_of_stay_hours,55,10,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000040,PRD-00000193,ADM-0000086,2025-01-19 03:45:42,Coordinación de urgencias,correcta,hospitalization_required,0,0,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000041,PRD-00000199,ADM-0000081,2025-01-20 04:09:05,Coordinación de urgencias,incorrecta,hospitalization_required,0,1,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000042,PRD-00000201,ADM-0000081,2025-01-20 15:02:01,Coordinación de urgencias,correcta,length_of_stay_hours,40,39.8,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000043,PRD-00000205,ADM-0000068,2025-01-22 03:58:11,Enfermería jefe,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000044,PRD-00000208,ADM-0000066,2025-01-20 21:15:02,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000045,PRD-00000209,ADM-0000066,2025-01-22 04:02:19,Gestor de camas,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000046,PRD-00000216,ADM-0000055,2025-01-21 18:29:33,Coordinación de urgencias,correcta,length_of_stay_hours,140,166.5,4,Coincide con la evolución observada.,False,simulacion_historica
+FBK-0000047,PRD-00000220,ADM-0000074,2025-01-22 00:49:59,Enfermería jefe,incorrecta,hospitalization_required,0,1,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000048,PRD-00000225,ADM-0000099,2025-01-23 01:28:34,Enfermería jefe,incorrecta,length_of_stay_hours,36,12.1,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000049,PRD-00000241,ADM-0000020,2025-01-22 03:08:52,Coordinación de urgencias,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000050,PRD-00000253,ADM-0000098,2025-01-24 10:16:52,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000051,PRD-00000254,ADM-0000098,2025-01-24 09:40:57,Médico hospitalista,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000052,PRD-00000255,ADM-0000098,2025-01-24 11:59:46,Coordinación de urgencias,parcialmente_correcta,length_of_stay_hours,60,43.8,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000053,PRD-00000257,ADM-0000100,2025-01-24 05:31:03,Coordinación de urgencias,incorrecta,clinically_required_unit,Observación,Cuidados intermedios,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000054,PRD-00000260,ADM-0000111,2025-01-23 07:33:37,Gestor de camas,incorrecta,clinically_required_unit,Obstetricia,Observación,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000055,PRD-00000307,ADM-0000039,2025-01-27 11:09:03,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000056,PRD-00000320,ADM-0000114,2025-01-28 23:42:33,Gestor de camas,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000057,PRD-00000323,ADM-0000130,2025-01-28 04:18:27,Médico hospitalista,incorrecta,clinically_required_unit,Obstetricia,Observación,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000058,PRD-00000337,ADM-0000120,2025-01-29 12:24:51,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,False,simulacion_historica
+FBK-0000059,PRD-00000348,ADM-0000070,2025-01-31 08:22:34,Enfermería jefe,parcialmente_correcta,length_of_stay_hours,127.5,315.9,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000060,PRD-00000351,ADM-0000131,2025-01-30 17:59:54,Médico hospitalista,incorrecta,length_of_stay_hours,127.5,52.6,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000061,PRD-00000361,ADM-0000128,2025-01-31 22:06:16,Coordinación de urgencias,incorrecta,hospitalization_required,0,1,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000062,PRD-00000366,ADM-0000123,2025-01-31 05:46:29,Gestor de camas,correcta,length_of_stay_hours,115,111.4,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000063,PRD-00000369,ADM-0000067,2025-01-31 01:11:00,Enfermería jefe,parcialmente_correcta,length_of_stay_hours,182,366.3,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000064,PRD-00000371,ADM-0000141,2025-02-01 06:39:16,Enfermería jefe,incorrecta,clinically_required_unit,Hospitalización general,Cuidados intermedios,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000065,PRD-00000373,ADM-0000133,2025-02-01 15:17:52,Enfermería jefe,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,False,simulacion_historica
+FBK-0000066,PRD-00000382,ADM-0000082,2025-02-01 16:40:09,Coordinación de urgencias,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000067,PRD-00000387,ADM-0000147,2025-02-02 05:49:03,Médico hospitalista,incorrecta,length_of_stay_hours,25,7,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000068,PRD-00000393,ADM-0000153,2025-02-04 08:05:14,Enfermería jefe,incorrecta,length_of_stay_hours,56,14.2,2,La estimación no coincidió con el desenlace real.,False,simulacion_historica
+FBK-0000069,PRD-00000406,ADM-0000118,2025-02-04 15:14:01,Gestor de camas,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000070,PRD-00000415,ADM-0000149,2025-02-05 16:53:44,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,False,simulacion_historica
+FBK-0000071,PRD-00000420,ADM-0000145,2025-02-04 12:59:13,Médico hospitalista,parcialmente_correcta,length_of_stay_hours,75,115.7,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000072,PRD-00000424,ADM-0000154,2025-02-06 09:51:48,Enfermería jefe,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000073,PRD-00000428,ADM-0000151,2025-02-05 04:43:57,Médico hospitalista,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000074,PRD-00000430,ADM-0000150,2025-02-05 02:17:48,Coordinación de urgencias,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000075,PRD-00000442,ADM-0000144,2025-02-06 11:03:20,Gestor de camas,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000076,PRD-00000447,ADM-0000139,2025-02-06 15:34:24,Enfermería jefe,correcta,length_of_stay_hours,176,190.6,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000077,PRD-00000448,ADM-0000163,2025-02-07 00:18:57,Médico hospitalista,incorrecta,hospitalization_required,0,1,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000078,PRD-00000462,ADM-0000168,2025-02-10 03:14:32,Gestor de camas,incorrecta,length_of_stay_hours,120,62.8,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000079,PRD-00000467,ADM-0000134,2025-02-10 02:41:33,Enfermería jefe,incorrecta,clinically_required_unit,Cuidados intermedios,UCI adultos,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000080,PRD-00000468,ADM-0000134,2025-02-10 02:23:39,Gestor de camas,parcialmente_correcta,length_of_stay_hours,143,297.5,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000081,PRD-00000479,ADM-0000177,2025-02-10 15:05:13,Coordinación de urgencias,correcta,clinically_required_unit,Obstetricia,Obstetricia,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000082,PRD-00000482,ADM-0000158,2025-02-12 04:54:44,Enfermería jefe,incorrecta,clinically_required_unit,Hospitalización general,Cuidados intermedios,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000083,PRD-00000484,ADM-0000172,2025-02-10 14:37:59,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,False,simulacion_historica
+FBK-0000084,PRD-00000490,ADM-0000053,2025-02-11 18:13:32,Gestor de camas,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000085,PRD-00000492,ADM-0000053,2025-02-11 17:45:31,Médico hospitalista,incorrecta,length_of_stay_hours,115,687.2,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000086,PRD-00000495,ADM-0000169,2025-02-11 01:00:13,Enfermería jefe,parcialmente_correcta,length_of_stay_hours,56,100.5,3,La estimación no coincidió con el desenlace real.,False,simulacion_historica
+FBK-0000087,PRD-00000507,ADM-0000171,2025-02-11 12:12:03,Médico hospitalista,correcta,length_of_stay_hours,104,99.3,4,Coincide con la evolución observada.,False,simulacion_historica
+FBK-0000088,PRD-00000530,ADM-0000185,2025-02-15 07:46:11,Médico hospitalista,correcta,clinically_required_unit,Obstetricia,Obstetricia,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000089,PRD-00000531,ADM-0000185,2025-02-14 15:40:29,Gestor de camas,correcta,length_of_stay_hours,42.5,54,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000090,PRD-00000550,ADM-0000183,2025-02-14 21:31:15,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000091,PRD-00000552,ADM-0000183,2025-02-15 03:37:56,Médico hospitalista,parcialmente_correcta,length_of_stay_hours,143,97,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000092,PRD-00000557,ADM-0000198,2025-02-16 16:08:34,Médico hospitalista,correcta,clinically_required_unit,Observación,Observación,4,Coincide con la evolución observada.,False,simulacion_historica
+FBK-0000093,PRD-00000560,ADM-0000200,2025-02-15 07:05:28,Coordinación de urgencias,incorrecta,clinically_required_unit,Pediatría,Observación,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000094,PRD-00000562,ADM-0000203,2025-02-17 16:24:23,Gestor de camas,correcta,hospitalization_required,0,0,4,Coincide con la evolución observada.,False,simulacion_historica
+FBK-0000095,PRD-00000563,ADM-0000203,2025-02-17 05:24:05,Enfermería jefe,incorrecta,clinically_required_unit,Pediatría,Observación,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000096,PRD-00000565,ADM-0000199,2025-02-16 15:43:49,Coordinación de urgencias,incorrecta,hospitalization_required,0,1,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000097,PRD-00000583,ADM-0000124,2025-02-18 11:18:26,Gestor de camas,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000098,PRD-00000585,ADM-0000124,2025-02-19 08:47:41,Enfermería jefe,incorrecta,length_of_stay_hours,156,540.9,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000099,PRD-00000607,ADM-0000216,2025-02-20 18:04:12,Coordinación de urgencias,correcta,hospitalization_required,0,0,4,Coincide con la evolución observada.,False,simulacion_historica
+FBK-0000100,PRD-00000612,ADM-0000218,2025-02-21 06:09:10,Médico hospitalista,incorrecta,length_of_stay_hours,84,15.3,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000101,PRD-00000619,ADM-0000212,2025-02-21 13:58:17,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,False,simulacion_historica
+FBK-0000102,PRD-00000620,ADM-0000212,2025-02-22 05:39:23,Coordinación de urgencias,correcta,clinically_required_unit,Aislamiento,Aislamiento,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000103,PRD-00000621,ADM-0000212,2025-02-21 03:46:58,Médico hospitalista,incorrecta,length_of_stay_hours,140,74.4,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000104,PRD-00000622,ADM-0000220,2025-02-22 19:50:49,Médico hospitalista,incorrecta,hospitalization_required,1,0,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000105,PRD-00000627,ADM-0000206,2025-02-23 00:09:02,Médico hospitalista,parcialmente_correcta,length_of_stay_hours,66.5,137.3,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000106,PRD-00000641,ADM-0000215,2025-02-25 01:30:39,Médico hospitalista,correcta,clinically_required_unit,UCI adultos,UCI adultos,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000107,PRD-00000646,ADM-0000219,2025-02-25 06:16:52,Gestor de camas,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000108,PRD-00000669,ADM-0000204,2025-02-25 10:55:26,Coordinación de urgencias,parcialmente_correcta,length_of_stay_hours,115,221.5,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000109,PRD-00000672,ADM-0000225,2025-02-26 10:38:18,Enfermería jefe,parcialmente_correcta,length_of_stay_hours,130,95.3,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000110,PRD-00000678,ADM-0000235,2025-02-27 12:23:12,Médico hospitalista,incorrecta,length_of_stay_hours,93.5,33.9,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000111,PRD-00000689,ADM-0000238,2025-02-27 22:39:49,Médico hospitalista,incorrecta,clinically_required_unit,Observación,Hospitalización general,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000112,PRD-00000691,ADM-0000247,2025-02-28 22:18:24,Médico hospitalista,incorrecta,hospitalization_required,1,0,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000113,PRD-00000696,ADM-0000245,2025-02-28 19:01:24,Médico hospitalista,correcta,length_of_stay_hours,25,20.4,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000114,PRD-00000708,ADM-0000246,2025-03-01 04:02:37,Coordinación de urgencias,incorrecta,length_of_stay_hours,84,45.9,2,La estimación no coincidió con el desenlace real.,False,simulacion_historica
+FBK-0000115,PRD-00000714,ADM-0000252,2025-03-01 23:38:25,Médico hospitalista,incorrecta,length_of_stay_hours,35,8.2,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000116,PRD-00000716,ADM-0000241,2025-03-02 22:20:53,Coordinación de urgencias,incorrecta,clinically_required_unit,UCI adultos,Cuidados intermedios,2,La estimación no coincidió con el desenlace real.,False,simulacion_historica
+FBK-0000117,PRD-00000724,ADM-0000255,2025-03-02 17:59:39,Coordinación de urgencias,incorrecta,hospitalization_required,1,0,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000118,PRD-00000726,ADM-0000255,2025-03-03 15:14:20,Enfermería jefe,incorrecta,length_of_stay_hours,149.5,11.3,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000119,PRD-00000740,ADM-0000264,2025-03-03 23:47:44,Enfermería jefe,incorrecta,clinically_required_unit,Pediatría,Observación,4,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000120,PRD-00000741,ADM-0000264,2025-03-03 12:18:13,Gestor de camas,incorrecta,length_of_stay_hours,36,4.9,3,La estimación no coincidió con el desenlace real.,False,simulacion_historica
+FBK-0000121,PRD-00000742,ADM-0000267,2025-03-04 22:50:12,Enfermería jefe,incorrecta,hospitalization_required,1,0,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000122,PRD-00000745,ADM-0000257,2025-03-04 10:43:09,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000123,PRD-00000763,ADM-0000278,2025-03-05 10:26:17,Coordinación de urgencias,incorrecta,hospitalization_required,0,1,3,La estimación no coincidió con el desenlace real.,False,simulacion_historica
+FBK-0000124,PRD-00000771,ADM-0000127,2025-03-06 06:18:02,Coordinación de urgencias,incorrecta,length_of_stay_hours,182,910.9,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000125,PRD-00000776,ADM-0000243,2025-03-07 07:30:49,Gestor de camas,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000126,PRD-00000794,ADM-0000274,2025-03-06 20:00:12,Médico hospitalista,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000127,PRD-00000796,ADM-0000254,2025-03-06 20:59:18,Gestor de camas,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000128,PRD-00000797,ADM-0000254,2025-03-07 10:43:04,Enfermería jefe,correcta,clinically_required_unit,UCI adultos,UCI adultos,4,Coincide con la evolución observada.,False,simulacion_historica
+FBK-0000129,PRD-00000814,ADM-0000279,2025-03-08 02:09:39,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000130,PRD-00000821,ADM-0000275,2025-03-08 16:58:23,Enfermería jefe,incorrecta,clinically_required_unit,Observación,Hospitalización general,2,La estimación no coincidió con el desenlace real.,False,simulacion_historica
+FBK-0000131,PRD-00000823,ADM-0000263,2025-03-09 03:32:44,Coordinación de urgencias,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000132,PRD-00000824,ADM-0000263,2025-03-08 22:44:02,Enfermería jefe,correcta,clinically_required_unit,Cuidados intermedios,Cuidados intermedios,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000133,PRD-00000839,ADM-0000299,2025-03-09 19:57:53,Gestor de camas,incorrecta,clinically_required_unit,Obstetricia,Observación,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000134,PRD-00000844,ADM-0000281,2025-03-09 20:36:37,Gestor de camas,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000135,PRD-00000877,ADM-0000295,2025-03-12 22:53:39,Coordinación de urgencias,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000136,PRD-00000879,ADM-0000295,2025-03-12 12:54:20,Gestor de camas,incorrecta,length_of_stay_hours,192,100.3,2,La estimación no coincidió con el desenlace real.,False,simulacion_historica
+FBK-0000137,PRD-00000884,ADM-0000192,2025-03-14 06:05:30,Gestor de camas,incorrecta,clinically_required_unit,UCI adultos,Hospitalización general,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000138,PRD-00000889,ADM-0000270,2025-03-13 13:48:11,Médico hospitalista,incorrecta,hospitalization_required,0,1,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000139,PRD-00000897,ADM-0000310,2025-03-14 16:42:59,Médico hospitalista,incorrecta,length_of_stay_hours,72,43,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000140,PRD-00000898,ADM-0000311,2025-03-15 22:56:44,Coordinación de urgencias,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000141,PRD-00000911,ADM-0000306,2025-03-16 06:01:55,Gestor de camas,incorrecta,clinically_required_unit,Observación,Hospitalización general,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000142,PRD-00000921,ADM-0000303,2025-03-18 00:40:42,Gestor de camas,incorrecta,length_of_stay_hours,70,187.6,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000143,PRD-00000923,ADM-0000324,2025-03-18 06:51:55,Gestor de camas,incorrecta,clinically_required_unit,Obstetricia,Observación,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000144,PRD-00000950,ADM-0000312,2025-03-18 13:17:15,Enfermería jefe,correcta,clinically_required_unit,Pediatría,Pediatría,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000145,PRD-00000954,ADM-0000332,2025-03-18 10:48:21,Gestor de camas,incorrecta,length_of_stay_hours,30,17.5,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000146,PRD-00000960,ADM-0000333,2025-03-18 06:13:46,Médico hospitalista,incorrecta,length_of_stay_hours,42,18.3,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000147,PRD-00000967,ADM-0000318,2025-03-19 22:10:14,Enfermería jefe,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000148,PRD-00000980,ADM-0000342,2025-03-21 17:29:31,Médico hospitalista,incorrecta,clinically_required_unit,Observación,Hospitalización general,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000149,PRD-00000985,ADM-0000320,2025-03-21 11:55:43,Enfermería jefe,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000150,PRD-00000990,ADM-0000337,2025-03-21 08:35:59,Enfermería jefe,correcta,length_of_stay_hours,61.2,54.6,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000151,PRD-00001023,ADM-0000356,2025-03-22 05:34:36,Enfermería jefe,incorrecta,length_of_stay_hours,120,6.2,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000152,PRD-00001035,ADM-0000273,2025-03-24 14:31:23,Médico hospitalista,incorrecta,length_of_stay_hours,192,499.5,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000153,PRD-00001036,ADM-0000367,2025-03-25 12:57:37,Gestor de camas,correcta,hospitalization_required,0,0,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000154,PRD-00001041,ADM-0000331,2025-03-26 02:50:43,Médico hospitalista,correcta,length_of_stay_hours,192,205.1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000155,PRD-00001044,ADM-0000341,2025-03-26 20:21:42,Enfermería jefe,parcialmente_correcta,length_of_stay_hours,115,176.7,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000156,PRD-00001046,ADM-0000373,2025-03-26 06:11:29,Coordinación de urgencias,correcta,clinically_required_unit,Observación,Observación,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000157,PRD-00001051,ADM-0000347,2025-03-28 06:44:36,Gestor de camas,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000158,PRD-00001060,ADM-0000370,2025-03-28 01:29:02,Coordinación de urgencias,incorrecta,hospitalization_required,0,1,2,La estimación no coincidió con el desenlace real.,False,simulacion_historica
+FBK-0000159,PRD-00001062,ADM-0000370,2025-03-28 07:20:25,Enfermería jefe,incorrecta,length_of_stay_hours,80.5,34,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000160,PRD-00001069,ADM-0000358,2025-03-28 09:44:16,Gestor de camas,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000161,PRD-00001087,ADM-0000361,2025-03-28 02:08:14,Enfermería jefe,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000162,PRD-00001092,ADM-0000354,2025-03-30 10:11:40,Médico hospitalista,correcta,length_of_stay_hours,192,192.1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000163,PRD-00001097,ADM-0000382,2025-03-30 02:53:06,Médico hospitalista,incorrecta,clinically_required_unit,Hospitalización general,Observación,1,La estimación no coincidió con el desenlace real.,False,simulacion_historica
+FBK-0000164,PRD-00001117,ADM-0000372,2025-04-02 09:41:34,Gestor de camas,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000165,PRD-00001118,ADM-0000372,2025-04-02 05:09:33,Coordinación de urgencias,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000166,PRD-00001125,ADM-0000388,2025-04-02 00:40:37,Médico hospitalista,incorrecta,length_of_stay_hours,60,26.1,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000167,PRD-00001129,ADM-0000395,2025-04-01 19:03:33,Médico hospitalista,correcta,hospitalization_required,0,0,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000168,PRD-00001145,ADM-0000297,2025-04-02 05:38:33,Coordinación de urgencias,incorrecta,clinically_required_unit,UCI adultos,Hospitalización general,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000169,PRD-00001149,ADM-0000366,2025-04-03 06:10:50,Médico hospitalista,correcta,length_of_stay_hours,192,220.4,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000170,PRD-00001150,ADM-0000371,2025-04-04 04:01:09,Gestor de camas,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000171,PRD-00001151,ADM-0000371,2025-04-04 01:57:52,Coordinación de urgencias,incorrecta,clinically_required_unit,Hospitalización general,Cuidados intermedios,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000172,PRD-00001153,ADM-0000391,2025-04-04 08:29:19,Enfermería jefe,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,False,simulacion_historica
+FBK-0000173,PRD-00001154,ADM-0000391,2025-04-04 12:10:11,Enfermería jefe,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000174,PRD-00001176,ADM-0000396,2025-04-05 22:37:49,Enfermería jefe,parcialmente_correcta,length_of_stay_hours,156,115.2,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000175,PRD-00001200,ADM-0000417,2025-04-06 20:33:11,Coordinación de urgencias,incorrecta,length_of_stay_hours,50.4,6.1,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000176,PRD-00001208,ADM-0000407,2025-04-07 14:56:16,Coordinación de urgencias,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000177,PRD-00001213,ADM-0000344,2025-04-08 19:24:22,Coordinación de urgencias,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000178,PRD-00001215,ADM-0000344,2025-04-08 13:11:28,Enfermería jefe,incorrecta,length_of_stay_hours,143,470,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000179,PRD-00001216,ADM-0000389,2025-04-07 23:00:11,Coordinación de urgencias,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,False,simulacion_historica
+FBK-0000180,PRD-00001218,ADM-0000389,2025-04-08 01:56:10,Enfermería jefe,parcialmente_correcta,length_of_stay_hours,120,185.7,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000181,PRD-00001221,ADM-0000420,2025-04-08 01:00:10,Coordinación de urgencias,incorrecta,length_of_stay_hours,80,11,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000182,PRD-00001235,ADM-0000416,2025-04-08 14:14:27,Enfermería jefe,incorrecta,clinically_required_unit,Observación,Hospitalización general,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000183,PRD-00001238,ADM-0000408,2025-04-10 10:11:22,Médico hospitalista,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000184,PRD-00001252,ADM-0000433,2025-04-11 09:17:54,Enfermería jefe,correcta,hospitalization_required,0,0,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000185,PRD-00001254,ADM-0000433,2025-04-11 07:19:08,Médico hospitalista,incorrecta,length_of_stay_hours,55,9.6,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000186,PRD-00001260,ADM-0000348,2025-04-10 18:23:20,Enfermería jefe,incorrecta,length_of_stay_hours,150,517.9,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000187,PRD-00001263,ADM-0000427,2025-04-11 04:22:19,Enfermería jefe,incorrecta,length_of_stay_hours,192,66.8,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000188,PRD-00001272,ADM-0000430,2025-04-13 10:17:04,Gestor de camas,incorrecta,length_of_stay_hours,127.5,75.4,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000189,PRD-00001274,ADM-0000435,2025-04-12 06:31:21,Enfermería jefe,incorrecta,clinically_required_unit,Cuidados intermedios,Hospitalización general,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000190,PRD-00001281,ADM-0000447,2025-04-13 10:41:31,Gestor de camas,incorrecta,length_of_stay_hours,77,11.2,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000191,PRD-00001282,ADM-0000450,2025-04-12 08:45:21,Coordinación de urgencias,correcta,hospitalization_required,0,0,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000192,PRD-00001288,ADM-0000441,2025-04-13 06:17:15,Gestor de camas,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000193,PRD-00001306,ADM-0000429,2025-04-14 22:07:28,Enfermería jefe,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000194,PRD-00001313,ADM-0000456,2025-04-15 14:37:19,Enfermería jefe,incorrecta,clinically_required_unit,Hospitalización general,UCI adultos,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000195,PRD-00001318,ADM-0000439,2025-04-14 20:54:13,Enfermería jefe,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000196,PRD-00001326,ADM-0000448,2025-04-16 09:33:40,Coordinación de urgencias,correcta,length_of_stay_hours,80.8,72.9,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000197,PRD-00001331,ADM-0000242,2025-04-16 08:34:52,Coordinación de urgencias,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000198,PRD-00001339,ADM-0000468,2025-04-16 14:16:48,Coordinación de urgencias,incorrecta,hospitalization_required,0,1,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000199,PRD-00001346,ADM-0000451,2025-04-17 12:02:44,Médico hospitalista,correcta,clinically_required_unit,Cuidados intermedios,Cuidados intermedios,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000200,PRD-00001349,ADM-0000473,2025-04-17 10:49:01,Enfermería jefe,incorrecta,clinically_required_unit,Obstetricia,Observación,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000201,PRD-00001353,ADM-0000452,2025-04-19 05:43:46,Coordinación de urgencias,correcta,length_of_stay_hours,120,121.3,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000202,PRD-00001354,ADM-0000459,2025-04-17 20:36:55,Enfermería jefe,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000203,PRD-00001357,ADM-0000476,2025-04-18 20:15:04,Médico hospitalista,correcta,hospitalization_required,0,0,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000204,PRD-00001364,ADM-0000460,2025-04-19 11:56:25,Enfermería jefe,correcta,clinically_required_unit,Obstetricia,Obstetricia,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000205,PRD-00001380,ADM-0000475,2025-04-19 16:43:41,Gestor de camas,parcialmente_correcta,length_of_stay_hours,85,58.1,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000206,PRD-00001383,ADM-0000484,2025-04-20 13:42:45,Médico hospitalista,incorrecta,length_of_stay_hours,30,5.2,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000207,PRD-00001401,ADM-0000490,2025-04-21 14:27:35,Coordinación de urgencias,incorrecta,length_of_stay_hours,120,12.4,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000208,PRD-00001405,ADM-0000474,2025-04-23 05:24:29,Coordinación de urgencias,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000209,PRD-00001417,ADM-0000483,2025-04-23 05:15:32,Gestor de camas,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000210,PRD-00001421,ADM-0000497,2025-04-23 14:56:37,Médico hospitalista,incorrecta,clinically_required_unit,Pediatría,Observación,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000211,PRD-00001422,ADM-0000497,2025-04-24 02:26:50,Médico hospitalista,incorrecta,length_of_stay_hours,60,7.1,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000212,PRD-00001424,ADM-0000481,2025-04-24 04:46:26,Médico hospitalista,correcta,clinically_required_unit,Cuidados intermedios,Cuidados intermedios,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000213,PRD-00001430,ADM-0000488,2025-04-24 23:34:54,Gestor de camas,incorrecta,clinically_required_unit,Observación,UCI adultos,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000214,PRD-00001433,ADM-0000421,2025-04-25 09:24:37,Médico hospitalista,incorrecta,clinically_required_unit,Cuidados intermedios,Hospitalización general,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000215,PRD-00001450,ADM-0000498,2025-04-25 19:37:19,Enfermería jefe,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000216,PRD-00001451,ADM-0000498,2025-04-26 18:55:21,Enfermería jefe,incorrecta,clinically_required_unit,UCI adultos,Cuidados intermedios,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000217,PRD-00001454,ADM-0000496,2025-04-25 11:28:30,Enfermería jefe,incorrecta,clinically_required_unit,Observación,Hospitalización general,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000218,PRD-00001457,ADM-0000500,2025-04-25 17:18:29,Médico hospitalista,incorrecta,clinically_required_unit,UCI adultos,Hospitalización general,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000219,PRD-00001459,ADM-0000494,2025-04-26 16:35:45,Enfermería jefe,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000220,PRD-00001460,ADM-0000494,2025-04-25 21:56:08,Coordinación de urgencias,incorrecta,clinically_required_unit,Cuidados intermedios,UCI adultos,2,La estimación no coincidió con el desenlace real.,False,simulacion_historica
+FBK-0000221,PRD-00001470,ADM-0000509,2025-04-27 16:31:51,Enfermería jefe,incorrecta,length_of_stay_hours,95,8,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000222,PRD-00001483,ADM-0000502,2025-04-29 07:24:59,Coordinación de urgencias,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000223,PRD-00001488,ADM-0000513,2025-04-30 06:20:50,Gestor de camas,incorrecta,length_of_stay_hours,110,64.7,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000224,PRD-00001496,ADM-0000519,2025-04-28 20:38:21,Coordinación de urgencias,incorrecta,clinically_required_unit,Hospitalización general,Observación,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000225,PRD-00001504,ADM-0000515,2025-04-29 10:41:12,Enfermería jefe,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000226,PRD-00001522,ADM-0000527,2025-05-02 10:19:56,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,False,simulacion_historica
+FBK-0000227,PRD-00001533,ADM-0000521,2025-05-03 11:45:14,Enfermería jefe,correcta,length_of_stay_hours,120,108.4,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000228,PRD-00001536,ADM-0000530,2025-05-04 01:49:23,Enfermería jefe,incorrecta,length_of_stay_hours,104,49.6,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000229,PRD-00001541,ADM-0000516,2025-05-04 18:31:31,Enfermería jefe,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000230,PRD-00001553,ADM-0000464,2025-05-04 23:31:00,Coordinación de urgencias,correcta,clinically_required_unit,Cuidados intermedios,Cuidados intermedios,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000231,PRD-00001557,ADM-0000455,2025-05-04 04:00:43,Gestor de camas,incorrecta,length_of_stay_hours,195,500.9,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000232,PRD-00001565,ADM-0000492,2025-05-05 21:39:58,Coordinación de urgencias,incorrecta,clinically_required_unit,Cuidados intermedios,Hospitalización general,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000233,PRD-00001567,ADM-0000479,2025-05-07 02:32:02,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000234,PRD-00001573,ADM-0000511,2025-05-06 04:34:54,Coordinación de urgencias,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,False,simulacion_historica
+FBK-0000235,PRD-00001584,ADM-0000533,2025-05-08 12:55:40,Gestor de camas,correcta,length_of_stay_hours,100,138.9,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000236,PRD-00001591,ADM-0000562,2025-05-08 18:39:30,Gestor de camas,correcta,hospitalization_required,0,0,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000237,PRD-00001593,ADM-0000562,2025-05-08 16:56:57,Médico hospitalista,incorrecta,length_of_stay_hours,57.5,6.6,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000238,PRD-00001596,ADM-0000559,2025-05-08 21:05:30,Médico hospitalista,incorrecta,length_of_stay_hours,36,10,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000239,PRD-00001636,ADM-0000566,2025-05-10 01:35:59,Gestor de camas,incorrecta,hospitalization_required,0,1,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000240,PRD-00001641,ADM-0000540,2025-05-10 22:48:30,Médico hospitalista,correcta,length_of_stay_hours,160,151,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000241,PRD-00001647,ADM-0000552,2025-05-10 23:19:50,Enfermería jefe,parcialmente_correcta,length_of_stay_hours,127.5,81.9,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000242,PRD-00001656,ADM-0000543,2025-05-11 16:31:45,Enfermería jefe,correcta,length_of_stay_hours,130,175.7,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000243,PRD-00001658,ADM-0000584,2025-05-13 10:57:56,Enfermería jefe,incorrecta,clinically_required_unit,Pediatría,Observación,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000244,PRD-00001664,ADM-0000586,2025-05-12 00:53:37,Médico hospitalista,correcta,clinically_required_unit,Observación,Observación,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000245,PRD-00001676,ADM-0000581,2025-05-13 04:05:15,Gestor de camas,correcta,clinically_required_unit,Pediatría,Pediatría,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000246,PRD-00001682,ADM-0000565,2025-05-12 19:46:37,Enfermería jefe,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,False,simulacion_historica
+FBK-0000247,PRD-00001683,ADM-0000565,2025-05-12 16:05:18,Coordinación de urgencias,correcta,length_of_stay_hours,100,118.4,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000248,PRD-00001689,ADM-0000438,2025-05-13 10:58:07,Coordinación de urgencias,incorrecta,length_of_stay_hours,192,782.7,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000249,PRD-00001691,ADM-0000526,2025-05-13 09:54:36,Gestor de camas,correcta,clinically_required_unit,Cuidados intermedios,Cuidados intermedios,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000250,PRD-00001694,ADM-0000557,2025-05-12 18:52:02,Coordinación de urgencias,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000251,PRD-00001695,ADM-0000557,2025-05-14 00:29:53,Médico hospitalista,correcta,length_of_stay_hours,120,142.1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000252,PRD-00001696,ADM-0000591,2025-05-12 18:57:58,Gestor de camas,correcta,hospitalization_required,0,0,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000253,PRD-00001700,ADM-0000593,2025-05-13 10:50:35,Gestor de camas,incorrecta,clinically_required_unit,Hospitalización general,Observación,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000254,PRD-00001702,ADM-0000568,2025-05-13 18:55:32,Gestor de camas,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000255,PRD-00001710,ADM-0000561,2025-05-14 19:10:11,Enfermería jefe,correcta,length_of_stay_hours,156,160.1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000256,PRD-00001716,ADM-0000572,2025-05-14 08:52:13,Médico hospitalista,correcta,length_of_stay_hours,123.5,130.2,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000257,PRD-00001720,ADM-0000600,2025-05-15 03:18:15,Enfermería jefe,incorrecta,hospitalization_required,1,0,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000258,PRD-00001726,ADM-0000592,2025-05-14 19:13:05,Gestor de camas,incorrecta,hospitalization_required,0,1,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000259,PRD-00001733,ADM-0000604,2025-05-17 09:08:50,Enfermería jefe,correcta,clinically_required_unit,Obstetricia,Obstetricia,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000260,PRD-00001745,ADM-0000587,2025-05-17 15:35:26,Médico hospitalista,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000261,PRD-00001753,ADM-0000597,2025-05-17 15:00:34,Enfermería jefe,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,False,simulacion_historica
+FBK-0000262,PRD-00001773,ADM-0000628,2025-05-20 02:50:46,Enfermería jefe,incorrecta,length_of_stay_hours,77,10.2,1,La estimación no coincidió con el desenlace real.,False,simulacion_historica
+FBK-0000263,PRD-00001782,ADM-0000525,2025-05-20 00:09:37,Gestor de camas,incorrecta,length_of_stay_hours,182,470.3,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000264,PRD-00001784,ADM-0000569,2025-05-20 08:41:28,Gestor de camas,incorrecta,clinically_required_unit,Cuidados intermedios,Hospitalización general,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000265,PRD-00001791,ADM-0000633,2025-05-20 10:40:52,Gestor de camas,incorrecta,length_of_stay_hours,80,19.5,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000266,PRD-00001800,ADM-0000625,2025-05-21 05:29:47,Enfermería jefe,incorrecta,length_of_stay_hours,184,48.1,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000267,PRD-00001816,ADM-0000639,2025-05-22 02:34:47,Enfermería jefe,incorrecta,hospitalization_required,1,0,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000268,PRD-00001820,ADM-0000590,2025-05-21 16:28:41,Enfermería jefe,incorrecta,clinically_required_unit,UCI adultos,Cuidados intermedios,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000269,PRD-00001832,ADM-0000624,2025-05-22 22:49:32,Gestor de camas,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000270,PRD-00001835,ADM-0000642,2025-05-22 05:09:35,Coordinación de urgencias,incorrecta,clinically_required_unit,Hospitalización general,Observación,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000271,PRD-00001836,ADM-0000642,2025-05-22 05:31:57,Enfermería jefe,incorrecta,length_of_stay_hours,140,17.2,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000272,PRD-00001840,ADM-0000596,2025-05-22 23:03:22,Enfermería jefe,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000273,PRD-00001846,ADM-0000652,2025-05-22 01:19:36,Gestor de camas,correcta,hospitalization_required,0,0,4,Coincide con la evolución observada.,False,simulacion_historica
+FBK-0000274,PRD-00001851,ADM-0000650,2025-05-23 01:12:06,Coordinación de urgencias,incorrecta,length_of_stay_hours,84,10.9,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000275,PRD-00001853,ADM-0000605,2025-05-23 16:17:12,Médico hospitalista,incorrecta,clinically_required_unit,Hospitalización general,Cuidados intermedios,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000276,PRD-00001854,ADM-0000605,2025-05-24 08:33:58,Enfermería jefe,parcialmente_correcta,length_of_stay_hours,115,194.9,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000277,PRD-00001856,ADM-0000602,2025-05-23 08:13:40,Gestor de camas,correcta,clinically_required_unit,Cuidados intermedios,Cuidados intermedios,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000278,PRD-00001870,ADM-0000630,2025-05-24 10:56:03,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000279,PRD-00001886,ADM-0000665,2025-05-27 02:07:30,Gestor de camas,correcta,clinically_required_unit,Observación,Observación,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000280,PRD-00001888,ADM-0000647,2025-05-25 19:42:19,Enfermería jefe,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,False,simulacion_historica
+FBK-0000281,PRD-00001889,ADM-0000647,2025-05-25 14:03:01,Coordinación de urgencias,incorrecta,clinically_required_unit,UCI adultos,Hospitalización general,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000282,PRD-00001893,ADM-0000631,2025-05-25 22:36:52,Coordinación de urgencias,correcta,length_of_stay_hours,149.5,164.5,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000283,PRD-00001895,ADM-0000644,2025-05-26 10:47:06,Gestor de camas,incorrecta,clinically_required_unit,UCI adultos,Cuidados intermedios,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000284,PRD-00001899,ADM-0000623,2025-05-26 23:20:08,Coordinación de urgencias,incorrecta,length_of_stay_hours,70,191.3,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000285,PRD-00001901,ADM-0000657,2025-05-26 02:01:20,Gestor de camas,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000286,PRD-00001911,ADM-0000668,2025-05-27 11:26:38,Coordinación de urgencias,incorrecta,length_of_stay_hours,123.5,9,2,La estimación no coincidió con el desenlace real.,False,simulacion_historica
+FBK-0000287,PRD-00001912,ADM-0000654,2025-05-27 00:49:45,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000288,PRD-00001921,ADM-0000645,2025-05-27 00:24:19,Gestor de camas,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000289,PRD-00001922,ADM-0000645,2025-05-28 10:47:56,Enfermería jefe,correcta,clinically_required_unit,Obstetricia,Obstetricia,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000290,PRD-00001925,ADM-0000406,2025-05-26 18:52:23,Gestor de camas,incorrecta,clinically_required_unit,UCI adultos,Cuidados intermedios,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000291,PRD-00001934,ADM-0000606,2025-05-27 05:43:21,Gestor de camas,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000292,PRD-00001951,ADM-0000659,2025-05-27 17:49:45,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000293,PRD-00001957,ADM-0000663,2025-05-28 05:18:40,Gestor de camas,incorrecta,hospitalization_required,0,1,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000294,PRD-00001963,ADM-0000681,2025-05-29 03:33:40,Gestor de camas,correcta,hospitalization_required,0,0,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000295,PRD-00001976,ADM-0000677,2025-05-30 09:08:14,Gestor de camas,incorrecta,clinically_required_unit,Observación,Hospitalización general,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000296,PRD-00001979,ADM-0000673,2025-05-30 12:05:32,Coordinación de urgencias,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000297,PRD-00001980,ADM-0000673,2025-05-30 06:03:05,Enfermería jefe,incorrecta,length_of_stay_hours,115,62.2,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000298,PRD-00001986,ADM-0000696,2025-05-30 21:03:50,Enfermería jefe,incorrecta,length_of_stay_hours,95,10.7,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000299,PRD-00001994,ADM-0000674,2025-05-31 03:37:27,Gestor de camas,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000300,PRD-00002006,ADM-0000695,2025-05-31 07:45:00,Gestor de camas,correcta,clinically_required_unit,Pediatría,Pediatría,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000301,PRD-00002013,ADM-0000687,2025-05-31 00:46:23,Gestor de camas,correcta,length_of_stay_hours,42.5,54.6,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000302,PRD-00002027,ADM-0000704,2025-06-01 01:57:44,Médico hospitalista,correcta,clinically_required_unit,Observación,Observación,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000303,PRD-00002031,ADM-0000679,2025-05-31 20:17:18,Médico hospitalista,correcta,length_of_stay_hours,127.5,102.2,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000304,PRD-00002043,ADM-0000691,2025-06-02 13:17:02,Coordinación de urgencias,correcta,length_of_stay_hours,97.8,92.5,4,Coincide con la evolución observada.,False,simulacion_historica
+FBK-0000305,PRD-00002063,ADM-0000708,2025-06-03 02:51:18,Gestor de camas,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000306,PRD-00002066,ADM-0000712,2025-06-03 08:26:40,Coordinación de urgencias,correcta,clinically_required_unit,Obstetricia,Obstetricia,4,Coincide con la evolución observada.,False,simulacion_historica
+FBK-0000307,PRD-00002082,ADM-0000685,2025-06-03 07:48:11,Enfermería jefe,correcta,length_of_stay_hours,130,136.2,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000308,PRD-00002107,ADM-0000653,2025-06-05 07:58:14,Gestor de camas,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000309,PRD-00002112,ADM-0000731,2025-06-05 01:16:10,Gestor de camas,correcta,length_of_stay_hours,25,29,4,Coincide con la evolución observada.,False,simulacion_historica
+FBK-0000310,PRD-00002121,ADM-0000733,2025-06-06 04:48:35,Coordinación de urgencias,parcialmente_correcta,length_of_stay_hours,42.5,31,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000311,PRD-00002126,ADM-0000734,2025-06-06 00:14:45,Gestor de camas,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000312,PRD-00002129,ADM-0000739,2025-06-06 19:15:27,Médico hospitalista,incorrecta,clinically_required_unit,Obstetricia,Observación,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000313,PRD-00002151,ADM-0000746,2025-06-06 17:05:39,Coordinación de urgencias,incorrecta,length_of_stay_hours,30,4.9,2,La estimación no coincidió con el desenlace real.,False,simulacion_historica
+FBK-0000314,PRD-00002158,ADM-0000738,2025-06-08 03:29:31,Médico hospitalista,incorrecta,hospitalization_required,0,1,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000315,PRD-00002169,ADM-0000740,2025-06-08 09:16:47,Médico hospitalista,incorrecta,length_of_stay_hours,149.5,64.4,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000316,PRD-00002184,ADM-0000726,2025-06-09 14:00:14,Médico hospitalista,correcta,length_of_stay_hours,120,159.7,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000317,PRD-00002198,ADM-0000749,2025-06-09 15:33:49,Médico hospitalista,incorrecta,clinically_required_unit,Observación,Hospitalización general,1,La estimación no coincidió con el desenlace real.,False,simulacion_historica
+FBK-0000318,PRD-00002206,ADM-0000686,2025-06-10 06:08:12,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000319,PRD-00002212,ADM-0000573,2025-06-10 08:44:05,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000320,PRD-00002222,ADM-0000741,2025-06-10 18:33:37,Gestor de camas,incorrecta,clinically_required_unit,Cuidados intermedios,Hospitalización general,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000321,PRD-00002226,ADM-0000759,2025-06-11 09:55:46,Gestor de camas,incorrecta,length_of_stay_hours,50.4,12.2,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000322,PRD-00002230,ADM-0000743,2025-06-12 08:06:39,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000323,PRD-00002232,ADM-0000743,2025-06-10 18:59:06,Médico hospitalista,correcta,length_of_stay_hours,120,126.4,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000324,PRD-00002233,ADM-0000760,2025-06-13 11:15:17,Coordinación de urgencias,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000325,PRD-00002235,ADM-0000760,2025-06-12 06:00:07,Enfermería jefe,incorrecta,length_of_stay_hours,93.5,29.2,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000326,PRD-00002239,ADM-0000753,2025-06-12 04:21:09,Coordinación de urgencias,incorrecta,hospitalization_required,0,1,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000327,PRD-00002251,ADM-0000660,2025-06-13 02:45:02,Gestor de camas,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000328,PRD-00002255,ADM-0000747,2025-06-12 22:32:19,Gestor de camas,incorrecta,clinically_required_unit,Cuidados intermedios,Hospitalización general,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000329,PRD-00002260,ADM-0000769,2025-06-13 20:56:56,Médico hospitalista,incorrecta,hospitalization_required,1,0,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000330,PRD-00002274,ADM-0000762,2025-06-15 10:25:00,Coordinación de urgencias,correcta,length_of_stay_hours,80.8,62.6,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000331,PRD-00002280,ADM-0000776,2025-06-16 14:15:02,Médico hospitalista,incorrecta,length_of_stay_hours,102,28.4,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000332,PRD-00002285,ADM-0000763,2025-06-15 20:32:45,Gestor de camas,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000333,PRD-00002298,ADM-0000635,2025-06-16 09:49:57,Gestor de camas,incorrecta,length_of_stay_hours,115,645.8,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000334,PRD-00002301,ADM-0000795,2025-06-16 08:37:32,Gestor de camas,incorrecta,length_of_stay_hours,84,9.8,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000335,PRD-00002309,ADM-0000768,2025-06-18 03:21:57,Coordinación de urgencias,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,False,simulacion_historica
+FBK-0000336,PRD-00002313,ADM-0000775,2025-06-19 05:51:05,Enfermería jefe,incorrecta,length_of_stay_hours,160,99,2,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000337,PRD-00002334,ADM-0000796,2025-06-19 02:47:42,Coordinación de urgencias,incorrecta,length_of_stay_hours,100,55.2,1,La estimación no coincidió con el desenlace real.,False,simulacion_historica
+FBK-0000338,PRD-00002359,ADM-0000799,2025-06-20 21:18:10,Médico hospitalista,incorrecta,hospitalization_required,0,1,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000339,PRD-00002360,ADM-0000799,2025-06-21 11:38:18,Coordinación de urgencias,correcta,clinically_required_unit,Obstetricia,Obstetricia,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000340,PRD-00002376,ADM-0000778,2025-06-22 08:51:07,Médico hospitalista,parcialmente_correcta,length_of_stay_hours,240,169.1,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000341,PRD-00002380,ADM-0000802,2025-06-23 01:52:23,Enfermería jefe,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000342,PRD-00002387,ADM-0000773,2025-06-21 20:03:29,Médico hospitalista,incorrecta,clinically_required_unit,Cuidados intermedios,UCI adultos,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000343,PRD-00002394,ADM-0000783,2025-06-22 08:43:29,Gestor de camas,incorrecta,length_of_stay_hours,72,183.8,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000344,PRD-00002398,ADM-0000822,2025-06-24 18:41:56,Enfermería jefe,correcta,hospitalization_required,0,0,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000345,PRD-00002399,ADM-0000822,2025-06-25 01:14:48,Coordinación de urgencias,correcta,clinically_required_unit,Observación,Observación,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000346,PRD-00002401,ADM-0000823,2025-06-24 18:26:03,Médico hospitalista,correcta,hospitalization_required,0,0,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000347,PRD-00002402,ADM-0000823,2025-06-24 11:31:52,Médico hospitalista,correcta,clinically_required_unit,Observación,Observación,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000348,PRD-00002405,ADM-0000770,2025-06-24 16:48:58,Enfermería jefe,correcta,clinically_required_unit,Cuidados intermedios,Cuidados intermedios,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000349,PRD-00002407,ADM-0000803,2025-06-24 10:25:10,Coordinación de urgencias,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000350,PRD-00002417,ADM-0000824,2025-06-24 09:51:11,Médico hospitalista,correcta,clinically_required_unit,Observación,Observación,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000351,PRD-00002420,ADM-0000813,2025-06-25 14:09:44,Enfermería jefe,correcta,clinically_required_unit,Hospitalización general,Hospitalización general,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000352,PRD-00002431,ADM-0000814,2025-06-26 17:33:55,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000353,PRD-00002434,ADM-0000821,2025-06-27 02:41:04,Enfermería jefe,incorrecta,hospitalization_required,0,1,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000354,PRD-00002441,ADM-0000833,2025-06-26 19:04:21,Coordinación de urgencias,correcta,clinically_required_unit,Observación,Observación,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000355,PRD-00002442,ADM-0000833,2025-06-27 10:34:06,Coordinación de urgencias,incorrecta,length_of_stay_hours,84,7.7,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000356,PRD-00002453,ADM-0000841,2025-06-27 19:39:48,Médico hospitalista,incorrecta,clinically_required_unit,Cuidados intermedios,Observación,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000357,PRD-00002456,ADM-0000836,2025-06-27 11:49:04,Enfermería jefe,correcta,clinically_required_unit,Cuidados intermedios,Cuidados intermedios,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000358,PRD-00002458,ADM-0000812,2025-06-27 14:09:06,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000359,PRD-00002475,ADM-0000846,2025-06-29 00:23:57,Médico hospitalista,incorrecta,length_of_stay_hours,55,9.7,3,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000360,PRD-00002479,ADM-0000785,2025-06-30 11:49:07,Médico hospitalista,correcta,hospitalization_required,1,1,4,Coincide con la evolución observada.,True,simulacion_historica
+FBK-0000361,PRD-00002490,ADM-0000853,2025-06-30 14:50:04,Enfermería jefe,incorrecta,length_of_stay_hours,50.4,9,3,La estimación no coincidió con el desenlace real.,False,simulacion_historica
+FBK-0000362,PRD-00002492,ADM-0000856,2025-06-29 19:22:23,Enfermería jefe,incorrecta,clinically_required_unit,Pediatría,Observación,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica
+FBK-0000363,PRD-00002493,ADM-0000856,2025-06-30 12:15:57,Coordinación de urgencias,incorrecta,length_of_stay_hours,77,6.2,1,La estimación no coincidió con el desenlace real.,True,simulacion_historica

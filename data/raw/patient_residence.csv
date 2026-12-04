@@ -1,0 +1,481 @@
+patient_id,department,municipality,dane_code_ref,localidad,zone,socioeconomic_stratum,distance_km_sim,valid_from,is_simulated_geography
+PAC-0000001,Bolívar,Magangué,13430,,Urbana,1,239.6,2025-01-02,True
+PAC-0000002,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,3,9,2025-01-02,True
+PAC-0000003,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,8.3,2025-01-02,True
+PAC-0000004,Bolívar,San Jacinto,13654,,Urbana,1,95.1,2025-01-02,True
+PAC-0000005,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,2,8.6,2025-01-03,True
+PAC-0000006,Bolívar,San Jacinto,13654,,Urbana,1,121.9,2025-01-04,True
+PAC-0000007,Bolívar,Clemencia,13222,,Urbana,2,44.7,2025-01-04,True
+PAC-0000008,Bolívar,El Carmen de Bolívar,13244,,Urbana,2,101.1,2025-01-04,True
+PAC-0000009,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,1,8.5,2025-01-04,True
+PAC-0000010,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,3,7.9,2025-01-04,True
+PAC-0000011,Bolívar,Mompós,13468,,Urbana,4,241.7,2025-01-04,True
+PAC-0000012,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,9.5,2025-01-05,True
+PAC-0000013,Bolívar,Arjona,13052,,Rural,2,37.5,2025-01-05,True
+PAC-0000014,Bolívar,Mompós,13468,,Urbana,1,242.9,2025-01-05,True
+PAC-0000015,Bolívar,Clemencia,13222,,Urbana,2,42.2,2025-01-05,True
+PAC-0000016,Bolívar,Turbaco,13836,,Urbana,1,26.3,2025-01-05,True
+PAC-0000017,Bolívar,Arjona,13052,,Urbana,1,36.3,2025-01-05,True
+PAC-0000018,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,1,9.3,2025-01-05,True
+PAC-0000019,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,7.1,2025-01-06,True
+PAC-0000020,Bolívar,Turbaco,13836,,Rural,4,20.9,2025-01-06,True
+PAC-0000021,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,1,8.1,2025-01-06,True
+PAC-0000022,Bolívar,Turbaco,13836,,Urbana,3,26,2025-01-06,True
+PAC-0000023,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,8.2,2025-01-06,True
+PAC-0000024,Bolívar,San Jacinto,13654,,Urbana,3,88.7,2025-01-07,True
+PAC-0000025,Bolívar,Clemencia,13222,,Rural,5,43.8,2025-01-07,True
+PAC-0000026,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,9.4,2025-01-07,True
+PAC-0000027,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,6.4,2025-01-07,True
+PAC-0000028,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,3,7.7,2025-01-07,True
+PAC-0000029,Otro,Otro departamento (remitido),99999,,Rural,3,304,2025-01-08,True
+PAC-0000030,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Rural,2,8.1,2025-01-08,True
+PAC-0000031,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,2,6.6,2025-01-08,True
+PAC-0000032,Bolívar,Magangué,13430,,Rural,3,250,2025-01-08,True
+PAC-0000033,Bolívar,Mompós,13468,,Rural,1,246.3,2025-01-08,True
+PAC-0000034,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,3,7.2,2025-01-08,True
+PAC-0000035,Bolívar,Turbaco,13836,,Urbana,2,20.2,2025-01-08,True
+PAC-0000036,Bolívar,Turbaco,13836,,Urbana,1,21.3,2025-01-08,True
+PAC-0000037,Bolívar,Mahates,13433,,Urbana,1,57.4,2025-01-09,True
+PAC-0000038,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,7.9,2025-01-10,True
+PAC-0000039,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,3,7.4,2025-01-10,True
+PAC-0000040,Bolívar,Turbaco,13836,,Urbana,4,22.6,2025-01-10,True
+PAC-0000041,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,1,7.4,2025-01-11,True
+PAC-0000042,Bolívar,Arjona,13052,,Urbana,2,39.4,2025-01-11,True
+PAC-0000043,Bolívar,Mahates,13433,,Urbana,3,49.4,2025-01-11,True
+PAC-0000044,Bolívar,Villanueva,13873,,Rural,4,37.3,2025-01-11,True
+PAC-0000045,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,6.7,2025-01-12,True
+PAC-0000046,Bolívar,San Jacinto,13654,,Urbana,2,115.2,2025-01-12,True
+PAC-0000047,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,6,8.7,2025-01-12,True
+PAC-0000048,Bolívar,Mompós,13468,,Rural,5,256.6,2025-01-12,True
+PAC-0000049,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,3,7.8,2025-01-12,True
+PAC-0000050,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,5,7.4,2025-01-12,True
+PAC-0000051,Bolívar,Turbaco,13836,,Urbana,4,25.1,2025-01-12,True
+PAC-0000052,Bolívar,Mompós,13468,,Rural,1,215.4,2025-01-12,True
+PAC-0000053,Bolívar,Clemencia,13222,,Urbana,2,32.2,2025-01-13,True
+PAC-0000054,Bolívar,Clemencia,13222,,Urbana,2,45.5,2025-01-13,True
+PAC-0000055,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,4,6.7,2025-01-13,True
+PAC-0000056,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,1,8.9,2025-01-13,True
+PAC-0000057,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,3,8.4,2025-01-13,True
+PAC-0000058,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,3,7.2,2025-01-13,True
+PAC-0000059,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,8.3,2025-01-14,True
+PAC-0000060,Bolívar,Mahates,13433,,Urbana,1,67.4,2025-01-14,True
+PAC-0000061,Bolívar,Mahates,13433,,Urbana,2,67.3,2025-01-14,True
+PAC-0000062,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,3,9.4,2025-01-14,True
+PAC-0000063,Bolívar,El Carmen de Bolívar,13244,,Urbana,2,134.6,2025-01-14,True
+PAC-0000064,Bolívar,Santa Catalina,13673,,Urbana,2,54.1,2025-01-14,True
+PAC-0000065,Bolívar,Magangué,13430,,Rural,2,265.8,2025-01-15,True
+PAC-0000066,Bolívar,María La Baja,13442,,Urbana,3,85.6,2025-01-15,True
+PAC-0000067,Bolívar,San Juan Nepomuceno,13657,,Urbana,3,99.3,2025-01-15,True
+PAC-0000068,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,5,6.9,2025-01-15,True
+PAC-0000069,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,1,6.5,2025-01-16,True
+PAC-0000070,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,3,7.7,2025-01-16,True
+PAC-0000071,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,8.4,2025-01-16,True
+PAC-0000072,Bolívar,Turbaco,13836,,Urbana,2,24.1,2025-01-16,True
+PAC-0000073,Bolívar,Mahates,13433,,Urbana,5,67.9,2025-01-16,True
+PAC-0000074,Bolívar,María La Baja,13442,,Urbana,3,87,2025-01-16,True
+PAC-0000075,Bolívar,Mahates,13433,,Urbana,1,49.4,2025-01-16,True
+PAC-0000076,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,1,7.6,2025-01-16,True
+PAC-0000077,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Rural,1,6.6,2025-01-16,True
+PAC-0000078,Bolívar,Mompós,13468,,Rural,1,296.4,2025-01-17,True
+PAC-0000079,Bolívar,Magangué,13430,,Urbana,4,269.6,2025-01-17,True
+PAC-0000080,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,8.9,2025-01-17,True
+PAC-0000081,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,1,9,2025-01-17,True
+PAC-0000082,Bolívar,San Jacinto,13654,,Rural,1,118.7,2025-01-18,True
+PAC-0000083,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,1,8,2025-01-18,True
+PAC-0000084,Bolívar,Arjona,13052,,Urbana,2,31.6,2025-01-18,True
+PAC-0000085,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Rural,2,9.2,2025-01-18,True
+PAC-0000086,Bolívar,Arjona,13052,,Urbana,1,34.4,2025-01-18,True
+PAC-0000087,Bolívar,San Juan Nepomuceno,13657,,Urbana,3,95.3,2025-01-19,True
+PAC-0000088,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,6,8.8,2025-01-19,True
+PAC-0000089,Bolívar,Santa Rosa,13683,,Rural,1,30.6,2025-01-19,True
+PAC-0000090,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,3,9.1,2025-01-19,True
+PAC-0000091,Bolívar,Mompós,13468,,Urbana,1,286,2025-01-19,True
+PAC-0000092,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,2,8.7,2025-01-19,True
+PAC-0000093,Bolívar,Mompós,13468,,Rural,5,260.4,2025-01-20,True
+PAC-0000094,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,3,7.8,2025-01-20,True
+PAC-0000095,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,5,6.7,2025-01-20,True
+PAC-0000096,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,2,9.5,2025-01-20,True
+PAC-0000097,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,8,2025-01-20,True
+PAC-0000098,Bolívar,Magangué,13430,,Urbana,1,203.1,2025-01-20,True
+PAC-0000099,Bolívar,Mahates,13433,,Rural,3,50.1,2025-01-21,True
+PAC-0000100,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,6,6.5,2025-01-21,True
+PAC-0000101,Bolívar,Santa Rosa,13683,,Rural,6,44.6,2025-01-21,True
+PAC-0000102,Bolívar,Turbaco,13836,,Urbana,1,20.2,2025-01-21,True
+PAC-0000103,Bolívar,El Carmen de Bolívar,13244,,Rural,2,130,2025-01-21,True
+PAC-0000104,Bolívar,Mompós,13468,,Rural,3,215.4,2025-01-21,True
+PAC-0000105,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Rural,1,9.2,2025-01-22,True
+PAC-0000106,Bolívar,María La Baja,13442,,Urbana,2,83.2,2025-01-22,True
+PAC-0000107,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,8.9,2025-01-22,True
+PAC-0000108,Bolívar,Turbaná,13838,,Urbana,2,20.7,2025-01-22,True
+PAC-0000109,Bolívar,Turbaco,13836,,Urbana,1,23.8,2025-01-22,True
+PAC-0000110,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,2,6.5,2025-01-24,True
+PAC-0000111,Bolívar,Calamar,13140,,Rural,3,112.8,2025-01-24,True
+PAC-0000112,Bolívar,Magangué,13430,,Urbana,1,235.5,2025-01-24,True
+PAC-0000113,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,7.3,2025-01-24,True
+PAC-0000114,Bolívar,El Carmen de Bolívar,13244,,Urbana,6,120.8,2025-01-25,True
+PAC-0000115,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,1,8.2,2025-01-25,True
+PAC-0000116,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,9.3,2025-01-25,True
+PAC-0000117,Bolívar,Turbaco,13836,,Urbana,1,21.9,2025-01-25,True
+PAC-0000118,Bolívar,El Carmen de Bolívar,13244,,Rural,2,130.6,2025-01-25,True
+PAC-0000119,Bolívar,Magangué,13430,,Urbana,3,193.1,2025-01-25,True
+PAC-0000120,Bolívar,Santa Catalina,13673,,Rural,1,59.4,2025-01-25,True
+PAC-0000121,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,4,7.7,2025-01-26,True
+PAC-0000122,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Rural,3,8.1,2025-01-26,True
+PAC-0000123,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,3,9.5,2025-01-26,True
+PAC-0000124,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,5,6.5,2025-01-27,True
+PAC-0000125,Bolívar,Magangué,13430,,Urbana,1,217.8,2025-01-27,True
+PAC-0000126,Bolívar,Clemencia,13222,,Rural,2,39.7,2025-01-27,True
+PAC-0000127,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,8.5,2025-01-27,True
+PAC-0000128,Bolívar,Turbaná,13838,,Rural,3,22.7,2025-01-27,True
+PAC-0000129,Otro,Otro departamento (remitido),99999,,Rural,2,261.8,2025-01-27,True
+PAC-0000130,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,6.8,2025-01-27,True
+PAC-0000131,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Rural,1,8.5,2025-01-28,True
+PAC-0000132,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,3,7.9,2025-01-28,True
+PAC-0000133,Bolívar,Arjona,13052,,Rural,3,37.8,2025-01-29,True
+PAC-0000134,Bolívar,Arjona,13052,,Urbana,2,32.2,2025-01-29,True
+PAC-0000135,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,2,6.8,2025-01-30,True
+PAC-0000136,Bolívar,Magangué,13430,,Urbana,2,243.2,2025-01-30,True
+PAC-0000137,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,5,9.3,2025-01-30,True
+PAC-0000138,Bolívar,Turbaco,13836,,Urbana,2,25.2,2025-01-30,True
+PAC-0000139,Bolívar,Santa Catalina,13673,,Urbana,3,43.8,2025-01-31,True
+PAC-0000140,Bolívar,Magangué,13430,,Urbana,5,186.5,2025-01-31,True
+PAC-0000141,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,1,9,2025-01-31,True
+PAC-0000142,Bolívar,Clemencia,13222,,Urbana,2,40.2,2025-01-31,True
+PAC-0000143,Bolívar,Mompós,13468,,Urbana,1,286.9,2025-01-31,True
+PAC-0000144,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,8.7,2025-02-01,True
+PAC-0000145,Bolívar,Turbaco,13836,,Urbana,1,19.8,2025-02-01,True
+PAC-0000146,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Rural,2,7.7,2025-02-02,True
+PAC-0000147,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,5,9.3,2025-02-02,True
+PAC-0000148,Bolívar,Turbaco,13836,,Urbana,2,26.2,2025-02-03,True
+PAC-0000149,Bolívar,Arjona,13052,,Urbana,2,39,2025-02-03,True
+PAC-0000150,Bolívar,Turbaco,13836,,Urbana,6,25.2,2025-02-03,True
+PAC-0000151,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,5,8.1,2025-02-03,True
+PAC-0000152,Bolívar,Turbaco,13836,,Urbana,1,21.2,2025-02-03,True
+PAC-0000153,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,3,6.9,2025-02-04,True
+PAC-0000154,Bolívar,Mahates,13433,,Urbana,1,63,2025-02-04,True
+PAC-0000155,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,4,8,2025-02-05,True
+PAC-0000156,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,7.1,2025-02-05,True
+PAC-0000157,Bolívar,San Jacinto,13654,,Urbana,3,89.4,2025-02-05,True
+PAC-0000158,Bolívar,Arjona,13052,,Urbana,1,39.1,2025-02-05,True
+PAC-0000159,Bolívar,Turbaná,13838,,Rural,3,26.4,2025-02-06,True
+PAC-0000160,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,3,8.6,2025-02-06,True
+PAC-0000161,Bolívar,Turbaco,13836,,Urbana,2,18.4,2025-02-07,True
+PAC-0000162,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,4,7.4,2025-02-07,True
+PAC-0000163,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,3,8.1,2025-02-08,True
+PAC-0000164,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,8,2025-02-08,True
+PAC-0000165,Bolívar,Magangué,13430,,Urbana,2,240.6,2025-02-09,True
+PAC-0000166,Bolívar,María La Baja,13442,,Rural,2,88.5,2025-02-10,True
+PAC-0000167,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,1,7.3,2025-02-10,True
+PAC-0000168,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,8.7,2025-02-11,True
+PAC-0000169,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,3,7,2025-02-11,True
+PAC-0000170,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,3,6.8,2025-02-11,True
+PAC-0000171,Bolívar,Turbaco,13836,,Urbana,1,19,2025-02-11,True
+PAC-0000172,Bolívar,El Carmen de Bolívar,13244,,Urbana,1,137.4,2025-02-11,True
+PAC-0000173,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,3,9,2025-02-11,True
+PAC-0000174,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,1,6.4,2025-02-13,True
+PAC-0000175,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,9,2025-02-13,True
+PAC-0000176,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,4,6.6,2025-02-13,True
+PAC-0000177,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,8.2,2025-02-14,True
+PAC-0000178,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,4,8.3,2025-02-14,True
+PAC-0000179,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,8.7,2025-02-15,True
+PAC-0000180,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,3,8,2025-02-15,True
+PAC-0000181,Bolívar,Mahates,13433,,Rural,1,62.9,2025-02-16,True
+PAC-0000182,Bolívar,Simití,13744,,Urbana,3,454.3,2025-02-16,True
+PAC-0000183,Bolívar,Turbaná,13838,,Rural,1,24.9,2025-02-16,True
+PAC-0000184,Bolívar,San Jacinto,13654,,Rural,4,108.8,2025-02-16,True
+PAC-0000185,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,3,6.8,2025-02-19,True
+PAC-0000186,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,4,9.6,2025-02-19,True
+PAC-0000187,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,4,8.5,2025-02-20,True
+PAC-0000188,Bolívar,Simití,13744,,Rural,1,366.1,2025-02-22,True
+PAC-0000189,Bolívar,San Juan Nepomuceno,13657,,Rural,2,79.3,2025-02-23,True
+PAC-0000190,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,4,7.5,2025-02-23,True
+PAC-0000191,Bolívar,Arjona,13052,,Urbana,2,29.5,2025-02-24,True
+PAC-0000192,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,3,7.5,2025-02-24,True
+PAC-0000193,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,1,7.6,2025-02-25,True
+PAC-0000194,Bolívar,Calamar,13140,,Urbana,1,82.4,2025-02-26,True
+PAC-0000195,Bolívar,Magangué,13430,,Urbana,6,190.3,2025-02-26,True
+PAC-0000196,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,6.7,2025-02-26,True
+PAC-0000197,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,1,8.9,2025-02-27,True
+PAC-0000198,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,7.1,2025-02-27,True
+PAC-0000199,Bolívar,Turbaná,13838,,Urbana,1,20.8,2025-02-27,True
+PAC-0000200,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,3,6.6,2025-02-28,True
+PAC-0000201,Bolívar,Santa Catalina,13673,,Urbana,2,41.4,2025-02-28,True
+PAC-0000202,Bolívar,San Jacinto,13654,,Urbana,1,102.7,2025-02-28,True
+PAC-0000203,Bolívar,El Carmen de Bolívar,13244,,Urbana,1,135.9,2025-03-01,True
+PAC-0000204,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,2,9.5,2025-03-01,True
+PAC-0000205,Bolívar,Magangué,13430,,Urbana,2,268.6,2025-03-01,True
+PAC-0000206,Bolívar,Calamar,13140,,Urbana,1,114.5,2025-03-02,True
+PAC-0000207,Bolívar,María La Baja,13442,,Rural,2,81.1,2025-03-02,True
+PAC-0000208,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,8.2,2025-03-02,True
+PAC-0000209,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,8.5,2025-03-02,True
+PAC-0000210,Bolívar,Mompós,13468,,Rural,3,291,2025-03-03,True
+PAC-0000211,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,4,8,2025-03-03,True
+PAC-0000212,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Rural,1,8,2025-03-04,True
+PAC-0000213,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,1,8.5,2025-03-04,True
+PAC-0000214,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,6.6,2025-03-05,True
+PAC-0000215,Bolívar,Magangué,13430,,Urbana,3,243.8,2025-03-05,True
+PAC-0000216,Bolívar,Arjona,13052,,Urbana,3,28,2025-03-05,True
+PAC-0000217,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,3,8.5,2025-03-05,True
+PAC-0000218,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,7.9,2025-03-06,True
+PAC-0000219,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,2,8.4,2025-03-07,True
+PAC-0000220,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,9,2025-03-08,True
+PAC-0000221,Bolívar,Calamar,13140,,Urbana,3,87,2025-03-08,True
+PAC-0000222,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,7.4,2025-03-08,True
+PAC-0000223,Bolívar,Arjona,13052,,Urbana,1,35.3,2025-03-08,True
+PAC-0000224,Bolívar,María La Baja,13442,,Rural,4,76.6,2025-03-09,True
+PAC-0000225,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,3,7.2,2025-03-09,True
+PAC-0000226,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,9.2,2025-03-11,True
+PAC-0000227,Bolívar,Turbaco,13836,,Urbana,2,20.8,2025-03-11,True
+PAC-0000228,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,1,9.1,2025-03-11,True
+PAC-0000229,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,9.2,2025-03-11,True
+PAC-0000230,Bolívar,Magangué,13430,,Urbana,3,257,2025-03-12,True
+PAC-0000231,Bolívar,Mompós,13468,,Rural,1,268.8,2025-03-14,True
+PAC-0000232,Bolívar,Simití,13744,,Rural,1,482.6,2025-03-14,True
+PAC-0000233,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,8.3,2025-03-16,True
+PAC-0000234,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,3,8.9,2025-03-16,True
+PAC-0000235,Bolívar,Arjona,13052,,Urbana,1,32.9,2025-03-16,True
+PAC-0000236,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,8.6,2025-03-16,True
+PAC-0000237,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,1,6.9,2025-03-16,True
+PAC-0000238,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,9.5,2025-03-16,True
+PAC-0000239,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,9.5,2025-03-16,True
+PAC-0000240,Bolívar,Turbaco,13836,,Urbana,2,25.3,2025-03-17,True
+PAC-0000241,Bolívar,Arjona,13052,,Urbana,3,39,2025-03-18,True
+PAC-0000242,Bolívar,Clemencia,13222,,Rural,1,35.6,2025-03-18,True
+PAC-0000243,Bolívar,Magangué,13430,,Urbana,2,197.1,2025-03-18,True
+PAC-0000244,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,3,7.6,2025-03-19,True
+PAC-0000245,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,7,2025-03-19,True
+PAC-0000246,Bolívar,Clemencia,13222,,Rural,1,35.1,2025-03-19,True
+PAC-0000247,Bolívar,Mompós,13468,,Urbana,3,278.6,2025-03-19,True
+PAC-0000248,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Rural,2,9.1,2025-03-20,True
+PAC-0000249,Bolívar,Santa Catalina,13673,,Urbana,2,57.1,2025-03-20,True
+PAC-0000250,Bolívar,Magangué,13430,,Urbana,5,254.3,2025-03-20,True
+PAC-0000251,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,3,8.2,2025-03-20,True
+PAC-0000252,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,3,6.9,2025-03-20,True
+PAC-0000253,Bolívar,Santa Rosa,13683,,Rural,2,38.5,2025-03-20,True
+PAC-0000254,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,2,8.2,2025-03-21,True
+PAC-0000255,Bolívar,Turbaná,13838,,Rural,4,21.2,2025-03-21,True
+PAC-0000256,Bolívar,Mompós,13468,,Urbana,4,242.7,2025-03-22,True
+PAC-0000257,Bolívar,Santa Catalina,13673,,Urbana,2,46.9,2025-03-22,True
+PAC-0000258,Bolívar,Magangué,13430,,Urbana,2,218.3,2025-03-22,True
+PAC-0000259,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,3,7.7,2025-03-23,True
+PAC-0000260,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,2,7.8,2025-03-23,True
+PAC-0000261,Bolívar,Arjona,13052,,Urbana,4,32.8,2025-03-25,True
+PAC-0000262,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Rural,4,6.6,2025-03-25,True
+PAC-0000263,Bolívar,Turbaco,13836,,Rural,1,23.3,2025-03-25,True
+PAC-0000264,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,3,9.4,2025-03-25,True
+PAC-0000265,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,9.4,2025-03-25,True
+PAC-0000266,Bolívar,Turbaco,13836,,Urbana,5,17.9,2025-03-27,True
+PAC-0000267,Bolívar,Magangué,13430,,Rural,2,274.8,2025-03-28,True
+PAC-0000268,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,9.5,2025-03-28,True
+PAC-0000269,Bolívar,Arjona,13052,,Urbana,2,35,2025-03-29,True
+PAC-0000270,Bolívar,Calamar,13140,,Rural,1,104,2025-03-29,True
+PAC-0000271,Bolívar,María La Baja,13442,,Rural,2,75.7,2025-03-31,True
+PAC-0000272,Bolívar,Calamar,13140,,Urbana,2,102,2025-03-31,True
+PAC-0000273,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,8.4,2025-04-01,True
+PAC-0000274,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,5,7.5,2025-04-03,True
+PAC-0000275,Bolívar,Arjona,13052,,Urbana,4,29.8,2025-04-03,True
+PAC-0000276,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,9.2,2025-04-03,True
+PAC-0000277,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,1,7.7,2025-04-04,True
+PAC-0000278,Bolívar,Arjona,13052,,Urbana,1,30.4,2025-04-04,True
+PAC-0000279,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,1,7.2,2025-04-05,True
+PAC-0000280,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,4,9.5,2025-04-05,True
+PAC-0000281,Bolívar,San Juan Nepomuceno,13657,,Rural,2,104.3,2025-04-06,True
+PAC-0000282,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,8.7,2025-04-07,True
+PAC-0000283,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,5,8.4,2025-04-07,True
+PAC-0000284,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,3,9.3,2025-04-08,True
+PAC-0000285,Bolívar,Arjona,13052,,Urbana,3,41.7,2025-04-09,True
+PAC-0000286,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,6.5,2025-04-09,True
+PAC-0000287,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,3,7.7,2025-04-09,True
+PAC-0000288,Bolívar,San Juan Nepomuceno,13657,,Rural,2,98.8,2025-04-09,True
+PAC-0000289,Bolívar,El Carmen de Bolívar,13244,,Rural,4,113.7,2025-04-10,True
+PAC-0000290,Bolívar,San Juan Nepomuceno,13657,,Rural,3,77.6,2025-04-11,True
+PAC-0000291,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,5,9.2,2025-04-11,True
+PAC-0000292,Bolívar,El Carmen de Bolívar,13244,,Urbana,3,108.2,2025-04-11,True
+PAC-0000293,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Rural,1,7.4,2025-04-12,True
+PAC-0000294,Bolívar,Arjona,13052,,Urbana,1,33.1,2025-04-12,True
+PAC-0000295,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,9.2,2025-04-12,True
+PAC-0000296,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,4,9.6,2025-04-13,True
+PAC-0000297,Bolívar,Magangué,13430,,Rural,3,219.9,2025-04-14,True
+PAC-0000298,Bolívar,Turbaco,13836,,Urbana,3,22.2,2025-04-14,True
+PAC-0000299,Bolívar,Santa Catalina,13673,,Urbana,1,46.5,2025-04-15,True
+PAC-0000300,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,1,7.5,2025-04-15,True
+PAC-0000301,Bolívar,María La Baja,13442,,Rural,1,88.4,2025-04-15,True
+PAC-0000302,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,6,9.4,2025-04-15,True
+PAC-0000303,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,1,8.7,2025-04-16,True
+PAC-0000304,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,1,7,2025-04-16,True
+PAC-0000305,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,4,8.3,2025-04-16,True
+PAC-0000306,Bolívar,Mompós,13468,,Urbana,4,267.5,2025-04-17,True
+PAC-0000307,Bolívar,San Jacinto,13654,,Rural,2,118,2025-04-18,True
+PAC-0000308,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,4,6.5,2025-04-19,True
+PAC-0000309,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,7.5,2025-04-19,True
+PAC-0000310,Bolívar,Turbaná,13838,,Urbana,3,22.1,2025-04-20,True
+PAC-0000311,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,8.3,2025-04-20,True
+PAC-0000312,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,8.2,2025-04-21,True
+PAC-0000313,Bolívar,Mompós,13468,,Urbana,2,240.6,2025-04-22,True
+PAC-0000314,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,3,8.2,2025-04-23,True
+PAC-0000315,Bolívar,Arjona,13052,,Urbana,1,38.8,2025-04-24,True
+PAC-0000316,Bolívar,Magangué,13430,,Urbana,1,222.3,2025-04-24,True
+PAC-0000317,Bolívar,Mompós,13468,,Urbana,1,212.7,2025-04-25,True
+PAC-0000318,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,8.5,2025-04-25,True
+PAC-0000319,Bolívar,Arjona,13052,,Urbana,1,40.7,2025-04-25,True
+PAC-0000320,Bolívar,Magangué,13430,,Rural,3,266,2025-04-25,True
+PAC-0000321,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,2,7.9,2025-04-25,True
+PAC-0000322,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,1,9.6,2025-04-25,True
+PAC-0000323,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,3,7,2025-04-27,True
+PAC-0000324,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,3,7.8,2025-04-29,True
+PAC-0000325,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,2,8.4,2025-04-29,True
+PAC-0000326,Bolívar,Santa Rosa,13683,,Rural,2,38.4,2025-04-29,True
+PAC-0000327,Bolívar,San Juan Nepomuceno,13657,,Urbana,3,107.4,2025-04-30,True
+PAC-0000328,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,6,7.6,2025-04-30,True
+PAC-0000329,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,1,9.6,2025-04-30,True
+PAC-0000330,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,7.9,2025-04-30,True
+PAC-0000331,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,8.8,2025-04-30,True
+PAC-0000332,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,3,6.7,2025-04-30,True
+PAC-0000333,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,9,2025-05-01,True
+PAC-0000334,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,3,7.5,2025-05-02,True
+PAC-0000335,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,7.9,2025-05-03,True
+PAC-0000336,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Rural,4,7.4,2025-05-03,True
+PAC-0000337,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,7.3,2025-05-05,True
+PAC-0000338,Bolívar,Mompós,13468,,Urbana,1,274.5,2025-05-06,True
+PAC-0000339,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,1,8.2,2025-05-06,True
+PAC-0000340,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Rural,3,7.1,2025-05-06,True
+PAC-0000341,Bolívar,El Carmen de Bolívar,13244,,Rural,1,105.3,2025-05-06,True
+PAC-0000342,Bolívar,San Juan Nepomuceno,13657,,Rural,2,79.1,2025-05-06,True
+PAC-0000343,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,3,8.6,2025-05-06,True
+PAC-0000344,Bolívar,Magangué,13430,,Urbana,2,255.1,2025-05-06,True
+PAC-0000345,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,8.8,2025-05-07,True
+PAC-0000346,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,3,7.7,2025-05-07,True
+PAC-0000347,Bolívar,Turbaco,13836,,Rural,2,25.4,2025-05-07,True
+PAC-0000348,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,8.8,2025-05-07,True
+PAC-0000349,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,1,7.8,2025-05-08,True
+PAC-0000350,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,1,8.5,2025-05-09,True
+PAC-0000351,Bolívar,El Carmen de Bolívar,13244,,Urbana,1,112,2025-05-09,True
+PAC-0000352,Bolívar,Mahates,13433,,Rural,2,70,2025-05-09,True
+PAC-0000353,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Rural,3,8.4,2025-05-11,True
+PAC-0000354,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,1,8.3,2025-05-11,True
+PAC-0000355,Bolívar,Arjona,13052,,Rural,1,36.1,2025-05-11,True
+PAC-0000356,Bolívar,Magangué,13430,,Urbana,5,262.4,2025-05-12,True
+PAC-0000357,Bolívar,Mahates,13433,,Urbana,1,71.5,2025-05-13,True
+PAC-0000358,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,8.7,2025-05-13,True
+PAC-0000359,Bolívar,Magangué,13430,,Urbana,1,249.1,2025-05-14,True
+PAC-0000360,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,2,6.4,2025-05-14,True
+PAC-0000361,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Rural,3,7.9,2025-05-14,True
+PAC-0000362,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,7.5,2025-05-14,True
+PAC-0000363,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,6.9,2025-05-14,True
+PAC-0000364,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,5,7.8,2025-05-15,True
+PAC-0000365,Bolívar,Santa Catalina,13673,,Rural,3,45.3,2025-05-15,True
+PAC-0000366,Otro,Otro departamento (remitido),99999,,Urbana,2,271.5,2025-05-15,True
+PAC-0000367,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,2,7.9,2025-05-16,True
+PAC-0000368,Bolívar,Turbaco,13836,,Urbana,4,21.6,2025-05-16,True
+PAC-0000369,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,1,8.2,2025-05-17,True
+PAC-0000370,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,8.4,2025-05-17,True
+PAC-0000371,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,9,2025-05-17,True
+PAC-0000372,Bolívar,Santa Rosa,13683,,Rural,1,39.8,2025-05-17,True
+PAC-0000373,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,3,7.4,2025-05-17,True
+PAC-0000374,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,3,9,2025-05-17,True
+PAC-0000375,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,2,8.1,2025-05-18,True
+PAC-0000376,Bolívar,San Juan Nepomuceno,13657,,Urbana,2,86.9,2025-05-18,True
+PAC-0000377,Bolívar,Calamar,13140,,Urbana,4,94.6,2025-05-18,True
+PAC-0000378,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,9,2025-05-18,True
+PAC-0000379,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,2,7,2025-05-18,True
+PAC-0000380,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Rural,2,8.8,2025-05-19,True
+PAC-0000381,Bolívar,El Carmen de Bolívar,13244,,Rural,4,94.5,2025-05-20,True
+PAC-0000382,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,3,8.2,2025-05-20,True
+PAC-0000383,Bolívar,Santa Rosa,13683,,Rural,1,34.4,2025-05-20,True
+PAC-0000384,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,7.2,2025-05-20,True
+PAC-0000385,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,3,7.4,2025-05-20,True
+PAC-0000386,Bolívar,Turbaco,13836,,Rural,3,20,2025-05-21,True
+PAC-0000387,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Rural,2,7.5,2025-05-21,True
+PAC-0000388,Bolívar,Santa Catalina,13673,,Rural,2,58.6,2025-05-21,True
+PAC-0000389,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,1,8.8,2025-05-21,True
+PAC-0000390,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,9.3,2025-05-21,True
+PAC-0000391,Bolívar,Calamar,13140,,Rural,1,111.5,2025-05-22,True
+PAC-0000392,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,7,2025-05-22,True
+PAC-0000393,Bolívar,María La Baja,13442,,Urbana,3,81.7,2025-05-22,True
+PAC-0000394,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,8.7,2025-05-24,True
+PAC-0000395,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,8,2025-05-25,True
+PAC-0000396,Bolívar,Arjona,13052,,Urbana,3,41.2,2025-05-26,True
+PAC-0000397,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,1,8.9,2025-05-26,True
+PAC-0000398,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,3,6.7,2025-05-26,True
+PAC-0000399,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,4,8.7,2025-05-26,True
+PAC-0000400,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,4,7.6,2025-05-27,True
+PAC-0000401,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,6.4,2025-05-27,True
+PAC-0000402,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,8.1,2025-05-28,True
+PAC-0000403,Bolívar,Turbaná,13838,,Urbana,2,22.8,2025-05-28,True
+PAC-0000404,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,3,7.1,2025-05-28,True
+PAC-0000405,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,6.5,2025-05-28,True
+PAC-0000406,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,1,7.3,2025-05-29,True
+PAC-0000407,Bolívar,San Jacinto,13654,,Rural,5,123.6,2025-05-29,True
+PAC-0000408,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,1,7.7,2025-05-29,True
+PAC-0000409,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,2,6.8,2025-05-29,True
+PAC-0000410,Bolívar,San Juan Nepomuceno,13657,,Urbana,4,94.8,2025-05-29,True
+PAC-0000411,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,1,8.4,2025-05-29,True
+PAC-0000412,Bolívar,Turbaco,13836,,Urbana,2,19.7,2025-05-30,True
+PAC-0000413,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,8.9,2025-05-30,True
+PAC-0000414,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,4,8.6,2025-05-31,True
+PAC-0000415,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,1,8.9,2025-05-31,True
+PAC-0000416,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Rural,1,7.2,2025-05-31,True
+PAC-0000417,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,1,8.6,2025-06-01,True
+PAC-0000418,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,8.3,2025-06-01,True
+PAC-0000419,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Rural,2,8.5,2025-06-01,True
+PAC-0000420,Bolívar,Santa Rosa,13683,,Urbana,3,41.2,2025-06-02,True
+PAC-0000421,Bolívar,Santa Rosa,13683,,Rural,3,36.3,2025-06-03,True
+PAC-0000422,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,3,7.8,2025-06-03,True
+PAC-0000423,Bolívar,El Carmen de Bolívar,13244,,Rural,3,100.6,2025-06-03,True
+PAC-0000424,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,3,9.2,2025-06-04,True
+PAC-0000425,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,7.3,2025-06-04,True
+PAC-0000426,Bolívar,Magangué,13430,,Urbana,3,225,2025-06-04,True
+PAC-0000427,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,1,8.5,2025-06-05,True
+PAC-0000428,Bolívar,San Juan Nepomuceno,13657,,Urbana,1,90.1,2025-06-05,True
+PAC-0000429,Bolívar,Magangué,13430,,Urbana,2,267.4,2025-06-06,True
+PAC-0000430,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Rural,1,6.9,2025-06-08,True
+PAC-0000431,Bolívar,Arjona,13052,,Urbana,2,35.4,2025-06-08,True
+PAC-0000432,Bolívar,San Juan Nepomuceno,13657,,Urbana,1,98.9,2025-06-09,True
+PAC-0000433,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,1,8.1,2025-06-09,True
+PAC-0000434,Bolívar,Magangué,13430,,Urbana,4,239.6,2025-06-10,True
+PAC-0000435,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,1,6.7,2025-06-10,True
+PAC-0000436,Bolívar,Turbaná,13838,,Rural,5,25.5,2025-06-11,True
+PAC-0000437,Bolívar,San Juan Nepomuceno,13657,,Urbana,1,103.9,2025-06-11,True
+PAC-0000438,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,2,8.8,2025-06-11,True
+PAC-0000439,Bolívar,María La Baja,13442,,Urbana,3,66.5,2025-06-11,True
+PAC-0000440,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,3,7.6,2025-06-12,True
+PAC-0000441,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,9.5,2025-06-13,True
+PAC-0000442,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,1,7.9,2025-06-13,True
+PAC-0000443,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,3,7.7,2025-06-13,True
+PAC-0000444,Bolívar,Turbaná,13838,,Rural,1,20.9,2025-06-13,True
+PAC-0000445,Bolívar,Arjona,13052,,Rural,3,29.1,2025-06-14,True
+PAC-0000446,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Rural,1,9,2025-06-14,True
+PAC-0000447,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,3,7.1,2025-06-15,True
+PAC-0000448,Bolívar,Calamar,13140,,Urbana,2,107.9,2025-06-15,True
+PAC-0000449,Bolívar,Turbaco,13836,,Urbana,2,19.6,2025-06-15,True
+PAC-0000450,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,1,7,2025-06-15,True
+PAC-0000451,Bolívar,Arjona,13052,,Rural,2,41.8,2025-06-16,True
+PAC-0000452,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,2,9.3,2025-06-16,True
+PAC-0000453,Bolívar,Villanueva,13873,,Urbana,4,40.8,2025-06-16,True
+PAC-0000454,Bolívar,María La Baja,13442,,Rural,4,77.6,2025-06-16,True
+PAC-0000455,Bolívar,Magangué,13430,,Rural,1,254.9,2025-06-16,True
+PAC-0000456,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,2,7.6,2025-06-17,True
+PAC-0000457,Bolívar,Arjona,13052,,Rural,3,38.5,2025-06-17,True
+PAC-0000458,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,1,8.7,2025-06-18,True
+PAC-0000459,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,6,9.5,2025-06-19,True
+PAC-0000460,Bolívar,Mompós,13468,,Urbana,4,286.8,2025-06-19,True
+PAC-0000461,Bolívar,Arjona,13052,,Urbana,1,28.1,2025-06-19,True
+PAC-0000462,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,2,8.3,2025-06-20,True
+PAC-0000463,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,7.3,2025-06-22,True
+PAC-0000464,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,1,6.9,2025-06-22,True
+PAC-0000465,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,3,9.6,2025-06-23,True
+PAC-0000466,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,3,9,2025-06-23,True
+PAC-0000467,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Urbana,3,6.7,2025-06-25,True
+PAC-0000468,Bolívar,Cartagena de Indias,13001,Localidad Industrial y de la Bahía,Rural,2,6.8,2025-06-25,True
+PAC-0000469,Bolívar,Magangué,13430,,Rural,2,240.7,2025-06-25,True
+PAC-0000470,Bolívar,Clemencia,13222,,Urbana,1,40.6,2025-06-25,True
+PAC-0000471,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,2,8.4,2025-06-26,True
+PAC-0000472,Bolívar,Simití,13744,,Urbana,3,364.8,2025-06-26,True
+PAC-0000473,Bolívar,Magangué,13430,,Urbana,3,253.5,2025-06-26,True
+PAC-0000474,Bolívar,Turbaco,13836,,Urbana,5,25.7,2025-06-26,True
+PAC-0000475,Bolívar,El Carmen de Bolívar,13244,,Rural,5,122.5,2025-06-27,True
+PAC-0000476,Bolívar,San Jacinto,13654,,Rural,1,105,2025-06-27,True
+PAC-0000477,Bolívar,San Juan Nepomuceno,13657,,Rural,3,80,2025-06-28,True
+PAC-0000478,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,1,8.5,2025-06-29,True
+PAC-0000479,Bolívar,Cartagena de Indias,13001,Localidad Histórica y del Caribe Norte,Urbana,1,9.2,2025-06-29,True
+PAC-0000480,Bolívar,Cartagena de Indias,13001,Localidad de la Virgen y Turística,Urbana,5,7.7,2025-06-29,True

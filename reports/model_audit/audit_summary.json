@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-12-04 14:01:49",
+  "seconds": 649.8,
+  "output_dir": "C:\\Users\\Usuario\\Documents\\Emmanuel Ascendra\\GitHub_eascendra\\MediHelp-Intelligence\\reports\\model_audit",
+  "original_metrics_preserved": true,
+  "models_promoted": false,
+  "n_audit_rows": 67,
+  "n_subgroup_rows": 247,
+  "opt_summaries": [
+    {
+      "task": "hospitalization_required",
+      "metric": "roc_auc",
+      "original": 0.86082,
+      "optimized": 0.88273,
+      "delta": 0.02191,
+      "interpretation": "Δ dentro del ruido esperado del demo → no hay evidencia sólida de mejora real",
+      "keep_original": true,
+      "best_experimental": "logistic_regression__all",
+      "recommendation": "Conservar original; ganancia no supera ruido muestral.",
+      "n_test": 129
+    },
+    {
+      "task": "length_of_stay_hours",
+      "metric": "mae",
+      "original": 57.46965,
+      "optimized": 58.48509,
+      "delta": 1.01544,
+      "interpretation": "Δ dentro del ruido esperado del demo → no hay evidencia sólida de mejora real",
+      "keep_original": true,
+      "best_experimental": "random_forest__all",
+      "recommendation": "Conservar original; ganancia no supera ruido muestral.",
+      "n_test": 83
+    },
+    {
+      "task": "clinically_required_unit",
+      "metric": "macro_f1",
+      "original": 0.44979,
+      "optimized": 0.49226,
+      "delta": 0.04247,
+      "interpretation": "mejora en test; verificar estabilidad CV y calibración antes de considerar promoción manual",
+      "keep_original": true,
+      "best_experimental": "xgboost__all",
+      "recommendation": "Candidato experimental `xgboost__all` mejora macro_f1 en test, pero n de prueba es limitado: no promover automáticamente; repetir en dataset mayor.",
+      "n_test": 129
+    },
+    {
+      "task": "discharge_within_24h",
+      "metric": "roc_auc",
+      "original": 0.74324,
+      "optimized": 0.76582,
+      "delta": 0.02258,
+      "interpretation": "Δ dentro del ruido esperado del demo → no hay evidencia sólida de mejora real",
+      "keep_original": true,
+      "best_experimental": "catboost__all",
+      "recommendation": "Conservar original; ganancia no supera ruido muestral.",
+      "n_test": 521
+    },
+    {
+      "task": "deterioration_within_24h",
+      "metric": "roc_auc",
+      "original": 0.70913,
+      "optimized": 0.73942,
+      "delta": 0.03029,
+      "interpretation": "mejora en test; verificar estabilidad CV y calibración antes de considerar promoción manual",
+      "keep_original": true,
+      "best_experimental": "xgboost__mi_top25",
+      "recommendation": "Candidato experimental `xgboost__mi_top25` mejora roc_auc en test, pero n de prueba es limitado: no promover automáticamente; repetir en dataset mayor.",
+      "n_test": 508
+    },
+    {
+      "task": "icu_transfer_within_24h",
+      "metric": "roc_auc",
+      "original": 0.79431,
+      "optimized": 0.7872,
+      "delta": -0.00711,
+      "interpretation": "Δ dentro del ruido esperado del demo → no hay evidencia sólida de mejora real",
+      "keep_original": true,
+      "best_experimental": "logistic_regression__all",
+      "recommendation": "Conservar original; ganancia no supera ruido muestral.",
+      "n_test": 465
+    },
+    {
+      "task": "readmission_within_30d",
+      "metric": "roc_auc",
+      "original": 0.65308,
+      "optimized": 0.63532,
+      "delta": -0.01776,
+      "interpretation": "Δ dentro del ruido esperado del demo → no hay evidencia sólida de mejora real",
+      "keep_original": true,
+      "best_experimental": "random_forest__all",
+      "recommendation": "Conservar original; ganancia no supera ruido muestral.",
+      "n_test": 98
+    },
+    {
+      "task": "remaining_stay_hours",
+      "metric": "mae",
+      "original": 52.1873,
+      "optimized": 51.68422,
+      "delta": -0.50308,
+      "interpretation": "Δ dentro del ruido esperado del demo → no hay evidencia sólida de mejora real",
+      "keep_original": true,
+      "best_experimental": "xgboost__all",
+      "recommendation": "Conservar original; ganancia no supera ruido muestral.",
+      "n_test": 388
+    }
+  ],
+  "data_fail_count": 0,
+  "data_warn_count": 10
+}

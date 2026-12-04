@@ -1,0 +1,31 @@
+table,layer,group,path,rows,exists,description
+patients,raw,Identidad,raw/patients.csv,480,True,Un registro por paciente sintético único.
+patient_residence,raw,Identidad,raw/patient_residence.csv,480,True,Residencia simulada (referencia Bolívar).
+admissions,raw,Clínica,raw/admissions.csv,862,True,Una fila por atención (urgencias/programada/remisión). Censurada al corte.
+diagnoses,raw,Clínica,raw/diagnoses.csv,1931,True,Diagnósticos CIE-10 por atención.
+vitals,observed,Clínica,observed/vitals.csv,155240,True,Signos vitales OBSERVADOS (formato largo) con faltantes MCAR/MAR/MNAR.
+lab_results,observed,Clínica,observed/lab_results.csv,32259,True,"Laboratorios OBSERVADOS con orden, rechazo, tiempo de resultado y faltantes."
+anthropometry,observed,Clínica,observed/anthropometry.csv,862,True,Peso/talla/IMC observados por atención (MNAR en obesidad).
+procedures,raw,Clínica,raw/procedures.csv,2344,True,"Procedimientos (códigos simulados PRC-*, no CUPS reales)."
+clinical_evolution,raw,Evolución,raw/clinical_evolution.csv,8210,True,Notas de evolución periódicas (cada 12 h por defecto).
+hospital_stays,raw,Evolución,raw/hospital_stays.csv,1299,True,Segmentos de estancia por unidad/cama (incluye espera en urgencias).
+operational_events,raw,Evolución,raw/operational_events.csv,8387,True,"Eventos operativos (llegada, triage, camas, egreso, limpieza)."
+hospital_resources,raw,Operación,raw/hospital_resources.csv,1267,True,Recursos diarios por unidad.
+bed_occupancy,raw,Operación,raw/bed_occupancy.csv,5068,True,Fotografías periódicas de ocupación por unidad.
+temporal_context,raw,Operación,raw/temporal_context.csv,181,True,Contexto temporal diario (planificado + realizado).
+prediction_snapshots,raw,IA,raw/prediction_snapshots.csv,2583,True,Predicciones registradas (heurística histórica simulada + app).
+alerts,raw,IA,raw/alerts.csv,1815,True,Alertas operativas y clínicas.
+model_versions,raw,IA,raw/model_versions.csv,1,True,Versiones de modelos registradas.
+feedback,raw,IA,raw/feedback.csv,363,True,Retroalimentación del personal sobre predicciones.
+admission_outcomes,ground_truth,Verdad,ground_truth/admission_outcomes.csv,862,True,Desenlaces verdaderos completos (sin censura) por atención.
+vitals_true,ground_truth,Verdad,ground_truth/vitals_true.csv,162392,True,Valores verdaderos de signos vitales (sin faltantes).
+lab_results_true,ground_truth,Verdad,ground_truth/lab_results_true.csv,33817,True,Valores verdaderos de laboratorio (incluye no ordenados).
+anthropometry_true,ground_truth,Verdad,ground_truth/anthropometry_true.csv,862,True,Peso/talla/IMC verdaderos.
+clinical_state_true,ground_truth,Verdad,ground_truth/clinical_state_true.csv,8711,True,Severidad latente en cada evolución.
+labels_admission,ground_truth,Etiquetas,ground_truth/labels_admission.csv,861,True,Etiquetas por atención (solo cuando el desenlace es conocible al corte).
+labels_stay_snapshots,ground_truth,Etiquetas,ground_truth/labels_stay_snapshots.csv,3958,True,Etiquetas por fotografía diaria de estancia.
+admissions_consolidated,consolidated,Consolidado,consolidated/admissions_consolidated.csv,861,True,Una fila por atención con variables disponibles a la hora de observación (sin fuga).
+stay_snapshots,longitudinal,Longitudinal,longitudinal/stay_snapshots.csv,3958,True,Fotografía diaria (08:00) de cada estancia con variables disponibles a esa hora.
+patient_timeline,longitudinal,Longitudinal,longitudinal/patient_timeline.csv,862,True,Historia longitudinal: atenciones por paciente.
+daily_census,longitudinal,Longitudinal,longitudinal/daily_census.csv,181,True,"Serie diaria: llegadas, ingresos y censo 00h por unidad."
+dataset_metadata,metadata,Meta,metadata/dataset_metadata.csv,21,True,Metadatos de la generación.

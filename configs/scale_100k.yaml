@@ -1,0 +1,32 @@
+# 100,000 encounters over 3 years (~91/day). Bed capacity ~610 beds.
+extends: base.yaml
+project:
+  name: medihelp_100k
+  output_dir: data_scale/100k
+  seed: 100100
+scale:
+  n_patients: 62000
+  n_admissions: 100000
+  batch_size: 50000
+  write_parquet: true
+period:
+  start_date: "2023-01-01"
+  end_date: "2025-12-31"
+hospital:
+  bed_capacity:
+    "Observación": 55
+    "Hospitalización general": 300
+    "Cuidados intermedios": 68
+    "UCI adultos": 64
+    "Aislamiento": 32
+    "Pediatría": 52
+    "Obstetricia": 36
+  ventilators: 70
+  monitors: 220
+clinical:
+  vitals_interval_hours: {"UCI adultos": 4, "Cuidados intermedios": 6, "Observación": 4, "default": 8}
+temporal:
+  extraordinary_events:
+    - {name: "brote_dengue_simulado_2023", start: "2023-04-01", end: "2023-05-20", family: "infeccioso", multiplier: 1.8}
+    - {name: "brote_respiratorio_simulado_2024", start: "2024-05-01", end: "2024-06-10", family: "respiratorio", multiplier: 1.5}
+    - {name: "evento_masivo_simulado_2025", start: "2025-11-10", end: "2025-11-12", family: "trauma", multiplier: 2.2}
